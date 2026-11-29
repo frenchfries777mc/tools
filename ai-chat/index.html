@@ -365,7 +365,6 @@ body{background-image:none!important}
 <div style="padding:70px 0 34px;display:flex;flex-direction:column;gap:16px">
 <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.2em;color:#ffd54a">AI CHAT</span>
 <h1 style="margin:0;font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(48px,7vw,96px);line-height:.95;letter-spacing:.01em">AI 체험</h1>
-<p style="margin:0;max-width:640px;min-height:61px;font-size:18px;line-height:1.7;color:#ffffff">Claude가 이 사이트의 기능과 사용법을 찾아서 알려줘요. 사이트에 관한 질문에만 답하고, 질문은 서버로 보내져요.</p>
 </div>
 <div class="ffx-c">
 <div hidden>
@@ -391,8 +390,6 @@ body{background-image:none!important}
     <div class="chips" id="chips" aria-label="예시 질문"></div>
     <form class="in" id="form"><textarea id="q" rows="1" maxlength="600" placeholder="궁금한 걸 물어보세요"></textarea><button class="btn" id="send" type="submit">보내기</button></form>
   </section>
-  <p class="hint">작은 AI라서 틀릴 수 있어요. 중요한 일은 꼭 다시 확인해 주세요.</p>
-  <p class="hint" id="loginHint" hidden>로그인한 상태로 틀렸어요를 누르면 질문과 답이 개발자에게도 전해져요.</p>
 
 </div>
 </div></main></div>
@@ -526,8 +523,6 @@ $('change').onclick=function(){ if(busy) FFAI.stop(); gen++; cur=null; conv=null
 ['이 사이트에는 어떤 게임이 있어?','패치노트는 어디서 봐?','스프레드시트에서 AI는 어떻게 써?','AI 설정은 어떻게 바꿔?'].forEach(function(t){
   var b=document.createElement('button'); b.type='button'; b.textContent=T(t); b.onclick=function(){ send(T(t)); }; $('chips').appendChild(b);
 });
-function showLoginHint(){ $('loginHint').hidden=!(window.FFAuth&&FFAuth.user&&FFAuth.user()); }
-if(window.FFAuth){ FFAuth.ready.then(function(){ showLoginHint(); FFAuth.onChange(showLoginHint); },function(){}); }
 renderModels();
 choose(CLAUDE);   /* AI 체험을 열면 고르는 화면 없이 바로 대화예요 */
 })();
