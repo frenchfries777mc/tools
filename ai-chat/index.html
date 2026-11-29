@@ -406,7 +406,7 @@ body{background-image:none!important}
 'use strict';
 var T=FFT.T, F=FFT.F, $=function(id){ return document.getElementById(id); };
 /* AI 체험: Claude 하나만. 질문마다 사이트 정보에서 찾아서 답해요 (Worker의 site.ask, 사이트 정보 찾는 용도로만) */
-var CLAUDE={id:'claude-site', name:'Claude', ready:true}, ICON='../icons/ai-chat.svg';
+var CLAUDE={id:'claude-site', name:'Claude', ready:true}, ICON='../icons/claude.svg';
 var cur=null, busy=false, models=[CLAUDE];
 /* conversations are kept only in this browser (localStorage), newest first. v2: the older tarius/lectus/premus talks stay untouched in storage */
 var CK='ffchat.convs.v2', CAP=30, conv=null, gen=0;   // gen changes whenever the open conversation changes, so a late answer never lands in another one
