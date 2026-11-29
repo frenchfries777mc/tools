@@ -385,7 +385,7 @@ body{background-image:none!important}
   </section>
   
   <section class="chat" id="chat" hidden>
-    <div class="bar"><button class="ghost" id="change" type="button">← 돌아가기</button><span class="cur"><img class="ci" id="curico" alt="" width="26" height="26"><span id="cur" data-notr></span></span><span class="sp"></span><button class="ghost" id="clear" type="button">새 대화</button><button class="ghost" id="nameBtn" type="button" disabled>이름 짓기</button></div>
+    <div class="bar"><button class="ghost" id="change" type="button" hidden>← 돌아가기</button><span class="cur"><img class="ci" id="curico" alt="" width="26" height="26"><span id="cur" data-notr></span></span><span class="sp"></span><button class="ghost" id="clear" type="button">새 대화</button><button class="ghost" id="nameBtn" type="button" disabled hidden>이름 짓기</button></div>
     <div class="cmeta" id="cmeta" data-notr></div>
     <div class="log ff-em-keep" id="log" aria-live="polite"></div>
     <div class="chips" id="chips" aria-label="예시 질문"></div>
@@ -410,12 +410,10 @@ var CLAUDE={id:'claude-site', name:'Claude', ready:true}, ICON='../icons/ai-chat
 var cur=null, busy=false, models=[CLAUDE];
 /* conversations are kept only in this browser (localStorage), newest first. v2: the older tarius/lectus/premus talks stay untouched in storage */
 var CK='ffchat.convs.v2', CAP=30, conv=null, gen=0;   // gen changes whenever the open conversation changes, so a late answer never lands in another one
-function convLoad(){ var a=[]; try{ a=JSON.parse(localStorage.getItem(CK)||'[]'); }catch(e){} return Array.isArray(a)?a.filter(function(c){ return c&&c.id&&Array.isArray(c.msgs); }):[]; }
-function convSave(list){   // 이름 붙인 대화는 오래돼도 남기고, 이름 없는 것만 오래된 순서로 밀려나요
-  var named=list.filter(function(c){ return c.name; }).slice(0,CAP), room=Math.max(0,CAP-named.length), keep={};
-  named.forEach(function(c){ keep[c.id]=1; }); list.filter(function(c){ return !c.name; }).slice(0,room).forEach(function(c){ keep[c.id]=1; });
-  try{ localStorage.setItem(CK,JSON.stringify(list.filter(function(c){ return keep[c.id]; }))); }catch(e){} }
-function convPut(){ if(!conv) return; var l=convLoad().filter(function(c){ return c.id!==conv.id; }); conv.t=Date.now(); l.unshift(conv); convSave(l); }
+function convLoad(){ return []; }   /* 대화는 저장하지 않아요: 이 화면이 열려 있는 동안만 기억해요 */
+function convSave(){}
+function convPut(){ if(conv) conv.t=Date.now(); }
+try{ localStorage.removeItem(CK); }catch(e){}   /* 예전에 저장돼 있던 대화도 지워요 */
 function convPush(r,text){
   if(!conv){ conv={id:'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6), model:cur.id, title:String(text).replace(/\s+/g,' ').slice(0,28), t:Date.now(), msgs:[]}; }
   conv.msgs.push({r:r,x:String(text).slice(0,6000)}); if(conv.msgs.length>80) conv.msgs=conv.msgs.slice(-80);
@@ -531,6 +529,7 @@ $('change').onclick=function(){ if(busy) FFAI.stop(); gen++; cur=null; conv=null
 function showLoginHint(){ $('loginHint').hidden=!(window.FFAuth&&FFAuth.user&&FFAuth.user()); }
 if(window.FFAuth){ FFAuth.ready.then(function(){ showLoginHint(); FFAuth.onChange(showLoginHint); },function(){}); }
 renderModels();
+choose(CLAUDE);   /* AI 체험을 열면 고르는 화면 없이 바로 대화예요 */
 })();
 </script>
 
