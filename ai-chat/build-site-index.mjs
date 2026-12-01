@@ -16,7 +16,7 @@ const SITES = [
 ];
 const MAXX = 500;
 // 한국어로 부르는 이름 (질문에 한글로 쓰는 사람이 많아서 자료 제목에 같이 적어 둬요)
-const ALIAS = { beaconfall: '비콘폴', crownenvoy: '크라운 엔보이', stickseum: '스틱시엄', gatecrash: '게이트크래시', tumblecrown: '텀블 크라운', dummyparty: '더미 파티', isleport: '아일포트', vowkeep: '보우킵', kitchendefense: '키친 디펜스', sheet: '시트 스프레드시트', score: '악보', slides: '슬라이드 발표', blocks: '블록 코딩', lab: '실험실', docs: '문서', draw: '그림', video: '영상', code: '코드 편집기', proverb: '속담 탐정', munjang: '문장 수리공', balance: '평형 설계실' };
+const ALIAS = { beaconfall: '비콘폴', crownenvoy: '크라운 엔보이', stickseum: '스틱시엄', gatecrash: '게이트크래시', tumblecrown: '텀블 크라운', dummyparty: '더미 파티', seumarena: '세움 아레나', isleport: '아일포트', vowkeep: '보우킵', kitchendefense: '키친 디펜스', sheet: '시트 스프레드시트', score: '악보', slides: '슬라이드 발표', blocks: '블록 코딩', lab: '실험실', docs: '문서', draw: '그림', video: '영상', code: '코드 편집기', proverb: '속담 탐정', munjang: '문장 수리공', balance: '평형 설계실' };
 const nm = (slug) => ALIAS[slug] ? ' (' + ALIAS[slug] + ')' : '';
 const clip = (s) => String(s || '').replace(/\s+/g, ' ').trim().slice(0, MAXX);
 const decode = (s) => String(s).replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
