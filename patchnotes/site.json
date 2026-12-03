@@ -3,6 +3,22 @@
  "name": "Tools 사이트",
  "notes": [
   {
+   "date": "2026-12-03",
+   "build": "v68",
+   "title": "프로 저장 한도에 맞는 사용량 막대",
+   "items": [
+    "서버 보관 사용량 막대가 내 저장 한도(무료 16MB, 프로 24MB)에 맞게 보여요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Usage bar matches Pro storage limit",
+     "items": [
+      "The server storage bar now follows your own limit (16 MB free, 24 MB Pro)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-11-16",
    "build": "v67",
    "title": "폰에서 위쪽 단추가 잘리던 것 고침",

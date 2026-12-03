@@ -17,7 +17,7 @@ function isLS(s){ return s===real; }
 function owner(){ var o=''; try{ o=oGet.call(real,'ffstore.owner')||''; }catch(e){} if(!/^[0-9a-f]{32}$/.test(o)){ o=''; for(var i=0;i<32;i++) o+=Math.floor(Math.random()*16).toString(16); try{ oSet.call(real,'ffstore.owner',o); }catch(e){} } return o; }
 var OWN=owner(), cache={}, sizes={}, queue={}, timer=0, up=false, dirty=true, snap=[], failed=0, bar=null, busy=false;
 function url(k){ return BASE+'/k/'+OWN+(k?'/'+encodeURIComponent(k):''); }
-function xhr(m,u,body,type){ var x=new XMLHttpRequest(); x.open(m,u,false); if(body!=null) x.setRequestHeader('content-type',type||'text/plain; charset=utf-8'); try{ x.send(body==null?null:body); }catch(e){ return {s:0,t:''}; } return {s:x.status,t:x.responseText}; }
+function xhr(m,u,body,type){ var x=new XMLHttpRequest(); x.open(m,u,false); if(body!=null) x.setRequestHeader('content-type',type||'text/plain; charset=utf-8'); try{ x.send(body==null?null:body); }catch(e){ return {s:0,t:''}; } return {s:x.status,t:x.responseText,cap:+x.getResponseHeader('x-cap')||0}; }
 function total(){ var n=0; for(var k in sizes) n+=sizes[k]; return n; }
 var fitCss=null;
 function fit(){ try{ var d=document.documentElement; if(!fitCss){ fitCss=document.createElement('style'); (document.head||d).appendChild(fitCss); }
@@ -64,7 +64,7 @@ var T=function(s){ return root.FFT&&root.FFT.T?root.FFT.T(s):s; };
 /* 1) the list of keys on the server (blocking, once) */
 var r=xhr('GET',url());
 if(r.s===404){ root.FFSrv={up:false,legacy:true}; return; }   // the server is not updated yet: keep saving in this browser as before
-if(r.s===200){ try{ JSON.parse(r.t).forEach(function(e){ sizes[e.k]=e.n; }); up=true; }catch(e){} }
+if(r.s===200){ try{ JSON.parse(r.t).forEach(function(e){ sizes[e.k]=e.n; }); up=true; if(r.cap>=16e6) MAXO=r.cap; }catch(e){} }
 /* 2) old copies in this browser: move to the server, then remove them here */
 if(up&&OWN===owner()){ try{ var ks=[]; for(var i=0;i<oLen.call(real);i++){ var k=oKey.call(real,i); if(k&&ROUTE.test(k)) ks.push(k); }
   ks.forEach(function(k){ var v=oGet.call(real,k); if(v==null) return;
