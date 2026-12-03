@@ -47,7 +47,11 @@ function sizeCanvas(){ var a=AR[proj.ar]||AR['16:9']; if(cv.width!==a[0]||cv.hei
 /* ---------- importing ---------- */
 function addFiles(files,cb){
   Array.prototype.forEach.call(files,function(file){
-    var type=/^video/.test(file.type)?'video':/^image/.test(file.type)?'image':/^audio/.test(file.type)?'audio':null; if(!type){ toast(file.name+' 은(는) 지원하지 않는 파일이에요'); return; }
+    var ext=(file.name.match(/\.([a-z0-9]+)$/i)||[])[1]; ext=ext?ext.toLowerCase():'';
+    var AEXT={mp3:'audio/mpeg',m4a:'audio/mp4',aac:'audio/aac',wav:'audio/wav',ogg:'audio/ogg',oga:'audio/ogg',opus:'audio/ogg',flac:'audio/flac',weba:'audio/webm'}, VEXT={mp4:'video/mp4',m4v:'video/mp4',mov:'video/quicktime',webm:'video/webm',ogv:'video/ogg',mkv:'video/x-matroska'};
+    var type=/^video/.test(file.type)?'video':/^image/.test(file.type)?'image':/^audio/.test(file.type)?'audio':AEXT[ext]?'audio':VEXT[ext]?'video':null;
+    if(type&&!/^(video|image|audio)\//.test(file.type)){ try{ file=new File([file],file.name,{type:type==='audio'?AEXT[ext]:VEXT[ext]}); }catch(e){} }
+    if(!type){ toast(file.name+' 은(는) 지원하지 않는 파일이에요'); return; }
     var id='m'+(proj.uid++)+'_'+Math.random().toString(36).slice(2,6), url=URL.createObjectURL(file), m={id:id,name:file.name,type:type,dur:5,w:0,h:0,url:url,thumb:''};
     function done(){ media[id]=m; proj.media.push({id:id,name:m.name,type:type,dur:m.dur,w:m.w,h:m.h,thumb:m.thumb}); idbPut(id,file); commit(); remoteUp(id,file); if(cb) cb(id); ensurePeaks(m); }
     if(type==='image'){ var im=new Image(); im.onload=function(){ m.w=im.naturalWidth||512; m.h=im.naturalHeight||512; m.thumb=thumbOf(im,m.w,m.h); m.img=im; done(); }; im.onerror=function(){ toast('그림을 열지 못했어요'); }; im.src=url; }
