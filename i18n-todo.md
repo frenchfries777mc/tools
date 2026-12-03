@@ -67,3 +67,4 @@ video/app.js | "mp3 등 소리 파일 넣기" patch note v36 (한국어 + 영어
 serverstore.js, usage.js | patch note "프로 저장 한도에 맞는 사용량 막대" (한국어 + 영어 tr만) | site v68 | 2026-12-03
 patchnotes/video.json | "파일 목록 글자 줄넘김 고침" (한국어 + 영어 tr만) | video v37 | 2026-12-03
 patchnotes/video.json | "소리 재생이 뚝뚝 끊기던 것 줄임" (한국어 + 영어 tr만) | video v38 | 2026-12-03
+patchnotes/video.json | "소리 클립이 많을 때 끊김 줄임" (한국어 + 영어 tr만) | video v39 | 2026-12-03

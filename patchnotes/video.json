@@ -4,6 +4,22 @@
  "notes": [
   {
    "date": "2026-12-03",
+   "build": "v39",
+   "title": "소리 클립이 많을 때 끊김 줄임",
+   "items": [
+    "에코·울림을 쓰지 않는 소리·영상 클립에도 울림 처리기가 계속 돌아서 약한 기기(아이패드 등)에서 소리가 뚝뚝 끊기던 것을, 에코·울림을 켠 클립에만 처리기를 붙이게 고쳤어요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Fewer stutters with many sound clips",
+     "items": [
+      "A reverb processor kept running for every sound or video clip even when echo and reverb were off, which made sound stutter on weaker devices (such as iPad). It is now attached only to clips that use echo or reverb"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
    "build": "v38",
    "title": "소리 재생이 뚝뚝 끊기던 것 줄임",
    "items": [
