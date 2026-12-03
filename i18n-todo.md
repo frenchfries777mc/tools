@@ -66,3 +66,4 @@ lang-js.js·lang-py.js·lang-bs.js·multi.js, blocks/index.html·app.js | 언어
 video/app.js | "mp3 등 소리 파일 넣기" patch note v36 (한국어 + 영어 tr만) | video v36 | 2026-12-03
 serverstore.js, usage.js | patch note "프로 저장 한도에 맞는 사용량 막대" (한국어 + 영어 tr만) | site v68 | 2026-12-03
 patchnotes/video.json | "파일 목록 글자 줄넘김 고침" (한국어 + 영어 tr만) | video v37 | 2026-12-03
+patchnotes/video.json | "소리 재생이 뚝뚝 끊기던 것 줄임" (한국어 + 영어 tr만) | video v38 | 2026-12-03
