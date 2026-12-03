@@ -35,8 +35,7 @@
 
     <label for="model">모델 크기</label>
     <select id="model">
-      <option value="q8">가벼움 (약 38MB, 빠름)</option>
-      <option value="fp32">고품질 (약 114MB)</option>
+      <option value="q8">가벼움 (약 38MB)</option>
     </select>
 
     <label>목소리 굵기 <span class="val" id="depthVal">보통</span></label>
@@ -140,6 +139,9 @@ async function getSynth(dtype) {
       const mod = await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3");
       pipeline = mod.pipeline; env = mod.env;
       env.allowLocalModels = false;
+      // 아이패드 사파리는 메모리가 모자라면 탭이 통째로 새로고침돼서, 가장 가볍게 돌림
+      env.backends.onnx.wasm.numThreads = 1;
+      env.backends.onnx.wasm.proxy = false;
     } catch (e) {
       throw new Error("라이브러리를 못 불러왔어요 (인터넷 차단/앱 미리보기 제한일 수 있어요). Safari에서 파일을 직접 열어보세요. 상세: " + e.message);
     }
@@ -147,6 +149,7 @@ async function getSynth(dtype) {
   bar.style.display = "block"; bar.value = 0;
   synth = await pipeline("text-to-speech", "Xenova/mms-tts-kor", {
     dtype,
+    device: "wasm",
     progress_callback: p => {
       if (p.status === "progress" && p.progress != null) {
         bar.value = p.progress;
@@ -182,7 +185,7 @@ async function synthesize() {
   const key = dtype + "|" + raw;
   if (cache && cache.key === key) return cache;
   const tts = await getSynth(dtype);
-  const sentences = raw.split(/(?<=[.!?。\n])/).map(s => romanize(s)).filter(Boolean);
+  const sentences = raw.split(/(?<=[.!?。\n,，])/).map(s => romanize(s)).filter(Boolean);
   const chunks = [];
   let rate = 16000;
   for (let i = 0; i < sentences.length; i++) {
