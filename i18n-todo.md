@@ -65,3 +65,4 @@ code/app.js, blocks/app.js, draw/app.js, score/js/ui.js·coedit.js, lab/app.js |
 lang-js.js·lang-py.js·lang-bs.js·multi.js, blocks/index.html·app.js | 언어 버튼(HTML·JavaScript·Python·BeaconScript), 새 블록 이름·설명·예제 이름, 결과 칸·오류·바로 적용 문구 전체 (한국어만) | site v66 | 2026-11-15
 video/app.js | "mp3 등 소리 파일 넣기" patch note v36 (한국어 + 영어 tr만) | video v36 | 2026-12-03
 serverstore.js, usage.js | patch note "프로 저장 한도에 맞는 사용량 막대" (한국어 + 영어 tr만) | site v68 | 2026-12-03
+patchnotes/video.json | "파일 목록 글자 줄넘김 고침" (한국어 + 영어 tr만) | video v37 | 2026-12-03
