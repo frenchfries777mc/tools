@@ -475,7 +475,7 @@ if(curLang==='python'){ sys(T('▶ 실행(Ctrl+Enter)을 누르면 여기에 결
   function setBusy(b){ busy=b; ['aiExplain','aiFix','aiWrite'].forEach(function(id){ $(id).disabled=b; }); stopB.hidden=!b; }
   function visibleOutput(){ if(lastErr&&lastErr.error&&curLang==='python') return String(lastErr.error).slice(-1500); return (out.textContent||'').slice(-1500); }
   function run(task,sys,prompt,mode){
-    if(busy) return; if(curLang==='beaconscript'){ toast('BeaconScript는 AI가 아직 잘 몰라요'); return; }
+    if(busy) return; if(curLang==='beaconscript'){ sys=sys+' '+FFC.bsNote; prompt=FFC.bsRef+'\n\n'+prompt; }
     got=null; row.hidden=true; setBusy(true); show(T('AI가 읽는 중…'));
     FFAI.cloud(task,{system:sys,prompt:prompt,maxTokens:task==='code.explain'?700:3000,onText:function(t){ show(mode==='explain'?t:FFC.splitCode(t).rest||t.slice(0,400)); }})
       .then(function(t){
