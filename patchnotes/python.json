@@ -3,6 +3,22 @@
  "name": "Fry Code",
  "notes": [
   {
+   "date": "2026-12-03",
+   "build": "v43",
+   "title": "BeaconScript에서도 AI 도우미",
+   "items": [
+    "BeaconScript를 고르고 AI 도우미(코드 설명 · 고쳐 줘 · 만들어 줘)를 눌러도 \"아직 잘 몰라요\" 대신 AI가 BeaconScript 문법에 맞춰 답해요"
+   ],
+   "tr": {
+    "en": {
+     "title": "AI helper for BeaconScript",
+     "items": [
+      "With BeaconScript selected, the AI helper (explain, fix, write) now answers using BeaconScript syntax instead of saying it does not know it yet"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-11-23",
    "build": "v42",
    "title": "출력이 없을 때 안내",
