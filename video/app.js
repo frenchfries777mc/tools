@@ -77,9 +77,18 @@ document.addEventListener('drop',function(e){ e.preventDefault(); if(e.dataTrans
 function drawBin(){
   var b=$('bin'); if(!proj.media.length){ b.innerHTML='<div class="hint">오른쪽 위 <b>+ 파일 넣기</b>를 누르거나 파일을 끌어다 놓으세요. 영상·그림·소리를 쓸 수 있어요.<br><br>파일은 이 기기 안에서만 쓰이고 서버로 올라가지 않아요.</div>'; return; }
   var useN={}; proj.clips.forEach(function(o){ if(o.mid) useN[o.mid]=(useN[o.mid]||0)+1; });
-  b.innerHTML=proj.media.map(function(m){ var mm=media[m.id]||m; return '<div class="it" data-m="'+m.id+'" title="눌러서 재생 막대 위치에 넣기"><'+(m.thumb?'img src="'+m.thumb+'" alt=""':'div class="ph"')+'>'+(m.thumb?'':(m.type==='audio'?'🎵':'🎬')+'</div>')+(m.thumb?'':'')+'<div class="nm"><b>'+esc(m.name)+'</b><span>'+(m.type==='image'?'그림':(m.type==='audio'?'소리':'영상'))+(m.type!=='image'?' · '+tcs(m.dur):'')+(mm.missing?' · 파일 없음':'')+' · ×'+(useN[m.id]||0)+'</span></div></div>'; }).join('');
+  b.innerHTML=proj.media.map(function(m){ var mm=media[m.id]||m; return '<div class="it" data-m="'+m.id+'" title="눌러서 재생 막대 위치에 넣기"><'+(m.thumb?'img src="'+m.thumb+'" alt=""':'div class="ph"')+'>'+(m.thumb?'':(m.type==='audio'?'🎵':'🎬')+'</div>')+(m.thumb?'':'')+'<div class="nm"><b>'+esc(m.name)+'</b><span>'+(m.type==='image'?'그림':(m.type==='audio'?'소리':'영상'))+(m.type!=='image'?' · '+tcs(m.dur):'')+(mm.missing?' · 파일 없음':'')+' · ×'+(useN[m.id]||0)+'</span></div><button type="button" class="rm" data-rm="'+m.id+'" title="이 파일 지우기" aria-label="이 파일 지우기">✕</button></div>'; }).join('');
 }
-$('bin').addEventListener('click',function(e){ var it=e.target.closest('.it'); if(!it) return; addClipFromMedia(it.dataset.m); });
+var rmArm=null;
+function removeMedia(id){ var m=proj.media.filter(function(x){ return x.id===id; })[0]; if(!m) return; var cl=proj.clips.filter(function(o){ return o.mid===id; });
+  for(var i=0;i<cl.length;i++) if(lockedMsg(cl[i])) return;
+  proj.clips=proj.clips.filter(function(o){ return o.mid!==id; }); if(sel&&!clipById(sel)) sel=null; msel={};
+  idbDel(id); remoteDel(m.rid); delete media[id]; proj.media=proj.media.filter(function(x){ return x.id!==id; }); cleanElems(); commit(); toast('파일을 지웠어요'+(cl.length?' (타임라인 클립 '+cl.length+'개도 같이)':'')); }
+$('bin').addEventListener('click',function(e){ var rb=e.target.closest('.rm'); if(rb){ e.stopPropagation(); var id=rb.dataset.rm;
+    if(rmArm&&rmArm.id===id){ clearTimeout(rmArm.t); rmArm=null; removeMedia(id); return; }
+    if(rmArm){ clearTimeout(rmArm.t); } var n=proj.clips.filter(function(o){ return o.mid===id; }).length; rb.textContent=n?'클립 '+n+'개도 지워요':'지울까요?'; rb.classList.add('arm');
+    rmArm={id:id,t:setTimeout(function(){ rmArm=null; if(rb.isConnected){ rb.textContent='✕'; rb.classList.remove('arm'); } },3000)}; return; }
+  var it=e.target.closest('.it'); if(!it) return; addClipFromMedia(it.dataset.m); });
 function addClipFromMedia(mid){
   var m=media[mid]; if(!m||m.missing){ toast('이 파일이 이 기기에 남아 있지 않아요. 다시 넣어 주세요'); return; }
   var track=m.type==='audio'?'A':'V1', start=t, c={id:'c'+(proj.uid++),mid:mid,type:m.type,track:track,start:0,in:0,dur:m.type==='image'?5:m.dur,speed:1,vol:100,fadeIn:0,fadeOut:0,op:100,scale:100,x:0,y:0,rot:0,flip:false,fit:'fit',filt:{br:100,ct:100,sat:100,gray:0,sepia:0,blur:0,hue:0},anim:'none'};
