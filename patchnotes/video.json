@@ -3,6 +3,24 @@
  "name": "Fry Video",
  "notes": [
   {
+   "date": "2026-12-04",
+   "build": "v40",
+   "title": "파일 목록에서 파일 지우기",
+   "items": [
+    "왼쪽 파일 목록의 각 파일 오른쪽에 ✕ 단추를 넣었어요. 한 번 누르면 \"지울까요?\"로 바뀌고, 3초 안에 한 번 더 누르면 지워져요",
+    "타임라인에서 쓰고 있는 파일이면 \"클립 N개도 지워요\"로 알려 주고, 그 클립도 같이 지워요 (잠긴 줄에 있으면 지우지 않아요)"
+   ],
+   "tr": {
+    "en": {
+     "title": "Delete files from the file list",
+     "items": [
+      "Each file in the left list now has an ✕ button. Press it once and it asks to confirm, then press again within 3 seconds to delete",
+      "If the file is used on the timeline, the button says how many clips will be deleted with it, and they are removed too (nothing is deleted if one is on a locked track)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "build": "v39",
    "title": "소리 클립이 많을 때 끊김 줄임",
