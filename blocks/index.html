@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-ltr>
+<html lang="ko" data-ltr data-tool="blocks">
 <head><script src="../serverstore.js?v=6"></script><style id="ffTap">html,body{touch-action:manipulation}</style>
 <meta name="copyright" content="© 2026 Frenchfries777. CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/)">
 <meta charset="UTF-8">
@@ -42,7 +42,7 @@ button,input,select{font:inherit; color:inherit;}
 .tbtn.rb{padding:0 10px;}
 .tbtn.run{color:#3fe08f; border-color:#1f5a3a;} .tbtn.run svg{fill:currentColor;}
 .tbtn.rb.on{background:#16241c; border-color:#3fe08f; color:#3fe08f;}
-#pauseBtn.on{background:#2a2410; border-color:var(--fry); color:var(--fry);}
+#pauseBtn.on{background:color-mix(in srgb,var(--fry) 16%,var(--panel2)); border-color:var(--fry); color:var(--fry);}
 #stopBtn.on{background:#2a1416; border-color:#ff7b7b; color:#ff7b7b;}
 #veil{position:absolute; inset:0; display:none; place-items:center; background:rgba(5,6,10,.35); color:#fff; font-weight:700; font-size:15px; z-index:2;}
 #veil span{background:rgba(5,6,10,.8); padding:8px 16px; border-radius:99px;}
@@ -66,8 +66,8 @@ button,input,select{font:inherit; color:inherit;}
 .pane.on{display:flex; flex-direction:column;}
 #frame{flex:1; width:100%; border:0; background:#fff;}
 #codeWrap{flex:1; min-height:0; position:relative; background:#0e0e0e;}
-#codeEdit{position:absolute; inset:0; width:100%; height:100%; margin:0; border:0; outline:0; resize:none; padding:14px; box-sizing:border-box; font-family:'JetBrains Mono',monospace; font-size:12.5px; line-height:1.6; white-space:pre; overflow:auto; tab-size:2; background:#0e0e0e; color:#d6dbe6; caret-color:#d9b45f;}
-#prog{position:fixed; left:50%; bottom:24px; transform:translateX(-50%); z-index:60; min-width:240px; max-width:86vw; padding:12px 16px; border-radius:12px; background:rgba(20,22,30,.94); color:#fff; font-size:13px; box-shadow:0 6px 24px rgba(0,0,0,.4);} #prog[hidden]{display:none;} #progTrack{height:6px; margin-top:8px; background:rgba(255,255,255,.18); border-radius:3px; overflow:hidden;} #progBar{height:100%; width:0; background:#d9b45f; transition:width .25s;}
+#codeEdit{position:absolute; inset:0; width:100%; height:100%; margin:0; border:0; outline:0; resize:none; padding:14px; box-sizing:border-box; font-family:'JetBrains Mono',monospace; font-size:12.5px; line-height:1.6; white-space:pre; overflow:auto; tab-size:2; background:#0e0e0e; color:#d6dbe6; caret-color:var(--fry);}
+#prog{position:fixed; left:50%; bottom:24px; transform:translateX(-50%); z-index:60; min-width:240px; max-width:86vw; padding:12px 16px; border-radius:12px; background:rgba(20,22,30,.94); color:#fff; font-size:13px; box-shadow:0 6px 24px rgba(0,0,0,.4);} #prog[hidden]{display:none;} #progTrack{height:6px; margin-top:8px; background:rgba(255,255,255,.18); border-radius:3px; overflow:hidden;} #progBar{height:100%; width:0; background:var(--fry); transition:width .25s;}
 /* other languages (JavaScript, Python, BeaconScript) */
 #outPane{flex:1; min-height:0; display:flex; flex-direction:column;} #outPane[hidden]{display:none;}
 #outTabs{display:flex; align-items:center; gap:4px; padding:6px 8px; border-bottom:1px solid var(--line); background:var(--panel); flex:0 0 auto;}
@@ -138,7 +138,7 @@ html[data-ff-theme=light] #outTabs,html[data-ff-theme=light] #outStdin,html[data
 .padTools{display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:10px 12px;}
 .padTools .grp{display:flex; gap:4px; align-items:center;}
 .tl{height:38px; min-width:38px; padding:0 10px; border-radius:9px; border:1px solid var(--line); background:var(--panel2); cursor:pointer; display:inline-flex; align-items:center; gap:5px;}
-.tl.on{border-color:var(--fry); color:var(--fry); background:#2a2410;}
+.tl.on{border-color:var(--fry); color:var(--fry); background:color-mix(in srgb,var(--fry) 16%,var(--panel2));}
 .sw{width:30px; height:30px; border-radius:50%; border:2px solid #3a4256; cursor:pointer; padding:0; position:relative; flex:0 0 auto;}
 .sw.on{outline:3px solid var(--fry); outline-offset:1px;}
 .sw.pick{background:conic-gradient(#ef4444,#facc15,#22c55e,#38bdf8,#a855f7,#ef4444); overflow:hidden;}
@@ -253,20 +253,20 @@ html[data-ff-theme=light] #outTabs,html[data-ff-theme=light] #outStdin,html[data
 #dbgCur{font-size:13px; padding:5px 8px; border-radius:8px; background:var(--bg); border-left:5px solid #38bdf8; word-break:break-all;}
 #dbgVars{display:flex; flex-wrap:wrap; gap:5px;}
 #dbgVars span{font-size:12.5px; padding:3px 8px; border-radius:8px; background:var(--panel2); border:1px solid var(--line);} #dbgVars span b{color:var(--dim); font-weight:500;}
-#dbgVars span.ch{border-color:#d9b45f; background:#2a2410; color:#d9b45f;}
+#dbgVars span.ch{border-color:var(--fry); background:color-mix(in srgb,var(--fry) 16%,var(--panel2)); color:var(--fry);}
 #dbgVars .none{color:var(--dim); border:0; background:none;}
 /* v40: 🔗 연결 보기, 🍎 오브젝트 넣기 under the preview, the block that is running lights up */
 .lnk{height:34px; padding:0 10px; border-radius:8px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:12.5px; font-weight:700; white-space:nowrap;}
-.lnk.on{background:#2b2410; border-color:#d9b45f; color:#d9b45f;}
+.lnk.on{background:color-mix(in srgb,var(--fry) 16%,var(--panel2)); border-color:var(--fry); color:var(--fry);}
 #objBar{flex:0 0 auto; display:flex; padding:6px 8px; border-top:1px solid var(--line); background:var(--panel);}
-#objPrevBtn{flex:1; height:44px; min-height:44px; justify-content:center; font-size:15px; font-weight:700; background:#2b2410; border-color:#d9b45f; color:#ffd36b;}
+#objPrevBtn{flex:1; height:44px; min-height:44px; justify-content:center; font-size:15px; font-weight:700; background:color-mix(in srgb,var(--fry) 16%,var(--panel2)); border-color:var(--fry); color:var(--fry);}
 .ffRun>.blocklyPath{filter:drop-shadow(0 0 5px #fff3a0) drop-shadow(0 0 2px #ffffff); stroke:#fff6c2!important; stroke-width:3px!important;}
 .blocklyDraggable>.blocklyPath{transition:filter .35s ease-out, stroke-width .35s ease-out;}
 #varBar{flex:0 0 auto; display:flex; align-items:flex-start; gap:8px; border-top:2px solid #a55b80; background:var(--panel); padding:6px 10px; max-height:30%; overflow:auto;}
 #varBar[hidden]{display:none;} #varBar>b{font-size:12.5px; color:#e48bb8; padding:3px 0; flex:0 0 auto;}
 #varList{display:flex; flex-wrap:wrap; gap:5px; min-width:0;}
 #varList span{font-size:12.5px; padding:3px 8px; border-radius:8px; background:var(--panel2); border:1px solid var(--line); word-break:break-all; transition:background .4s,border-color .4s;} #varList span b{color:var(--dim); font-weight:500;}
-#varList span.ch{border-color:#d9b45f; background:#2a2410; color:#d9b45f; transition:none;}
+#varList span.ch{border-color:var(--fry); background:color-mix(in srgb,var(--fry) 16%,var(--panel2)); color:var(--fry); transition:none;}
 #varList .none{color:var(--dim); border:0; background:none;}
 #varBtn.on{background:#2a1624; border-color:#e48bb8; color:#e48bb8;}
 #logBar{display:flex; align-items:center; gap:6px; padding:3px 8px; border-top:1px solid var(--line); background:var(--panel); flex:0 0 auto;}
@@ -312,10 +312,10 @@ html[data-ff-theme=light] #outTabs,html[data-ff-theme=light] #outStdin,html[data
 html[data-ff-theme=light] .top,html[data-ff-theme=light] #side,html[data-ff-theme=light] #logBar,html[data-ff-theme=light] #objBar,html[data-ff-theme=light] .pvTop,html[data-ff-theme=light] #dbgBar,html[data-ff-theme=light] #varBar{background:#fff;}
 html[data-ff-theme=light] .brand{color:#111;} html[data-ff-theme=light] .brand b{color:#8a6500;}
 html[data-ff-theme=light] .tbtn{background:#fff; color:#161616; border-radius:10px;}
-html[data-ff-theme=light] .tbtn.pri{background:linear-gradient(90deg,#e0b93f,#d4a62a); color:#161616;}
+html[data-ff-theme=light] .tbtn.pri{background:linear-gradient(90deg,#e0b93f,var(--fry2)); color:#161616;}
 html[data-ff-theme=light] .tbtn.run{color:#0d7a43; border-color:#7cc9a2; background:#f2fbf6;}
 html[data-ff-theme=light] .tbtn.rb.on{background:#e3f6ec; border-color:#0d7a43; color:#0d7a43;}
-html[data-ff-theme=light] #pauseBtn.on{background:#fbf3d9; border-color:#a67c00; color:#6b4f00;}
+html[data-ff-theme=light] #pauseBtn.on{background:#fbf3d9; border-color:var(--fry); color:#6b4f00;}
 html[data-ff-theme=light] #stopBtn.on{background:#fde9e9; border-color:#d63b33; color:#b3261e;}
 html[data-ff-theme=light] #stepBtn.on{background:#e4f3fb; border-color:#0f7fb0; color:#0b6a95;}
 html[data-ff-theme=light] .tbtn.dang{background:#fde9e9; color:#b3261e; border-color:#d63b33;}
@@ -325,7 +325,7 @@ html[data-ff-theme=light] .langSel,html[data-ff-theme=light] .seg button,html[da
 html[data-ff-theme=light] .langSel,html[data-ff-theme=light] .seg{background:#fff;}
 html[data-ff-theme=light] .seg button.on{color:#161616;}
 html[data-ff-theme=light] .stab.on{background:#f3f0e7; color:#111;}
-html[data-ff-theme=light] .lnk.on{background:#fbf3d9; border-color:#a67c00; color:#6b4f00;}
+html[data-ff-theme=light] .lnk.on{background:#fbf3d9; border-color:var(--fry); color:#6b4f00;}
 html[data-ff-theme=light] #projName:hover,html[data-ff-theme=light] #projName:focus{background:#faf8f3;}
 html[data-ff-theme=light] #codeWrap,html[data-ff-theme=light] #codeEdit,html[data-ff-theme=light] #shareLink{background:#fff; color:#161616; caret-color:#8a6500;}
 html[data-ff-theme=light] #codeNote{color:#9a5a00;}
@@ -339,9 +339,9 @@ html[data-ff-theme=light] #editBar{background:rgba(255,255,255,.96); box-shadow:
 html[data-ff-theme=light] #editBar button:disabled{opacity:1; color:#6a6a6a;}
 html[data-ff-theme=light] #toast{background:#222; color:#fff;}
 html[data-ff-theme=light] #prog{background:rgba(255,255,255,.97); color:#161616; box-shadow:0 6px 24px rgba(0,0,0,.18);}
-html[data-ff-theme=light] .tl.on,html[data-ff-theme=light] #dbgVars span.ch,html[data-ff-theme=light] #varList span.ch{background:#fbf3d9; color:#6b4f00; border-color:#a67c00;}
+html[data-ff-theme=light] .tl.on,html[data-ff-theme=light] #dbgVars span.ch,html[data-ff-theme=light] #varList span.ch{background:#fbf3d9; color:#6b4f00; border-color:var(--fry);}
 html[data-ff-theme=light] #objPrevBtn{background:#e0b93f; border-color:#c9a02a; color:#161616;}
-html[data-ff-theme=light] #objTabs button.on{color:#fff; background:#a67c00; border-color:#a67c00;}
+html[data-ff-theme=light] #objTabs button.on{color:#fff; background:var(--fry); border-color:var(--fry);}
 html[data-ff-theme=light] .dbgTop b,html[data-ff-theme=light] .baiH .hq i{color:#0b6a95;} html[data-ff-theme=light] #varBar>b{color:#a63d78;}
 html[data-ff-theme=light] #varBtn.on{background:#fbe9f3; border-color:#a63d78; color:#a63d78;}
 html[data-ff-theme=light] .baiMsg.ok{color:#0d7a43;}
@@ -359,10 +359,10 @@ html[data-ff-theme=light] .blocklyFlyoutButton .blocklyText{fill:#161616!importa
 html[data-ff-theme=light] .blocklyGridPattern line{stroke:#ece8dd!important;}
 html[data-ff-theme=light] .blocklyMainBackground{fill:#ffffff;}
 </style>
-<link rel="stylesheet" href="../ff-rich-app.css?v=4">
+<link rel="stylesheet" href="../ff-rich-app.css?v=5">
 <style id="richApp">
 /* rich look: Fry Blocks (Blockly chrome) */
-html[data-ff-theme] .blocklyToolboxDiv{background:var(--bg)!important;border-right:2px solid var(--fry)!important;color:var(--text)!important}
+html[data-ff-theme] .blocklyToolboxDiv{background:var(--bg)!important;border-right:1px solid var(--ffl)!important;color:var(--text)!important}
 html[data-ff-theme] .blocklyTreeLabel{color:var(--text)!important}
 html[data-ff-theme] .blocklyTreeRow{border-radius:0 99px 99px 0}
 html[data-ff-theme] .blocklyTreeSelected.blocklyTreeRow{background-color:var(--fry)!important}
@@ -370,16 +370,16 @@ html[data-ff-theme] .blocklyTreeSelected .blocklyTreeLabel{color:var(--bg)!impor
 html[data-ff-theme] .blocklyFlyoutLabelText{fill:var(--text)!important}
 html[data-ff-theme] .blocklyFlyoutButtonBackground{fill:transparent!important;stroke:var(--fry)!important}
 html[data-ff-theme] .blocklyFlyoutButton .blocklyText{fill:var(--text)!important}
-html[data-ff-theme] #side{border-left:2px solid var(--fry)!important}
-html[data-ff-theme] .pvTop{border-bottom:2px solid var(--fry)!important}
+html[data-ff-theme] #side{border-left:1px solid var(--ffl)!important}
+html[data-ff-theme] .pvTop{border-bottom:1px solid var(--ffl)!important}
 html[data-ff-theme] .pvTop b{font-family:'Oswald','Noto Sans KR',sans-serif;font-weight:600;font-size:15px;border-left:8px solid var(--fry);padding-left:10px}
-html[data-ff-theme] #logBar,html[data-ff-theme] #objBar,html[data-ff-theme] #dbgBar,html[data-ff-theme] #varBar{border-top:2px solid var(--fry)!important}
+html[data-ff-theme] #logBar,html[data-ff-theme] #objBar,html[data-ff-theme] #dbgBar,html[data-ff-theme] #varBar{border-top:1px solid var(--ffl)!important}
 html[data-ff-theme] #logBar button,html[data-ff-theme] .seg button,html[data-ff-theme] .lnk,html[data-ff-theme] #objPrevBtn{color:var(--text)}
-html[data-ff-theme] .seg{background:transparent;border:1px solid var(--fry);border-radius:99px}
+html[data-ff-theme] .seg{background:transparent;border:1px solid var(--ffl);border-radius:99px}
 html[data-ff-theme] .seg button.on,html[data-ff-theme] .lnk.on,html[data-ff-theme] #objPrevBtn{background:var(--fry)!important;color:var(--bg)!important}
 html[data-ff-theme] #objTabs button.on{background:var(--fry)!important;color:var(--bg)!important;border-color:var(--fry)!important}
 html[data-ff-theme] #logBox,html[data-ff-theme] #shareLink,html[data-ff-theme] #codeWrap,html[data-ff-theme] #codeEdit{background:transparent!important}
-html[data-ff-theme] .baiChips button{background:transparent!important;border:1px solid var(--fry)!important;border-radius:99px!important}
+html[data-ff-theme] .baiChips button{background:transparent!important;border:1px solid var(--ffl)!important;border-radius:99px!important}
 html[data-ff-theme] .baiChips button:hover{background:color-mix(in srgb,var(--fry) 18%,transparent)!important;color:var(--text)!important}
 </style>
 </head>
