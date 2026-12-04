@@ -45,9 +45,11 @@
   if(!window.FFLang&&scr()==='em'){ try{ var eh=document.documentElement, es=document.createElement('style'); es.textContent='html:not(.ff-em-ready) body{visibility:hidden}'; (document.head||eh).appendChild(es); setTimeout(function(){ eh.classList.add('ff-em-ready'); },2500);
     var ej=document.createElement('script'); ej.src='https://frenchfries777.com/games/ff-emoji.js?v=3'; ej.onerror=function(){ eh.classList.add('ff-em-ready'); }; (document.head||eh).appendChild(ej); }catch(e){} }
   var pref=null; try{ pref=localStorage.getItem(LS); }catch(e){}
+  /* Chinese is no longer offered (its translation column stays so the other columns keep their places); a saved or browser 'zh' falls back */
+  function ok(l){ return l!=='zh'&&LANGS.indexOf(l)>=0; }
   function detect(){ var c=[]; try{ c=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||'']; }catch(e){}
-    for(var i=0;i<c.length;i++){ var b=String(c[i]||'').toLowerCase().split('-')[0]; if(LANGS.indexOf(b)>=0) return b; } return 'en'; }
-  var lang=LANGS.indexOf(pref)>=0?pref:detect();
+    for(var i=0;i<c.length;i++){ var b=String(c[i]||'').toLowerCase().split('-')[0]; if(ok(b)) return b; } return 'en'; }
+  var lang=ok(pref)?pref:detect();
   var HAN=/[가-힣]/, D=Object.create(null), re=null, dirty=false;
   /* a row without this language falls back to English (번역기 한국어 falls back to the Korean itself) */
   function add(o){ for(var k in o){ var r=o[k]; if(!r) continue; var v=r[IX[lang]]; if(v==null&&lang!=='gk') v=r[0]; if(v!=null) D[k]=v; } dirty=true; }
@@ -80,7 +82,7 @@
     for(var j=0;j<slots.length;j++){
       var sel=document.createElement('select'); sel.className='langSel'; sel.setAttribute('data-notr',''); sel.setAttribute('aria-label',T('언어'));
       var grp=document.createElement('optgroup'); grp.label=VLABEL[lang]||VLABEL.en;
-      LANGS.concat(['au','sg','em']).forEach(function(l){ var o=document.createElement('option'); o.value=l; o.textContent=l==='au'?'🌐 Aurebesh':l==='sg'?'🌐 Standard Galactic':l==='em'?'😀💬':NAMES[l];
+      LANGS.concat(['au','sg','em']).forEach(function(l){ if(l==='zh') return; var o=document.createElement('option'); o.value=l; o.textContent=l==='au'?'🌐 Aurebesh':l==='sg'?'🌐 Standard Galactic':l==='em'?'😀💬':NAMES[l];
         if((l==='au'||l==='sg'||l==='em')){ if(l!=='em') o.style.fontFamily=l==='au'?"'FF Aurebesh',system-ui":"'FF Galactic',system-ui"; if(scr()===l) o.selected=true; } else if(l===lang&&!auOn()) o.selected=true;
         (VIRT[l]||(l==='au'||l==='sg'||l==='em')?grp:sel).appendChild(o); });
       sel.appendChild(grp);
