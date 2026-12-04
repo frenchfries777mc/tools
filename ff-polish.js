@@ -30,13 +30,14 @@ window.FFStartHint=function(o){
 };
 
   if((document.documentElement.getAttribute('data-tool')||'')!=='draw') return;
+  if(window.FFT&&FFT.add) FFT.add({'눌러서 접고 펴기':['Click to fold or unfold']});
   var KEY='ffdraw.fold', fold={};
   try{ fold=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){}
   function save(){ try{ localStorage.setItem(KEY,JSON.stringify(fold)); }catch(e){} }
   function apply(root){
     (root||document).querySelectorAll('.panel .sec').forEach(function(s){
       var h=s.querySelector(':scope>h4'); if(!h) return;
-      if(!h.dataset.fold){ h.dataset.fold='1'; h.setAttribute('role','button'); h.tabIndex=0; h.title='눌러서 접고 펴기'; }
+      if(!h.dataset.fold){ h.dataset.fold='1'; h.setAttribute('role','button'); h.tabIndex=0; h.title=window.FFT?FFT.T('눌러서 접고 펴기'):'눌러서 접고 펴기'; }
       var k=h.textContent.trim(); s.classList.toggle('cl',!!fold[k]); h.setAttribute('aria-expanded',fold[k]?'false':'true');
     });
   }
