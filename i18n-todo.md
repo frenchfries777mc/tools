@@ -63,13 +63,3 @@ score/app.js | Fry Score v36 한국어 메시지·버튼 | score v36 | 2026-11-0
 code/index.html·app.js, score/js/text.js, video/app.js, lab/report.js, ai-chat/index.html, teach/index.html, ai.js | 클라우드 AI 문구 (AI 도우미·고쳐 줘·만들어 줘·대본 만들기·자막 번역·AI 첨삭·Claude 심판·AI로 분류하기·클라우드 AI를 지금 쓸 수 없어요 등) | python v39, score v37, video v33, lab v28, ai v71 | 2026-11-12
 code/app.js, blocks/app.js, draw/app.js, score/js/ui.js·coedit.js, lab/app.js | 같이 고치는 동안 다른 파일·프로젝트·그림·악보·실험으로 못 바꾼다는 문구, 되돌리기 안내 문구 | tools v65 | 2026-11-13
 lang-js.js·lang-py.js·lang-bs.js·multi.js, blocks/index.html·app.js | 언어 버튼(HTML·JavaScript·Python·BeaconScript), 새 블록 이름·설명·예제 이름, 결과 칸·오류·바로 적용 문구 전체 (한국어만) | site v66 | 2026-11-15
-video/app.js | "mp3 등 소리 파일 넣기" patch note v36 (한국어 + 영어 tr만) | video v36 | 2026-12-03
-serverstore.js, usage.js | patch note "프로 저장 한도에 맞는 사용량 막대" (한국어 + 영어 tr만) | site v68 | 2026-12-03
-patchnotes/video.json | "파일 목록 글자 줄넘김 고침" (한국어 + 영어 tr만) | video v37 | 2026-12-03
-patchnotes/video.json | "소리 재생이 뚝뚝 끊기던 것 줄임" (한국어 + 영어 tr만) | video v38 | 2026-12-03
-patchnotes/video.json | "소리 클립이 많을 때 끊김 줄임" (한국어 + 영어 tr만) | video v39 | 2026-12-03
-video/app.js | "이 파일 지우기", "지울까요?", "클립 N개도 지워요", "파일을 지웠어요 (타임라인 클립 N개도 같이)" (영어 번역 없음) | video v40 | 2026-12-04
-patchnotes/*.json | "도구별 색과 정돈된 테두리" 패치노트 9개 (한국어 + 영어 tr만) | blocks v71, code v44, docs v25, draw v28, lab v31, score v40, sheet v50, slides v40, video v41 | 2026-12-04
-patchnotes/*.json | "편하게 쓰도록 다듬기" 패치노트 9개, ff-polish.js 안내 문구 "눌러서 접고 펴기" (한국어 + 영어 tr만) | 도구별 새 build | 2026-12-04
-ff-polish.js, docs/sheet/draw app.js | "처음이세요? 이렇게 시작해요" 시작 안내 단추 문구 (영어만) | docs, sheet, draw 새 build | 2026-12-04
-patchnotes/site.json | "언어 목록에서 중국어를 뺐어요" (한국어 + 영어 tr만) | site v69 | 2026-12-04
