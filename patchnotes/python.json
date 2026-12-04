@@ -3,6 +3,24 @@
  "name": "Fry Code",
  "notes": [
   {
+   "date": "2026-12-04",
+   "build": "v44",
+   "title": "도구별 색과 정돈된 테두리",
+   "items": [
+    "Fry Code의 대표 색이 하늘색으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+    "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Code now has its own sky blue accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "build": "v43",
    "title": "BeaconScript에서도 AI 도우미",
