@@ -2118,4 +2118,7 @@ window.FSHost={get doc(){ return doc; }, get sheet(){ return sh; }, uid:uid, fix
   openCopy:function(d){ saveNow(); var id=uid(); if(!lsSet(LSD+id,JSON.stringify(d))) return false; loadDoc(id); saveNow(); return true; },
   rect:function(r1,c1,r2,c2){ return tdAt(r1,c1)&&tdAt(r2,c2)?{r1:r1,c1:c1,r2:r2,c2:c2}:null; }, sel:function(){ return {r1:sel.r1,c1:sel.c1,r2:sel.r2,c2:sel.c2}; }};
 window.__fs={urlOpt:urlOpt, parseCSV:parseCSV, sniffDelim:sniffDelim, csvRaw:csvRaw, get doc(){ return doc; }, get eng(){ return eng; }, select:select, cmd:cmd, run:runCmd, sel:function(){ return sel; }, act:function(){ return act; }, setRaw:setRaw, changed:changed, startEdit:startEdit, commitEdit:commitEdit};
+/* start hint (empty sheet) */
+window.addEventListener('load',function(){ if(window.FFStartHint) FFStartHint({id:'sheet',isEmpty:function(){ return doc&&doc.sheets&&doc.sheets.every(function(s){ return !Object.keys(s.cells).length; }); },
+  buttons:[['템플릿 고르기',function(){ openTpl(); },'Pick a template'],['파일 열기 (엑셀·CSV)',function(){ document.getElementById('fileIn').click(); },'Open a file (Excel, CSV)']]}); });
 })();
