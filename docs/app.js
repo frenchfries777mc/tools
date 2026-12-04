@@ -977,4 +977,7 @@ $('chOk').onclick=function(){ if(!chartRows($('chData').value).length){ toast('�
 window.addEventListener('pagehide',saveNow);
 document.addEventListener('visibilitychange',function(){ if(document.hidden) saveNow(); });
 window.FDOCS={toBlocks:toBlocks, fromBlocks:fromBlocks, clean:clean, page:page, getDoc:function(){ return doc; }, newDoc:newDoc, applyPg:applyPg, setFont:setFont, saveNow:saveNow, saveSoon:saveSoon, count:count, toast:toast, openDlg:openDlg, closeDlg:closeDlg, hb:hb, esc:esc, sync:sync}; // for the tests and room.js
+/* start hint (empty document) */
+window.addEventListener('load',function(){ if(window.FFStartHint) FFStartHint({id:'docs',isEmpty:function(){ var p=document.getElementById('page'); return p&&!p.querySelector('img,table,hr')&&!p.textContent.trim(); },
+  buttons:[['파일 열기 (.docx 등)',function(){ document.getElementById('openFile').click(); },'Open a file (.docx and more)'],['AI 도우미로 쓰기',function(){ document.getElementById('aiBtn').click(); },'Write with the AI helper']]}); });
 })();

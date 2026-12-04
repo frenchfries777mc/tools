@@ -11,6 +11,24 @@
     var before=el.scrollLeft; el.scrollLeft+=e.deltaY; if(el.scrollLeft!==before) e.preventDefault();
   },{passive:false});
 
+/* Start hint: while a document is empty, a small bar at the bottom offers the ways to begin. It is not a popup: it never blocks the page,
+   disappears as soon as anything is typed, drawn or opened, and the X hides it for good. window.FFStartHint({id, isEmpty, buttons:[[label,fn],...]}) */
+window.FFStartHint=function(o){
+  var hid=false; try{ hid=localStorage.getItem('ffstart.'+o.id)==='1'; }catch(e){}
+  if(hid) return;
+  var T=function(x){ return window.FFT&&FFT.T?FFT.T(x):x; };
+  if(window.FFT&&FFT.add){ try{ var add={}; add['처음이세요? 이렇게 시작해요']=['First time? Ways to start']; add['이 안내 닫기']=['Close this hint']; o.buttons.forEach(function(b){ if(b[2]) add[b[0]]=[b[2]]; }); FFT.add(add); }catch(e){} }
+  var bar=document.createElement('div'); bar.className='ffstart'; bar.setAttribute('role','region'); bar.hidden=true;
+  var t=document.createElement('span'); t.className='ffs-t'; t.textContent=T('처음이세요? 이렇게 시작해요'); bar.appendChild(t);
+  o.buttons.forEach(function(b){ var x=document.createElement('button'); x.type='button'; x.className='tbtn'; x.textContent=T(b[0]); x.onclick=function(){ try{ b[1](); }catch(e){} }; bar.appendChild(x); });
+  var c=document.createElement('button'); c.type='button'; c.className='ffs-x'; c.textContent='\u2715'; c.setAttribute('aria-label',T('이 안내 닫기')); c.title=T('이 안내 닫기');
+  c.onclick=function(){ try{ localStorage.setItem('ffstart.'+o.id,'1'); }catch(e){} clearInterval(iv); bar.remove(); }; bar.appendChild(c);
+  var st=document.createElement('style');
+  st.textContent='.ffstart{position:fixed;left:50%;bottom:calc(54px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;max-width:calc(100vw - 24px);padding:8px 10px 8px 16px;border-radius:99px;background:var(--bg);color:var(--text);border:1px solid var(--ffl,#3a3834);box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.ffstart[hidden]{display:none}.ffstart .ffs-t{color:var(--dim)}.ffstart .tbtn{min-height:32px}.ffs-x{border:0;background:transparent;color:var(--dim);font-size:14px;cursor:pointer;padding:4px 8px;border-radius:99px}.ffs-x:hover{color:var(--text)}@media(max-width:600px){.ffstart{border-radius:16px}}';
+  document.head.appendChild(st); document.body.appendChild(bar);
+  var iv=setInterval(function(){ var e=false; try{ e=!!o.isEmpty(); }catch(x){} bar.hidden=!e; },900);
+};
+
   if((document.documentElement.getAttribute('data-tool')||'')!=='draw') return;
   var KEY='ffdraw.fold', fold={};
   try{ fold=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){}
