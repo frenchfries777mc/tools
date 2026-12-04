@@ -70,3 +70,4 @@ patchnotes/video.json | "소리 재생이 뚝뚝 끊기던 것 줄임" (한국�
 patchnotes/video.json | "소리 클립이 많을 때 끊김 줄임" (한국어 + 영어 tr만) | video v39 | 2026-12-03
 video/app.js | "이 파일 지우기", "지울까요?", "클립 N개도 지워요", "파일을 지웠어요 (타임라인 클립 N개도 같이)" (영어 번역 없음) | video v40 | 2026-12-04
 patchnotes/*.json | "도구별 색과 정돈된 테두리" 패치노트 9개 (한국어 + 영어 tr만) | blocks v71, code v44, docs v25, draw v28, lab v31, score v40, sheet v50, slides v40, video v41 | 2026-12-04
+patchnotes/*.json | "편하게 쓰도록 다듬기" 패치노트 9개, ff-polish.js 안내 문구 "눌러서 접고 펴기" (한국어 + 영어 tr만) | 도구별 새 build | 2026-12-04

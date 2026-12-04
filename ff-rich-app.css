@@ -119,3 +119,6 @@ html[data-ff-theme=dark][data-tool=score]:root{--fry:#b58cff;--fry2:#8e4fff}html
 html[data-ff-theme=dark][data-tool=sheet]:root{--fry:#2fbf71;--fry2:#238e54}html[data-ff-theme=light][data-tool=sheet]:root{--fry:#20824d;--fry2:#2ebb6f}
 html[data-ff-theme=dark][data-tool=slides]:root{--fry:#ff8a3d;--fry2:#ff6500}html[data-ff-theme=light][data-tool=slides]:root{--fry:#c74f00;--fry2:#ff6f0f}
 html[data-ff-theme=dark][data-tool=video]:root{--fry:#ff5a4f;--fry2:#ff2112}html[data-ff-theme=light][data-tool=video]:root{--fry:#e80f00;--fry2:#ff3e30}
+/* compact language box, and the search boxes in the top bar no longer make that bar taller than the others */
+html[data-ff-theme] .langSel{max-width:108px;text-overflow:ellipsis}
+html[data-ff-theme] .top .cmdk,html[data-ff-theme] .top .cmdS{height:34px;min-height:0;box-sizing:border-box}

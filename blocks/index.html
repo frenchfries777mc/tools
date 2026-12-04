@@ -97,7 +97,8 @@ html[data-ff-theme=light] #outTabs,html[data-ff-theme=light] #outStdin,html[data
   .stabs .stab{display:none;}
 }
 @media(max-width:1180px){ .tbtn.rb .lb{display:none;} }
-@media(max-width:1560px){ .top{flex-wrap:wrap; row-gap:6px;} .langSel{max-width:110px;} #pauseBtn .lb,#stepBtn .lb,#stopBtn .lb,#varBtn .lb{display:none;} }
+@media(max-width:1560px){ .top{flex-wrap:wrap; row-gap:6px;} .langSel{max-width:110px;} #pauseBtn .lb,#stepBtn .lb,#stopBtn .lb,#varBtn .lb,#exBtn .lb,#fileBtn .lb,#verBtn .lb,#projBtn .lb{display:none;} }
+@media(min-width:1280px) and (max-width:1560px){ .top{flex-wrap:nowrap;} }
 @media(max-width:960px){ .brand{display:none;} #exBtn .lb,#fileBtn .lb,#dlBtn .lb,#projBtn .lb{display:none;} .top{flex-wrap:wrap; gap:6px;} #projName{flex-basis:140px; min-width:110px;} .langSel{max-width:96px;} }
 @media(max-width:620px){ .brand{display:none;} .tbtn .lb{display:none;} #projName{max-width:none;} .top{flex-wrap:wrap;} .top .sp{display:none;} .seg{order:9; flex:1 1 auto; justify-content:center;} .seg button{flex:1;} [data-lang-slot]{order:10;} .langSel{max-width:96px;} }
 .menu{position:fixed; z-index:60; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:6px; min-width:230px; box-shadow:0 20px 50px rgba(0,0,0,.55); display:none; max-height:80vh; overflow:auto;}
@@ -359,7 +360,7 @@ html[data-ff-theme=light] .blocklyFlyoutButton .blocklyText{fill:#161616!importa
 html[data-ff-theme=light] .blocklyGridPattern line{stroke:#ece8dd!important;}
 html[data-ff-theme=light] .blocklyMainBackground{fill:#ffffff;}
 </style>
-<link rel="stylesheet" href="../ff-rich-app.css?v=5">
+<link rel="stylesheet" href="../ff-rich-app.css?v=6">
 <style id="richApp">
 /* rich look: Fry Blocks (Blockly chrome) */
 html[data-ff-theme] .blocklyToolboxDiv{background:var(--bg)!important;border-right:1px solid var(--ffl)!important;color:var(--text)!important}
@@ -581,5 +582,6 @@ html[data-ff-theme] .baiChips button:hover{background:color-mix(in srgb,var(--fr
 <script src="ai-blocks.js?v=56"></script>
 <script src="../pwa.js" defer></script>
 <script src="../ping.js" defer></script>
+<script src="../ff-polish.js?v=1" defer></script>
 </body>
 </html>
