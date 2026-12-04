@@ -72,3 +72,4 @@ video/app.js | "이 파일 지우기", "지울까요?", "클립 N개도 지워�
 patchnotes/*.json | "도구별 색과 정돈된 테두리" 패치노트 9개 (한국어 + 영어 tr만) | blocks v71, code v44, docs v25, draw v28, lab v31, score v40, sheet v50, slides v40, video v41 | 2026-12-04
 patchnotes/*.json | "편하게 쓰도록 다듬기" 패치노트 9개, ff-polish.js 안내 문구 "눌러서 접고 펴기" (한국어 + 영어 tr만) | 도구별 새 build | 2026-12-04
 ff-polish.js, docs/sheet/draw app.js | "처음이세요? 이렇게 시작해요" 시작 안내 단추 문구 (영어만) | docs, sheet, draw 새 build | 2026-12-04
+patchnotes/site.json | "언어 목록에서 중국어를 뺐어요" (한국어 + 영어 tr만) | site v69 | 2026-12-04

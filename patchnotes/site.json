@@ -3,6 +3,22 @@
  "name": "Tools 사이트",
  "notes": [
   {
+   "date": "2026-12-04",
+   "build": "v69",
+   "title": "언어 목록에서 중국어를 뺐어요",
+   "items": [
+    "언어 선택에서 중국어가 사라졌어요. 중국어로 저장돼 있던 분은 브라우저 언어(없으면 영어)로 보여요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Chinese removed from the language list",
+     "items": [
+      "Chinese is no longer in the language picker. If you had it saved, the page uses your browser language (or English)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "build": "v68",
    "title": "프로 저장 한도에 맞는 사용량 막대",
