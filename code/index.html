@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-tool="code">
 <head><script src="../serverstore.js?v=6"></script><style id="ffTap">html,body{touch-action:manipulation}</style>
 <meta name="copyright" content="© 2026 Frenchfries777. CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/)">
 <meta charset="UTF-8">
@@ -149,15 +149,15 @@ button,input,select,textarea{font:inherit; color:inherit;}
 .dlist .none{color:var(--dim); text-align:center; padding:20px;}
 @media(max-width:560px){ .drow{grid-template-columns:1fr;} }
 /* site design 2026-11-06: gold accents, white light theme */
-.tbtn.pri,.tbtn.run{background:linear-gradient(90deg,#d9b45f,#b8923a); color:#1c1405;}
+.tbtn.pri,.tbtn.run{background:linear-gradient(90deg,var(--fry),var(--fry2)); color:#1c1405;}
 .tbtn.aib{border-color:var(--fry2);}
 .tbtn:hover:not(:disabled){border-color:var(--fry2);}
-.home{color:#1c1405; background:linear-gradient(135deg,#d9b45f,#b8923a);}
-.why{border-color:var(--fry2); background:rgba(217,180,95,.08);}
+.home{color:#1c1405; background:linear-gradient(135deg,var(--fry),var(--fry2));}
+.why{border-color:var(--fry2); background:color-mix(in srgb,var(--fry) 8%,transparent);}
 #toast{background:#222; color:#ece6d8;}
 html[data-ff-theme=light] .brand b,html[data-ff-theme=light] .brand{color:#111;} html[data-ff-theme=light] .brand b{color:#8a6500;}
 html[data-ff-theme=light] .tbtn{background:#fff; color:#161616; border-radius:10px;}
-html[data-ff-theme=light] .tbtn.pri,html[data-ff-theme=light] .tbtn.run{background:linear-gradient(90deg,#e0b93f,#d4a62a); color:#161616;}
+html[data-ff-theme=light] .tbtn.pri,html[data-ff-theme=light] .tbtn.run{background:linear-gradient(90deg,#e0b93f,var(--fry2)); color:#161616;}
 html[data-ff-theme=light] .tbtn.stop{background:#d63b33; color:#fff;}
 html[data-ff-theme=light] .tbtn:disabled{opacity:1; color:#5a5a5a; background:#f3f1ea;}
 html[data-ff-theme=light] .tbtn.aib{color:#7a5a00;}
@@ -183,11 +183,11 @@ html[data-ff-theme=light] #toast{background:#222; color:#fff;}
 #aiOut{max-height:200px; overflow:auto; white-space:pre-wrap; word-break:break-word; font-size:13px; line-height:1.55; background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:8px 10px;}
 html[data-ff-theme=light] #aiAsk{background:#fff; color:#111;}
 </style>
-<link rel="stylesheet" href="../ff-rich-app.css?v=4">
+<link rel="stylesheet" href="../ff-rich-app.css?v=5">
 <style id="richApp">
 /* rich look: Fry Code */
-html[data-ff-theme] .fbar{background:var(--bg)!important;border:1px solid var(--fry)!important;border-radius:16px!important}
-html[data-ff-theme] .fbar input{background:transparent!important;border:1px solid var(--fry)!important;border-radius:99px!important}
+html[data-ff-theme] .fbar{background:var(--bg)!important;border:1px solid var(--ffl)!important;border-radius:16px!important}
+html[data-ff-theme] .fbar input{background:transparent!important;border:1px solid var(--ffl)!important;border-radius:99px!important}
 html[data-ff-theme] .ed,html[data-ff-theme] #out,html[data-ff-theme] #pv{background:var(--code)}
 html[data-ff-theme] .gut{border-right:1px solid var(--fry)!important}
 html[data-ff-theme] .tbtn.langBtn{padding:0 12px}
