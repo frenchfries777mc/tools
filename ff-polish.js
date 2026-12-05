@@ -30,6 +30,7 @@ window.FFStartHint=function(o){
 };
 
   if((document.documentElement.getAttribute('data-tool')||'')!=='draw') return;
+  if(window.FFT&&FFT.add) FFT.add({'눌러서 접고 펴기':['Press to fold or unfold']});
   var KEY='ffdraw.fold', fold={};
   try{ fold=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){}
   function save(){ try{ localStorage.setItem(KEY,JSON.stringify(fold)); }catch(e){} }
