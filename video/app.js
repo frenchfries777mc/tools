@@ -83,10 +83,11 @@ var rmArm=null;
 function removeMedia(id){ var m=proj.media.filter(function(x){ return x.id===id; })[0]; if(!m) return; var cl=proj.clips.filter(function(o){ return o.mid===id; });
   for(var i=0;i<cl.length;i++) if(lockedMsg(cl[i])) return;
   proj.clips=proj.clips.filter(function(o){ return o.mid!==id; }); if(sel&&!clipById(sel)) sel=null; msel={};
-  idbDel(id); remoteDel(m.rid); delete media[id]; proj.media=proj.media.filter(function(x){ return x.id!==id; }); cleanElems(); commit(); toast('파일을 지웠어요'+(cl.length?' (타임라인 클립 '+cl.length+'개도 같이)':'')); }
+  idbDel(id); remoteDel(m.rid); delete media[id]; proj.media=proj.media.filter(function(x){ return x.id!==id; }); cleanElems(); commit(); toast(cl.length?fmtN('파일을 지웠어요 (타임라인 클립 {0}개도 같이)',cl.length):fmtN('파일을 지웠어요')); }
+function fmtN(t,n){ return window.FFT&&FFT.F?FFT.F(t,n):String(t).replace('{0}',n==null?'':n); }
 $('bin').addEventListener('click',function(e){ var rb=e.target.closest('.rm'); if(rb){ e.stopPropagation(); var id=rb.dataset.rm;
     if(rmArm&&rmArm.id===id){ clearTimeout(rmArm.t); rmArm=null; removeMedia(id); return; }
-    if(rmArm){ clearTimeout(rmArm.t); } var n=proj.clips.filter(function(o){ return o.mid===id; }).length; rb.textContent=n?'클립 '+n+'개도 지워요':'지울까요?'; rb.classList.add('arm');
+    if(rmArm){ clearTimeout(rmArm.t); } var n=proj.clips.filter(function(o){ return o.mid===id; }).length; rb.textContent=n?fmtN('클립 {0}개도 지워요',n):'지울까요?'; rb.classList.add('arm');
     rmArm={id:id,t:setTimeout(function(){ rmArm=null; if(rb.isConnected){ rb.textContent='✕'; rb.classList.remove('arm'); } },3000)}; return; }
   var it=e.target.closest('.it'); if(!it) return; addClipFromMedia(it.dataset.m); });
 function addClipFromMedia(mid){
