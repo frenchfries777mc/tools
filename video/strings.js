@@ -1,6 +1,7 @@
 /* Fry Video strings: UI translations (English in E, other languages in X; a missing language falls back to English). */
 (function(){
 var E={
+'이 파일 지우기':'Delete this file','지울까요?':'Delete?','파일을 지웠어요':'File deleted','파일을 지웠어요 (타임라인 클립 {0}개도 같이)':'File deleted (and {0} timeline clip(s))','클립 {0}개도 지워요':'Also deletes {0} clip(s)',
 'Tools 홈':'Tools home','이름 없는 영상':'Untitled video','영상 이름':'Video name','되돌리기':'Undo','다시':'Redo','되돌리기 (Ctrl+Z)':'Undo (Ctrl+Z)','다시 (Ctrl+Y)':'Redo (Ctrl+Y)','+ 파일 넣기':'+ Add files','영상 만들기':'Export video',
 '맨 앞으로':'To start','지금 장면을 PNG로':'Save this frame as PNG','클립':'Clip','영상 설정':'Project','넣기':'Insert',
 '✂ 자르기':'✂ Split','재생 막대 위치에서 자르기 (S)':'Split at the playhead (S)','복제':'Duplicate','지우기':'Delete','여러 개 고르기':'Select multiple','당겨 지우기':'Ripple delete','지우고 뒤 클립을 당겨 붙여요':'Delete and pull the following clips in',
