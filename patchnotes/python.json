@@ -3,6 +3,24 @@
  "name": "Fry Code",
  "notes": [
   {
+   "date": "2026-12-06",
+   "build": "v46",
+   "title": "AI를 결과 옆 알약으로, 큰 창에서 질문",
+   "items": [
+    "결과 옆에 AI 알약이 생겨서 누르면 큰 창에서 코드에 대해 물어볼 수 있어요",
+    "코드 설명 · 고쳐 줘 · 만들어 줘 단추를 없애고 보내기 하나로 합쳤어요 (질문 내용에 맞게 알아서 설명, 고치기, 만들기를 해요)"
+   ],
+   "tr": {
+    "en": {
+     "title": "AI is now a pill next to Result, with a big window",
+     "items": [
+      "An AI pill next to Result opens a big window to ask about your code",
+      "The Explain / Fix / Write buttons are replaced by one Send button that picks what to do from your question"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v45",
    "title": "편하게 쓰도록 다듬기",
