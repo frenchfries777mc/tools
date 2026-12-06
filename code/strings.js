@@ -1,4 +1,9 @@
 FFT.add({
+"보내기":["Send"],
+"AI에게 코드를 물어봐요":["Ask the AI about your code"],
+"코드를 설명하거나, 고치거나, 새로 만들어 달라고 아래에 적어 보세요. 아무것도 안 적고 보내면 지금 코드를 설명해 줘요.":["Type below to have your code explained, fixed or written. Send with nothing typed and the AI explains the code you have now."],
+"코드에 대해 뭐든 물어봐요. 만들어 달라고도, 고쳐 달라고도, 설명해 달라고도 할 수 있어요 (Ctrl+Enter로 보내요)":["Ask anything about your code: have it written, fixed or explained (send with Ctrl+Enter)"],
+"설명할 코드가 없어요. 만들 내용을 적어 주세요":["There is no code to explain. Tell the AI what to write"],
 "검사":["Check","Revisar","Vérifier","Prüfen","検査","检查","Verificar","Проверка","Denetle","Lookover","Examine Lawsuit","Controlla","Sprawdź","فحص"],
 "구조":["Structure","Estructura","Structure","Aufbau","構造","结构","Estrutura","Структура","Yapı","Shape","Rescue Build","Struttura","Struktura","البنية"],
 "미리보기":["Preview","Vista previa","Aperçu","Vorschau","プレビュー","预览","Pré-visualização","Предпросмотр","Önizleme","Foreview","Before-look","Anteprima","Podgląd","معاينة"],

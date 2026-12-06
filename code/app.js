@@ -381,7 +381,7 @@ function whyBox(er){ var box=document.createElement('div'); box.className='why';
 /* ---------- other languages (langs.js) ---------- */
 var stopFn=null, liveT=0, otherGen=0;
 function stopOther(){ if(stopFn){ try{ stopFn(); }catch(e){} stopFn=null; } otherGen++; running=false; ui(); state(''); sys(T('■ 멈췄어요'),'err'); }
-function showTab(id){ if(id!=='wd'&&wdFrame) wdOff(true); out.hidden=(id!=='out'); $('pv').hidden=(id!=='pv'); $('wd').hidden=(id!=='wd'); $('st').hidden=(id!=='st'); if(id==='st') stDraw(); if(wdBtn) wdBtn.classList.toggle('lvon',!!wdFrame&&id==='wd'); if(stBtn) stBtn.classList.toggle('on',id==='st'); Array.prototype.forEach.call($('rtabs').children,function(b){ b.classList.toggle('on',b.dataset.t===id); }); }
+function showTab(id){ if(id!=='wd'&&wdFrame) wdOff(true); out.hidden=(id!=='out'); $('aiPane').hidden=(id!=='ai'); $('stdinBox').style.display=(id==='ai'?'none':''); $('pv').hidden=(id!=='pv'); $('wd').hidden=(id!=='wd'); $('st').hidden=(id!=='st'); if(id==='st') stDraw(); if(wdBtn) wdBtn.classList.toggle('lvon',!!wdFrame&&id==='wd'); if(stBtn) stBtn.classList.toggle('on',id==='st'); Array.prototype.forEach.call($('rtabs').children,function(b){ b.classList.toggle('on',b.dataset.t===id); }); }
 function runOther(live){ var L=LG(); if(!L.run) return; if(!live) saveNow(); errLine=0; paint(); out.innerHTML=''; $('pv').innerHTML=''; lastPre=null; outChars=0; drew=false;
   if(stopFn){ try{ stopFn(); }catch(e){} stopFn=null; } var gen=++otherGen; running=!live; ui(); var t1=Date.now();
   var ctx={code:code.value, out:out, pv:$('pv'), write:write, sys:sys, show:function(id){ if(wdFrame) return; if(!live||gen===otherGen) showTab(id); }, T:T,
@@ -420,12 +420,13 @@ window.addEventListener('message',function(e){ if(!wdFrame||e.source!==wdFrame.c
   if(d.type==='bs-boot'){ wdSend(true); } else if(d.type==='bs-ready'){ wdReady=true; clearInterval(wdRetry); wdErr(''); }
   else if(d.type==='bs-error'){ write('월드: '+String(d.msg||'')+'\n','err'); wdErr(String(d.msg||'')); } });
 function liveSoon(){ wdSoon(); clearTimeout(liveT); liveT=setTimeout(function(){ if(LG().live&&!running) runOther(true); },500); }
+function aiTab(tb){ if(!(window.FFAI&&window.FFC&&FFAI.cloud)) return; var b=document.createElement('button'); b.type='button'; b.className='rt'; b.dataset.t='ai'; b.textContent='AI'; b.title=T('AI에게 코드를 물어봐요'); b.onclick=function(){ showTab('ai'); setTimeout(function(){ try{ $('aiAsk').focus(); }catch(e){} },30); }; tb.appendChild(b); }
 function setLang(l,silent){ if(!FC.langs[l]) l='python'; var changed=l!==curLang; if(changed&&stopFn){ try{ stopFn(); }catch(e){} stopFn=null; } otherGen++; running=false; ui();
   curLang=l; var L=LG(); IN=L.indent||'    '; $('langPick').value=l; langBtn(); var py=(l==='python');
   $('dictBtn').hidden=!py; $('stdinBox').hidden=!py; $('exBtn').hidden=false; code.setAttribute('aria-label',T(L.name+' 코드'));
   var tb=$('rtabs'); tb.innerHTML=''; (L.tabs||[]).forEach(function(t){ var b=document.createElement('button'); b.type='button'; b.className='rt'; b.dataset.t=t[0]; b.textContent=T(t[1]); b.onclick=function(){ showTab(t[0]); }; tb.appendChild(b); });
-  wdOff(true); if(l==='beaconscript') wdButtons(tb);
-  tb.hidden=py; $('pv').hidden=true; out.hidden=false; $('resTitle').hidden=!py; if(!py) showTab(L.tabs[0][0]);
+  wdOff(true); if(l==='beaconscript') wdButtons(tb); aiTab(tb);
+  tb.hidden=false; $('pv').hidden=true; out.hidden=false; $('resTitle').hidden=true; showTab(L.tabs[0][0]);
   $('runBtn').title=py||l==='javascript'?T('실행 (Ctrl+Enter)'):T('검사하고 미리보기 (Ctrl+Enter)'); acHide();
   if(changed){ out.innerHTML=''; $('pv').innerHTML=''; lastPre=null; outChars=0; tur=null; errLine=0; if(py&&!worker) setTimeout(function(){ if(!worker&&curLang==='python') mkWorker(); },300); }
   buildEx(); if(!silent){ paint(); saveNow(); } if(L.live) liveSoon(); }
@@ -468,11 +469,12 @@ if(curLang==='python'){ sys(T('▶ 실행(Ctrl+Enter)을 누르면 여기에 결
 })();
 /* ---------- AI 도우미: 코드 설명 · 고쳐 줘 · 만들어 줘 (클라우드 Claude, 안 되면 고른 AI로) ---------- */
 (function(){
-  if(!window.FFAI||!window.FFC||!FFAI.cloud) { var bx=$('aiBox'); if(bx) bx.hidden=true; return; }
-  var box=$('aiBox'), aout=$('aiOut'), row=$('aiApplyRow'), apply=$('aiApply'), ask=$('aiAsk'), stopB=$('aiStop'), busy=false, got=null;
+  if(!window.FFAI||!window.FFC||!FFAI.cloud) return;
+  var aout=$('aiOut'), row=$('aiApplyRow'), apply=$('aiApply'), ask=$('aiAsk'), stopB=$('aiStop'), sendB=$('aiSend'), busy=false, got=null;
+  aout.setAttribute('data-empty',T('코드를 설명하거나, 고치거나, 새로 만들어 달라고 아래에 적어 보세요. 아무것도 안 적고 보내면 지금 코드를 설명해 줘요.'));
   function lang(){ var l=(window.FFT&&FFT.lang)||'ko'; return FFC.langName(l); }
-  function show(t){ aout.hidden=false; aout.textContent=t; aout.scrollTop=aout.scrollHeight; }
-  function setBusy(b){ busy=b; ['aiExplain','aiFix','aiWrite'].forEach(function(id){ $(id).disabled=b; }); stopB.hidden=!b; }
+  function show(t){ aout.textContent=t; aout.scrollTop=aout.scrollHeight; }
+  function setBusy(b){ busy=b; sendB.disabled=b; stopB.hidden=!b; }
   function visibleOutput(){ if(lastErr&&lastErr.error&&curLang==='python') return String(lastErr.error).slice(-1500); return (out.textContent||'').slice(-1500); }
   function run(task,sys,prompt,mode){
     if(busy) return; if(curLang==='beaconscript'){ sys=sys+' '+FFC.bsNote; prompt=FFC.bsRef+'\n\n'+prompt; }
@@ -486,12 +488,13 @@ if(curLang==='python'){ sys(T('▶ 실행(Ctrl+Enter)을 누르면 여기에 결
         apply.textContent=mode==='fix'?T('고친 코드로 바꾸기'):T('코드에 넣기'); row.hidden=false; },
         function(e){ if(e&&e.kind==='stop') show(T('■ 멈췄어요')); else show((e&&e.message)||T('AI가 답하지 못했어요')); })
       .then(function(){ setBusy(false); }); }
-  $('aiExplain').onclick=function(){ var c=code.value; if(!c.trim()){ toast('설명할 코드가 없어요'); return; } var L=LG().name;
-    run('code.explain',FFC.codeExplainSys(lang(),L),FFC.codePrompt(L,c.slice(0,20000),'',ask.value.trim()),'explain'); };
-  $('aiFix').onclick=function(){ var c=code.value; if(!c.trim()){ toast('고칠 코드가 없어요'); return; } var L=LG().name;
-    run('code.fix',FFC.codeFixSys(lang(),L),FFC.codePrompt(L,c.slice(0,20000),visibleOutput(),ask.value.trim()),'fix'); };
-  $('aiWrite').onclick=function(){ var q=ask.value.trim(); if(!q){ toast('만들 내용을 적어 주세요'); ask.focus(); return; } var L=LG().name;
-    run('code.write',FFC.codeWriteSys(lang(),L),FFC.codeWritePrompt(L,q,code.value.length<6000?code.value:''),'write'); };
+  function send(){ if(busy) return; var q=ask.value.trim(), c=code.value, L=LG().name, l=lang();
+    if(!c.trim()&&!q){ toast('설명할 코드가 없어요. 만들 내용을 적어 주세요'); ask.focus(); return; }
+    var kind=!q?'explain':!c.trim()?'write':/고쳐|고치|수정|오류|에러|버그|안 ?돼|안 ?돌|안 ?나|틀렸|fix|error|bug|broken/i.test(q)?'fix':/설명|뭐야|뭔지|무슨|왜 |어떻게|알려|뜻|이해|explain|what|why|how/i.test(q)&&!/만들|써 ?줘|짜 ?줘|추가|바꿔|write|make|add|create/i.test(q)?'explain':'write';
+    if(kind==='explain') run('code.explain',FFC.codeExplainSys(l,L),FFC.codePrompt(L,c.slice(0,20000),'',q),'explain');
+    else if(kind==='fix') run('code.fix',FFC.codeFixSys(l,L),FFC.codePrompt(L,c.slice(0,20000),visibleOutput(),q),'fix');
+    else run('code.write',FFC.codeWriteSys(l,L),FFC.codeWritePrompt(L,q,c.length<6000?c:''),'write'); }
+  sendB.onclick=send; ask.addEventListener('keydown',function(e){ if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){ e.preventDefault(); send(); } });
   stopB.onclick=function(){ FFAI.stop(); };
   apply.onclick=function(){ if(!got) return; var c=got.code; code.focus();
     if(got.mode==='fix'){ code.select(); ins(c); } else if(!code.value.trim()){ ins(c); } else { ins('\n'+c+'\n'); }
