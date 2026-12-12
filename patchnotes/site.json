@@ -4,6 +4,100 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v74",
+   "title": "탈로릭 단추를 없앴어요",
+   "items": [
+    "Tools에서 탈로릭 단추와 글을 고르면 나오던 질문 단추가 더는 보이지 않아요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Removed the Taloric button",
+     "items": [
+      "The Taloric button and the select-text ask button no longer appear in Tools"
+     ]
+    },
+    "es": {
+     "title": "Se quitó el botón de Taloric",
+     "items": [
+      "El botón de Taloric y el botón de preguntar al seleccionar texto ya no aparecen en Tools"
+     ]
+    },
+    "fr": {
+     "title": "Bouton Taloric retiré",
+     "items": [
+      "Le bouton Taloric et le bouton de question sur texte sélectionné n'apparaissent plus dans Tools"
+     ]
+    },
+    "de": {
+     "title": "Taloric-Schaltfläche entfernt",
+     "items": [
+      "Die Taloric-Schaltfläche und die Frage-Schaltfläche für markierten Text erscheinen in Tools nicht mehr"
+     ]
+    },
+    "ja": {
+     "title": "Taloricボタンを削除しました",
+     "items": [
+      "ToolsにTaloricボタンと、選んだ文章への質問ボタンが出なくなりました"
+     ]
+    },
+    "zh": {
+     "title": "已移除 Taloric 按钮",
+     "items": [
+      "Tools 中不再显示 Taloric 按钮和选中文字提问按钮"
+     ]
+    },
+    "pt": {
+     "title": "Botão do Taloric removido",
+     "items": [
+      "O botão do Taloric e o botão de perguntar sobre o texto selecionado não aparecem mais no Tools"
+     ]
+    },
+    "ru": {
+     "title": "Кнопка Taloric удалена",
+     "items": [
+      "Кнопка Taloric и кнопка вопроса по выделенному тексту больше не появляются в Tools"
+     ]
+    },
+    "tr": {
+     "title": "Taloric düğmesi kaldırıldı",
+     "items": [
+      "Taloric düğmesi ve seçili metne soru düğmesi artık Tools'ta görünmüyor"
+     ]
+    },
+    "nw": {
+     "title": "Removed the Taloric button",
+     "items": [
+      "The Taloric button and the select-text ask button no longer appear in Tools"
+     ]
+    },
+    "gk": {
+     "title": "탈로릭 단추를 없앴어요",
+     "items": [
+      "Tools에서 탈로릭 단추와 글을 고르면 나오던 질문 단추가 더는 보이지 않아요"
+     ]
+    },
+    "it": {
+     "title": "Pulsante Taloric rimosso",
+     "items": [
+      "Il pulsante Taloric e il pulsante per chiedere sul testo selezionato non compaiono più in Tools"
+     ]
+    },
+    "pl": {
+     "title": "Usunięto przycisk Taloric",
+     "items": [
+      "Przycisk Taloric i przycisk pytania o zaznaczony tekst nie pojawiają się już w Tools"
+     ]
+    },
+    "ar": {
+     "title": "تمت إزالة زر Taloric",
+     "items": [
+      "لم يعد زر Taloric وزر السؤال عن النص المحدد يظهران في Tools"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v73",
    "title": "내 파일을 한 곳에서 보고, 도구 사이로 보내요",
    "items": [
