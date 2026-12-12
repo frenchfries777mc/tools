@@ -3,6 +3,130 @@
  "name": "Fry Video",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v43",
+   "title": "자막 여러 개 저장 고침",
+   "items": [
+    "영상을 만드는 동안 탭이 가려지면 녹화를 잠깐 멈췄다가, 돌아오면 이어서 녹화해요. 첫 자막에서 화면이 멈춘 채로 저장되던 문제를 막아요",
+    "창이 다른 창에 가려져도 화면을 계속 그려서 뒤쪽 자막도 영상에 들어가요",
+    "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Fix for saving several subtitles",
+     "items": [
+      "If the tab gets hidden while making a video, recording pauses and continues when you come back. This stops videos from freezing on the first subtitle",
+      "The picture keeps drawing even when another window covers it, so later subtitles make it into the video",
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "es": {
+     "title": "Arreglo al guardar varios subtítulos",
+     "items": [
+      "Si la pestaña queda oculta mientras se crea el vídeo, la grabación se pausa y sigue al volver. Así el vídeo ya no se queda congelado en el primer subtítulo",
+      "La imagen se sigue dibujando aunque otra ventana la tape, así que los subtítulos posteriores también entran en el vídeo",
+      "Al abrirlo por primera vez, una ayuda «¿Primera vez?» abajo te deja elegir cómo empezar. Desaparece cuando creas algo y ✕ la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Correction de l’enregistrement de plusieurs sous-titres",
+     "items": [
+      "Si l’onglet est masqué pendant la création de la vidéo, l’enregistrement se met en pause et reprend à ton retour. La vidéo ne reste plus figée sur le premier sous-titre",
+      "L’image continue d’être dessinée même si une autre fenêtre la cache, donc les sous-titres suivants entrent aussi dans la vidéo",
+      "À la première ouverture, une aide « Première fois ? » en bas te propose comment commencer. Elle disparaît dès que tu crées quelque chose, et ✕ la masque pour de bon"
+     ]
+    },
+    "de": {
+     "title": "Speichern mehrerer Untertitel repariert",
+     "items": [
+      "Wird der Tab beim Erstellen verdeckt, pausiert die Aufnahme und läuft weiter, wenn du zurückkommst. So bleibt das Video nicht mehr beim ersten Untertitel stehen",
+      "Das Bild wird weiter gezeichnet, auch wenn ein anderes Fenster es verdeckt, damit auch spätere Untertitel ins Video kommen",
+      "Beim ersten Öffnen zeigt unten ein Hinweis „Zum ersten Mal hier?“ Wege zum Start. Er verschwindet, sobald du etwas machst, und ✕ blendet ihn dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "字幕を複数保存するときの修正",
+     "items": [
+      "動画を作っている間にタブが隠れると録画を一時停止し、戻ると続きから録画します。最初の字幕で画面が止まったまま保存される問題を防ぎます",
+      "ほかのウィンドウに隠れても画面を描き続けるので、後ろの字幕も動画に入ります",
+      "はじめて開くと下に「初めてですか？」の案内が出て、始め方をすぐ選べます。何か作ると消え、✕ を押すともう出ません"
+     ]
+    },
+    "zh": {
+     "title": "修复保存多条字幕的问题",
+     "items": [
+      "制作视频时如果标签页被隐藏，录制会暂停，回来后继续录制。避免视频停在第一条字幕上",
+      "即使被其他窗口遮住也会继续绘制画面，后面的字幕也会进入视频",
+      "第一次打开时，下方会出现“第一次用？”提示，可以马上选择开始方式。做出内容后提示会消失，按 ✕ 就不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Correção ao salvar várias legendas",
+     "items": [
+      "Se a aba ficar oculta enquanto o vídeo é criado, a gravação pausa e continua quando você volta. Assim o vídeo não fica congelado na primeira legenda",
+      "A imagem continua sendo desenhada mesmo com outra janela por cima, então as legendas seguintes também entram no vídeo",
+      "Ao abrir pela primeira vez, uma dica \"Primeira vez?\" embaixo deixa você escolher como começar. Ela some quando você cria algo, e ✕ a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Исправлено сохранение нескольких субтитров",
+     "items": [
+      "Если вкладка скрыта во время создания видео, запись приостанавливается и продолжается, когда вы вернётесь. Видео больше не застывает на первом субтитре",
+      "Изображение продолжает рисоваться, даже если окно закрыто другим, поэтому и следующие субтитры попадают в видео",
+      "При первом открытии внизу появляется подсказка «Впервые здесь?» с вариантами начала. Она исчезает, когда вы что-то создаёте, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Birden çok altyazıyı kaydetme düzeltmesi",
+     "items": [
+      "Video yapılırken sekme gizlenirse kayıt duraklar, geri dönünce devam eder. Böylece video ilk altyazıda donup kalmaz",
+      "Başka bir pencere üstünü kapatsa da görüntü çizilmeye devam eder, böylece sonraki altyazılar da videoya girer",
+      "İlk açtığında altta \"İlk kez mi?\" ipucu çıkar ve nasıl başlayacağını hemen seçebilirsin. Bir şey yapınca kaybolur, ✕ ile bir daha görünmez"
+     ]
+    },
+    "nw": {
+     "title": "Fix for saving several subtitles",
+     "items": [
+      "If the tab gets hidden while making a video, recording pauses and continues when you come back. This stops videos from freezing on the first subtitle",
+      "The picture keeps drawing even when another window covers it, so later subtitles make it into the video",
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "자막 여러 개 저장 고침",
+     "items": [
+      "영상을 만드는 동안 탭이 가려지면 녹화를 잠깐 멈췄다가, 돌아오면 이어서 녹화해요. 첫 자막에서 화면이 멈춘 채로 저장되던 문제를 막아요",
+      "창이 다른 창에 가려져도 화면을 계속 그려서 뒤쪽 자막도 영상에 들어가요",
+      "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+     ]
+    },
+    "it": {
+     "title": "Correzione del salvataggio di più sottotitoli",
+     "items": [
+      "Se la scheda viene nascosta mentre si crea il video, la registrazione va in pausa e riprende al tuo ritorno. Il video non resta più bloccato sul primo sottotitolo",
+      "L’immagine continua a essere disegnata anche se un’altra finestra la copre, così anche i sottotitoli successivi entrano nel video",
+      "Alla prima apertura, in basso compare il suggerimento «Prima volta?» per scegliere come iniziare. Sparisce quando crei qualcosa e ✕ lo nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Poprawka zapisu wielu napisów",
+     "items": [
+      "Jeśli karta zostanie ukryta podczas tworzenia filmu, nagrywanie się wstrzymuje i wznawia po powrocie. Film nie zatrzymuje się już na pierwszym napisie",
+      "Obraz jest rysowany dalej, nawet gdy zasłania go inne okno, więc późniejsze napisy też trafiają do filmu",
+      "Przy pierwszym otwarciu na dole pojawia się podpowiedź „Pierwszy raz?”, żeby od razu wybrać sposób rozpoczęcia. Znika, gdy coś stworzysz, a ✕ ukrywa ją na stałe"
+     ]
+    },
+    "ar": {
+     "title": "إصلاح حفظ عدة ترجمات",
+     "items": [
+      "إذا اختفى التبويب أثناء صنع الفيديو يتوقف التسجيل مؤقتًا ويستمر عند عودتك. هذا يمنع تجمّد الفيديو عند الترجمة الأولى",
+      "تستمر الصورة في الرسم حتى لو غطّتها نافذة أخرى، فتدخل الترجمات اللاحقة أيضًا في الفيديو",
+      "عند الفتح لأول مرة يظهر في الأسفل تلميح «أول مرة؟» لتختار طريقة البدء مباشرة. يختفي عندما تصنع شيئًا، وزر ✕ يخفيه نهائيًا"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v42",
    "title": "편하게 쓰도록 다듬기",
@@ -16,6 +140,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, ahora puedes desplazarla de lado con la rueda del ratón sobre ella",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils est plus large que l'écran, la molette de la souris au-dessus la fait défiler latéralement",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad über ihr sie jetzt seitlich",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in allen Werkzeugen gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横に動かせます",
+      "言語選択欄を小さくし、上部バーの高さをツールごとにそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验优化",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可左右移动",
+      "缩小了语言选择框，并统一了各工具顶部栏的高度"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "A caixa de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçme kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre di lato",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in tutti gli strumenti"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، يمكنك الآن تمريره جانبيًا بعجلة الفأرة فوقه",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -35,6 +250,97 @@
       "Fry Video now has its own red accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "El color de acento de Fry Video ahora es rojo, así cada herramienta se distingue de un vistazo",
+      "Los bordes dorados de todos los botones y campos ahora son gris claro. El color queda solo en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "La couleur d'accent de Fry Video est désormais le rouge, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur ne reste que sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Eigene Farbe pro Werkzeug und dezentere Rahmen",
+     "items": [
+      "Fry Video hat jetzt die eigene Akzentfarbe Rot, so ist jedes Werkzeug auf einen Blick zu erkennen",
+      "Die goldenen Rahmen aller Schaltflächen und Felder sind jetzt hellgrau. Farbe bleibt nur beim ausgewählten Tab und wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Video のテーマカラーが赤になりました。ツールごとに色が違うので、どのツールかひと目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。選択中のタブや保存・実行などの重要なボタンにだけ色が残ります"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更简洁",
+     "items": [
+      "Fry Video 的主题色改为红色。每个工具颜色不同，一眼就能看出是哪个工具",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页和保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "A cor de destaque do Fry Video agora é vermelha, para reconhecer cada ferramenta num relance",
+      "As bordas douradas de todos os botões e campos agora são cinza-claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Video теперь свой акцентный цвет — красный, поэтому инструменты легко различать с первого взгляда",
+      "Золотые рамки всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araç başına renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Video artık kendi vurgu rengine sahip: kırmızı. Her aracın rengi farklı olduğundan hangi araç olduğu bir bakışta anlaşılır",
+      "Tüm düğme ve kutulardaki altın kenarlıklar açık griye döndü. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalır"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Il colore di accento di Fry Video ora è il rosso, così ogni strumento si riconosce a colpo d'occhio",
+      "I bordi dorati di tutti i pulsanti e i campi ora sono grigio chiaro. Il colore resta solo sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Własny kolor narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Video ma teraz własny kolor akcentu: czerwony, więc każde narzędzie rozpoznasz na pierwszy rzut oka",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح اللون المميز لـ Fry Video هو الأحمر، فيسهل التعرّف على كل أداة من النظرة الأولى",
+      "أصبحت الحدود الذهبية لكل الأزرار والحقول رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Video now has its own red accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Video의 대표 색이 빨강으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -53,6 +359,97 @@
       "Each file in the left list now has an ✕ button. Press it once and it asks to confirm, then press again within 3 seconds to delete",
       "If the file is used on the timeline, the button says how many clips will be deleted with it, and they are removed too (nothing is deleted if one is on a locked track)"
      ]
+    },
+    "es": {
+     "title": "Borrar archivos desde la lista de archivos",
+     "items": [
+      "Cada archivo de la lista de la izquierda tiene ahora un botón ✕ a la derecha. Al pulsarlo cambia a «¿Borrar?», y si lo pulsas otra vez en 3 segundos se borra",
+      "Si el archivo se usa en la línea de tiempo, avisa «También se borrarán N clips» y los borra junto con él (no borra nada si están en una pista bloqueada)"
+     ]
+    },
+    "fr": {
+     "title": "Supprimer des fichiers depuis la liste",
+     "items": [
+      "Chaque fichier de la liste de gauche a maintenant un bouton ✕ à droite. Un premier appui affiche « Supprimer ? », et un second dans les 3 secondes le supprime",
+      "Si le fichier est utilisé sur la timeline, il indique « Supprime aussi N clips » et les supprime avec lui (rien n'est supprimé s'ils sont sur une piste verrouillée)"
+     ]
+    },
+    "de": {
+     "title": "Dateien aus der Dateiliste löschen",
+     "items": [
+      "Jede Datei in der linken Liste hat jetzt rechts eine ✕-Schaltfläche. Einmal drücken zeigt „Löschen?“, ein zweites Mal innerhalb von 3 Sekunden löscht sie",
+      "Wird die Datei in der Zeitleiste verwendet, heißt es „Löscht auch N Clips“, und diese werden mitgelöscht (auf einer gesperrten Spur wird nichts gelöscht)"
+     ]
+    },
+    "ja": {
+     "title": "ファイル一覧からファイルを削除",
+     "items": [
+      "左のファイル一覧の各ファイルの右に ✕ ボタンを付けました。1 回押すと「削除しますか?」に変わり、3 秒以内にもう一度押すと削除されます",
+      "タイムラインで使っているファイルなら「クリップ N 個も削除します」と知らせ、そのクリップも一緒に削除します (ロックされたトラックにある場合は削除しません)"
+     ]
+    },
+    "zh": {
+     "title": "从文件列表删除文件",
+     "items": [
+      "左侧文件列表中每个文件右边新增 ✕ 按钮。点一次会变成“要删除吗？”，3 秒内再点一次即删除",
+      "如果时间轴上正在使用该文件，会提示“也会删除 N 个片段”，并一起删除这些片段（若在锁定的轨道上则不删除）"
+     ]
+    },
+    "pt": {
+     "title": "Excluir arquivos pela lista de arquivos",
+     "items": [
+      "Cada arquivo da lista à esquerda agora tem um botão ✕ à direita. Ao tocar uma vez, ele muda para 'Excluir?', e tocando de novo em 3 segundos o arquivo é excluído",
+      "Se o arquivo é usado na linha do tempo, avisa 'Também exclui N clipes' e os exclui junto (nada é excluído se estiver numa faixa bloqueada)"
+     ]
+    },
+    "ru": {
+     "title": "Удаление файлов из списка файлов",
+     "items": [
+      "У каждого файла в левом списке справа появилась кнопка ✕. Первое нажатие меняет её на «Удалить?», второе нажатие в течение 3 секунд удаляет файл",
+      "Если файл используется на таймлайне, кнопка сообщает «Удалит и N клипов» и удаляет их вместе с файлом (ничего не удаляется, если клип на заблокированной дорожке)"
+     ]
+    },
+    "tr": {
+     "title": "Dosya listesinden dosya silme",
+     "items": [
+      "Soldaki dosya listesinde her dosyanın sağına ✕ düğmesi eklendi. Bir kez basınca \"Silinsin mi?\" olur, 3 saniye içinde tekrar basınca silinir",
+      "Dosya zaman çizelgesinde kullanılıyorsa \"N klip de silinecek\" diye bildirir ve o klipleri de siler (kilitli bir izdeyse silmez)"
+     ]
+    },
+    "it": {
+     "title": "Eliminare file dall'elenco dei file",
+     "items": [
+      "Ogni file nell'elenco a sinistra ora ha un pulsante ✕ a destra. Alla prima pressione diventa «Eliminare?», e premendolo di nuovo entro 3 secondi il file viene eliminato",
+      "Se il file è usato sulla timeline, avvisa «Elimina anche N clip» e le elimina insieme (non elimina nulla se si trovano su una traccia bloccata)"
+     ]
+    },
+    "pl": {
+     "title": "Usuwanie plików z listy plików",
+     "items": [
+      "Każdy plik na liście po lewej ma teraz po prawej przycisk ✕. Po pierwszym naciśnięciu zmienia się w „Usunąć?”, a ponowne naciśnięcie w ciągu 3 sekund usuwa plik",
+      "Jeśli plik jest używany na osi czasu, pojawia się informacja „Usunie też N klipów” i są one usuwane razem z nim (nic nie jest usuwane, jeśli są na zablokowanej ścieżce)"
+     ]
+    },
+    "ar": {
+     "title": "حذف الملفات من قائمة الملفات",
+     "items": [
+      "أُضيف زر ✕ على يمين كل ملف في قائمة الملفات اليسرى. عند الضغط مرة يتحول إلى «حذف؟»، وعند الضغط مرة أخرى خلال 3 ثوانٍ يُحذف",
+      "إذا كان الملف مستخدمًا في الخط الزمني يُنبّه «سيُحذف أيضًا N مقطع» ويحذفها معه (لا يحذف شيئًا إذا كان في مسار مقفل)"
+     ]
+    },
+    "nw": {
+     "title": "Delete files from the file list",
+     "items": [
+      "Each file in the left list now has an ✕ button. Press it once and it asks to confirm, then press again within 3 seconds to delete",
+      "If the file is used on the timeline, the button says how many clips will be deleted with it, and they are removed too (nothing is deleted if one is on a locked track)"
+     ]
+    },
+    "gk": {
+     "title": "파일 목록에서 파일 지우기",
+     "items": [
+      "왼쪽 파일 목록의 각 파일 오른쪽에 ✕ 단추를 넣었어요. 한 번 누르면 \"지울까요?\"로 바뀌고, 3초 안에 한 번 더 누르면 지워져요",
+      "타임라인에서 쓰고 있는 파일이면 \"클립 N개도 지워요\"로 알려 주고, 그 클립도 같이 지워요 (잠긴 줄에 있으면 지우지 않아요)"
+     ]
     }
    }
   },
@@ -68,6 +465,84 @@
      "title": "Fewer stutters with many sound clips",
      "items": [
       "A reverb processor kept running for every sound or video clip even when echo and reverb were off, which made sound stutter on weaker devices (such as iPad). It is now attached only to clips that use echo or reverb"
+     ]
+    },
+    "es": {
+     "title": "Menos cortes con muchos clips de sonido",
+     "items": [
+      "Un procesador de reverberación seguía funcionando en todos los clips de sonido y vídeo aunque no usaran eco ni reverberación, lo que cortaba el sonido en dispositivos poco potentes (como iPad). Ahora solo se añade a los clips con eco o reverberación activados"
+     ]
+    },
+    "fr": {
+     "title": "Moins de coupures avec beaucoup de clips audio",
+     "items": [
+      "Un processeur de réverbération tournait sur chaque clip son ou vidéo même sans écho ni réverbération, ce qui hachait le son sur les appareils peu puissants (comme l'iPad). Il n'est plus ajouté qu'aux clips qui utilisent l'écho ou la réverbération"
+     ]
+    },
+    "de": {
+     "title": "Weniger Aussetzer bei vielen Soundclips",
+     "items": [
+      "Ein Hall-Prozessor lief bei jedem Sound- und Videoclip mit, auch ohne Echo oder Hall, wodurch der Ton auf schwächeren Geräten (z. B. iPad) stockte. Jetzt wird er nur an Clips mit aktiviertem Echo oder Hall angehängt"
+     ]
+    },
+    "ja": {
+     "title": "音のクリップが多いときの途切れを軽減",
+     "items": [
+      "エコー・リバーブを使わない音声・動画クリップにもリバーブ処理が動き続け、非力な端末 (iPad など) で音がぶつぶつ途切れていたのを、エコー・リバーブをオンにしたクリップにだけ処理を付けるようにしました"
+     ]
+    },
+    "zh": {
+     "title": "减少声音片段较多时的卡顿",
+     "items": [
+      "以前即使声音和视频片段没有使用回声或混响，混响处理器也一直在运行，导致性能较弱的设备（如 iPad）声音断断续续。现在只为开启了回声或混响的片段添加处理器"
+     ]
+    },
+    "pt": {
+     "title": "Menos travadas com muitos clipes de som",
+     "items": [
+      "Um processador de reverberação continuava rodando em todos os clipes de som e vídeo mesmo sem eco ou reverberação, o que fazia o som picotar em aparelhos mais fracos (como iPad). Agora ele só é ligado aos clipes com eco ou reverberação ativados"
+     ]
+    },
+    "ru": {
+     "title": "Меньше заиканий при большом числе звуковых клипов",
+     "items": [
+      "Процессор реверберации работал для каждого звукового и видеоклипа, даже без эха и реверберации, из-за чего звук прерывался на слабых устройствах (например, iPad). Теперь он подключается только к клипам с включённым эхом или реверберацией"
+     ]
+    },
+    "tr": {
+     "title": "Çok sayıda ses klibinde daha az takılma",
+     "items": [
+      "Yankı ve reverb kullanmayan ses ve video kliplerinde de reverb işlemcisi çalışmaya devam ediyor, zayıf cihazlarda (iPad gibi) sesin kesik kesik gelmesine yol açıyordu. Artık işlemci yalnızca yankı veya reverb açık kliplere eklenir"
+     ]
+    },
+    "it": {
+     "title": "Meno interruzioni con molte clip audio",
+     "items": [
+      "Un processore di riverbero restava attivo su ogni clip audio e video anche senza eco o riverbero, facendo saltare l'audio sui dispositivi meno potenti (come iPad). Ora viene aggiunto solo alle clip con eco o riverbero attivi"
+     ]
+    },
+    "pl": {
+     "title": "Mniej przerw przy wielu klipach dźwiękowych",
+     "items": [
+      "Procesor pogłosu działał dla każdego klipu dźwiękowego i wideo, nawet bez echa i pogłosu, przez co dźwięk się rwał na słabszych urządzeniach (np. iPad). Teraz jest dołączany tylko do klipów z włączonym echem lub pogłosem"
+     ]
+    },
+    "ar": {
+     "title": "تقطّع أقل مع كثرة المقاطع الصوتية",
+     "items": [
+      "كان معالج الصدى يعمل باستمرار على كل مقاطع الصوت والفيديو حتى دون استخدام الصدى أو الترديد، مما سبّب تقطّع الصوت على الأجهزة الضعيفة (مثل iPad). أصبح المعالج يُضاف الآن فقط إلى المقاطع التي فُعّل فيها الصدى أو الترديد"
+     ]
+    },
+    "nw": {
+     "title": "Fewer stutters with many sound clips",
+     "items": [
+      "A reverb processor kept running for every sound or video clip even when echo and reverb were off, which made sound stutter on weaker devices (such as iPad). It is now attached only to clips that use echo or reverb"
+     ]
+    },
+    "gk": {
+     "title": "소리 클립이 많을 때 끊김 줄임",
+     "items": [
+      "에코·울림을 쓰지 않는 소리·영상 클립에도 울림 처리기가 계속 돌아서 약한 기기(아이패드 등)에서 소리가 뚝뚝 끊기던 것을, 에코·울림을 켠 클립에만 처리기를 붙이게 고쳤어요"
      ]
     }
    }
@@ -87,6 +562,97 @@
       "On some devices (such as iPad) sound stuttered during playback because the playback speed was set again on every frame. It is now set only when it changes",
       "When the playback position drifted a little, the player kept jumping back to fix it. It now does that at most once every 1.5 seconds"
      ]
+    },
+    "es": {
+     "title": "Menos cortes al reproducir sonido",
+     "items": [
+      "Durante la reproducción se volvía a fijar la velocidad del sonido y el vídeo en cada instante, lo que cortaba el sonido en algunos dispositivos (como iPad). Ahora solo se fija cuando cambia",
+      "Cuando la posición de reproducción se desviaba un poco, se rebobinaba una y otra vez para corregirla. Ahora lo hace como mucho una vez cada 1.5 segundos"
+     ]
+    },
+    "fr": {
+     "title": "Moins de coupures pendant la lecture du son",
+     "items": [
+      "Pendant la lecture, la vitesse du son et de la vidéo était redéfinie à chaque instant, ce qui hachait le son sur certains appareils (comme l'iPad). Elle n'est maintenant définie que lorsqu'elle change",
+      "Quand la position de lecture dérivait un peu, le lecteur revenait sans cesse en arrière pour la corriger. Il ne le fait plus qu'au maximum une fois toutes les 1.5 secondes"
+     ]
+    },
+    "de": {
+     "title": "Weniger Tonaussetzer bei der Wiedergabe",
+     "items": [
+      "Während der Wiedergabe wurde die Geschwindigkeit von Ton und Video ständig neu gesetzt, wodurch der Ton auf manchen Geräten (z. B. iPad) stockte. Jetzt wird sie nur bei einer Änderung gesetzt",
+      "Wich die Wiedergabeposition etwas ab, wurde zur Korrektur immer wieder zurückgesprungen. Das passiert jetzt höchstens einmal alle 1.5 Sekunden"
+     ]
+    },
+    "ja": {
+     "title": "音の再生がぶつぶつ途切れるのを軽減",
+     "items": [
+      "再生中に音声・動画の再生速度を毎瞬指定し直していたため一部の端末 (iPad など) で音が途切れていたのを、速度が変わるときだけ指定するようにしました",
+      "再生位置が少しずれたときに位置を合わせようと巻き戻し続けていたのも、1.5 秒に 1 回までにしました"
+     ]
+    },
+    "zh": {
+     "title": "减少声音播放时的断断续续",
+     "items": [
+      "播放时每一刻都重新设置声音和视频的播放速度，导致部分设备（如 iPad）声音断断续续，现在只在速度改变时才设置",
+      "播放位置稍有偏差时会不断回跳校正，现在最多每 1.5 秒校正一次"
+     ]
+    },
+    "pt": {
+     "title": "Menos picotes ao reproduzir som",
+     "items": [
+      "Durante a reprodução, a velocidade do som e do vídeo era redefinida a todo instante, o que picotava o som em alguns aparelhos (como iPad). Agora ela só é definida quando muda",
+      "Quando a posição de reprodução se desviava um pouco, o player voltava sem parar para corrigir. Agora faz isso no máximo uma vez a cada 1.5 segundos"
+     ]
+    },
+    "ru": {
+     "title": "Меньше прерываний звука при воспроизведении",
+     "items": [
+      "Во время воспроизведения скорость звука и видео задавалась заново каждое мгновение, из-за чего на некоторых устройствах (например, iPad) звук прерывался. Теперь она задаётся только при изменении",
+      "Когда позиция воспроизведения немного смещалась, плеер постоянно перематывал назад для подстройки. Теперь это происходит не чаще одного раза в 1.5 секунды"
+     ]
+    },
+    "tr": {
+     "title": "Ses çalarken kesilmeler azaltıldı",
+     "items": [
+      "Çalma sırasında ses ve videonun oynatma hızı her an yeniden ayarlandığı için bazı cihazlarda (iPad gibi) ses kesik kesik geliyordu. Artık hız yalnızca değiştiğinde ayarlanır",
+      "Oynatma konumu biraz kaydığında düzeltmek için sürekli geri sarılıyordu. Artık bu en fazla 1.5 saniyede bir yapılır"
+     ]
+    },
+    "it": {
+     "title": "Meno interruzioni durante la riproduzione dell'audio",
+     "items": [
+      "Durante la riproduzione la velocità di audio e video veniva reimpostata in continuazione, facendo saltare l'audio su alcuni dispositivi (come iPad). Ora viene impostata solo quando cambia",
+      "Quando la posizione di riproduzione si spostava un po', il lettore tornava indietro di continuo per correggerla. Ora lo fa al massimo una volta ogni 1.5 secondi"
+     ]
+    },
+    "pl": {
+     "title": "Mniej przerw w odtwarzaniu dźwięku",
+     "items": [
+      "Podczas odtwarzania prędkość dźwięku i wideo była ustawiana od nowa w każdej chwili, przez co na niektórych urządzeniach (np. iPad) dźwięk się rwał. Teraz jest ustawiana tylko przy zmianie",
+      "Gdy pozycja odtwarzania nieco się rozjeżdżała, odtwarzacz ciągle cofał, by ją wyrównać. Teraz robi to najwyżej raz na 1.5 sekundy"
+     ]
+    },
+    "ar": {
+     "title": "تقليل تقطّع الصوت أثناء التشغيل",
+     "items": [
+      "كانت سرعة تشغيل الصوت والفيديو تُضبط من جديد في كل لحظة أثناء التشغيل، مما سبّب تقطّع الصوت على بعض الأجهزة (مثل iPad). أصبحت تُضبط الآن فقط عند تغيّرها",
+      "عندما كان موضع التشغيل ينحرف قليلًا كان المشغّل يرجع باستمرار لتصحيحه، وأصبح يفعل ذلك الآن مرة واحدة كل 1.5 ثانية على الأكثر"
+     ]
+    },
+    "nw": {
+     "title": "Fewer stutters when playing sound",
+     "items": [
+      "On some devices (such as iPad) sound stuttered during playback because the playback speed was set again on every frame. It is now set only when it changes",
+      "When the playback position drifted a little, the player kept jumping back to fix it. It now does that at most once every 1.5 seconds"
+     ]
+    },
+    "gk": {
+     "title": "소리 재생이 뚝뚝 끊기던 것 줄임",
+     "items": [
+      "재생 중에 소리·영상의 재생 속도를 매 순간 다시 지정해서 일부 기기(아이패드 등)에서 소리가 뚝뚝 끊기던 것을, 속도가 바뀔 때만 지정하게 고쳤어요",
+      "재생 위치가 조금 어긋났을 때 위치를 맞추려고 계속 되감던 것도 1.5초에 한 번까지만 하게 했어요"
+     ]
     }
    }
   },
@@ -102,6 +668,84 @@
      "title": "Fixed wrapping in the file list",
      "items": [
       "In the left file list, the type and length line of long sound or video files no longer breaks onto two lines"
+     ]
+    },
+    "es": {
+     "title": "Arreglado el salto de línea en la lista de archivos",
+     "items": [
+      "En la lista de archivos de la izquierda, la línea de tipo y duración de los archivos de sonido o vídeo largos ya no se parte en dos líneas"
+     ]
+    },
+    "fr": {
+     "title": "Retour à la ligne corrigé dans la liste des fichiers",
+     "items": [
+      "Dans la liste des fichiers à gauche, la ligne de type et de durée des longs fichiers audio ou vidéo ne se coupe plus sur deux lignes"
+     ]
+    },
+    "de": {
+     "title": "Zeilenumbruch in der Dateiliste behoben",
+     "items": [
+      "In der linken Dateiliste bricht die Zeile mit Typ und Länge langer Sound- oder Videodateien nicht mehr in zwei Zeilen um"
+     ]
+    },
+    "ja": {
+     "title": "ファイル一覧の文字の折り返しを修正",
+     "items": [
+      "左のファイル一覧で、長い音声・動画ファイルの種類・長さの行が 2 行に崩れていたのを 1 行に直しました"
+     ]
+    },
+    "zh": {
+     "title": "修复文件列表文字换行",
+     "items": [
+      "左侧文件列表中，较长的声音或视频文件的类型和时长一行会折成两行，现已改为一行"
+     ]
+    },
+    "pt": {
+     "title": "Corrigida a quebra de linha na lista de arquivos",
+     "items": [
+      "Na lista de arquivos à esquerda, a linha de tipo e duração de arquivos longos de som ou vídeo não quebra mais em duas linhas"
+     ]
+    },
+    "ru": {
+     "title": "Исправлен перенос строк в списке файлов",
+     "items": [
+      "В левом списке файлов строка с типом и длительностью длинных аудио- и видеофайлов больше не разбивается на две строки"
+     ]
+    },
+    "tr": {
+     "title": "Dosya listesindeki satır kayması düzeltildi",
+     "items": [
+      "Soldaki dosya listesinde uzun ses veya video dosyalarının tür ve süre satırı artık iki satıra bölünmüyor"
+     ]
+    },
+    "it": {
+     "title": "Corretto l'a capo nell'elenco dei file",
+     "items": [
+      "Nell'elenco dei file a sinistra, la riga di tipo e durata dei file audio o video lunghi non si spezza più su due righe"
+     ]
+    },
+    "pl": {
+     "title": "Poprawiono zawijanie w liście plików",
+     "items": [
+      "W liście plików po lewej wiersz z typem i długością długich plików dźwiękowych lub wideo nie łamie się już na dwie linie"
+     ]
+    },
+    "ar": {
+     "title": "إصلاح التفاف النص في قائمة الملفات",
+     "items": [
+      "في قائمة الملفات اليسرى لم يعد سطر النوع والمدة لملفات الصوت أو الفيديو الطويلة ينكسر إلى سطرين"
+     ]
+    },
+    "nw": {
+     "title": "Fixed wrapping in the file list",
+     "items": [
+      "In the left file list, the type and length line of long sound or video files no longer breaks onto two lines"
+     ]
+    },
+    "gk": {
+     "title": "파일 목록 글자 줄넘김 고침",
+     "items": [
+      "왼쪽 파일 목록에서 긴 소리·영상 파일의 종류·길이 줄이 두 줄로 깨지던 것을 한 줄로 고쳤어요"
      ]
     }
    }
@@ -119,6 +763,84 @@
      "items": [
       "Fixed sound files (mp3, m4a, wav) and video files (mp4, mov) being refused as unsupported when the computer did not report the file type. Files are now recognised by their ending (.mp3 and so on)"
      ]
+    },
+    "es": {
+     "title": "Añadir mp3 y otros archivos de sonido",
+     "items": [
+      "Se corrigió que los archivos de sonido como mp3, m4a y wav y los de vídeo mp4 y mov se rechazaran como «archivo no compatible» cuando el ordenador no informaba del tipo. Ahora se aceptan por la extensión (.mp3, etc.)"
+     ]
+    },
+    "fr": {
+     "title": "Ajout de fichiers mp3 et autres sons",
+     "items": [
+      "Les fichiers audio mp3, m4a, wav et vidéo mp4, mov étaient refusés comme « fichier non pris en charge » quand l'ordinateur n'indiquait pas leur type ; corrigé. Ils sont maintenant reconnus par leur extension (.mp3, etc.)"
+     ]
+    },
+    "de": {
+     "title": "mp3 und andere Sounddateien hinzufügen",
+     "items": [
+      "Sounddateien wie mp3, m4a und wav sowie Videodateien mp4 und mov wurden als „nicht unterstützte Datei“ abgelehnt, wenn der Computer den Dateityp nicht meldete; behoben. Jetzt werden sie an der Dateiendung (.mp3 usw.) erkannt"
+     ]
+    },
+    "ja": {
+     "title": "mp3 などの音声ファイルの追加",
+     "items": [
+      "パソコンがファイルの種類を知らせないとき、mp3・m4a・wav などの音声ファイルと mp4・mov 動画ファイルが「対応していないファイル」として拒否されていたのを修正しました。今はファイル名の末尾 (.mp3 など) を見て受け付けます"
+     ]
+    },
+    "zh": {
+     "title": "支持添加 mp3 等声音文件",
+     "items": [
+      "修复了电脑未报告文件类型时，mp3、m4a、wav 等声音文件和 mp4、mov 视频文件被当作“不支持的文件”拒绝的问题。现在会根据文件扩展名（.mp3 等）识别"
+     ]
+    },
+    "pt": {
+     "title": "Adicionar mp3 e outros arquivos de som",
+     "items": [
+      "Corrigido: arquivos de som como mp3, m4a e wav e vídeos mp4 e mov eram recusados como 'arquivo não suportado' quando o computador não informava o tipo. Agora são aceitos pela extensão (.mp3 etc.)"
+     ]
+    },
+    "ru": {
+     "title": "Добавление mp3 и других звуковых файлов",
+     "items": [
+      "Исправлено: звуковые файлы mp3, m4a, wav и видео mp4, mov отклонялись как «неподдерживаемый файл», если компьютер не сообщал тип файла. Теперь они распознаются по расширению (.mp3 и т. д.)"
+     ]
+    },
+    "tr": {
+     "title": "mp3 ve diğer ses dosyalarını ekleme",
+     "items": [
+      "Bilgisayar dosya türünü bildirmediğinde mp3, m4a, wav gibi ses dosyalarının ve mp4, mov video dosyalarının \"desteklenmeyen dosya\" diye reddedilmesi düzeltildi. Artık dosya adının sonuna (.mp3 vb.) bakılarak kabul edilir"
+     ]
+    },
+    "it": {
+     "title": "Aggiunta di mp3 e altri file audio",
+     "items": [
+      "Corretto il rifiuto di file audio come mp3, m4a e wav e video mp4 e mov come «file non supportato» quando il computer non indicava il tipo. Ora vengono riconosciuti dall'estensione (.mp3 ecc.)"
+     ]
+    },
+    "pl": {
+     "title": "Dodawanie plików mp3 i innych dźwięków",
+     "items": [
+      "Naprawiono odrzucanie plików dźwiękowych mp3, m4a, wav oraz wideo mp4, mov jako „nieobsługiwany plik”, gdy komputer nie podawał typu. Teraz są rozpoznawane po rozszerzeniu (.mp3 itd.)"
+     ]
+    },
+    "ar": {
+     "title": "إضافة ملفات mp3 وغيرها من ملفات الصوت",
+     "items": [
+      "أُصلحت مشكلة رفض ملفات الصوت مثل mp3 وm4a وwav وملفات الفيديو mp4 وmov على أنها «ملف غير مدعوم» عندما لا يحدد الكمبيوتر نوع الملف. أصبحت تُقبل الآن بحسب امتداد الاسم (.mp3 وغيره)"
+     ]
+    },
+    "nw": {
+     "title": "Adding mp3 and other sound files",
+     "items": [
+      "Fixed sound files (mp3, m4a, wav) and video files (mp4, mov) being refused as unsupported when the computer did not report the file type. Files are now recognised by their ending (.mp3 and so on)"
+     ]
+    },
+    "gk": {
+     "title": "mp3 등 소리 파일 넣기",
+     "items": [
+      "컴퓨터가 파일 종류를 알려 주지 않을 때 mp3·m4a·wav 같은 소리 파일과 mp4·mov 영상 파일이 \"지원하지 않는 파일\"로 거절되던 것을 고쳤어요. 이제 파일 이름 끝(.mp3 등)을 보고 받아요"
+     ]
     }
    }
   },
@@ -134,6 +856,84 @@
      "title": "Sideways phone layout",
      "items": [
       "On a phone held sideways the preview is bigger (the help box and side panel are shorter) and the top bar is slimmer"
+     ]
+    },
+    "es": {
+     "title": "Diseño en pantalla horizontal",
+     "items": [
+      "Con el teléfono en horizontal, la vista previa ya no queda demasiado pequeña (se acortaron el cuadro de ayuda y el panel derecho). La barra superior también es más delgada"
+     ]
+    },
+    "fr": {
+     "title": "Disposition en mode paysage",
+     "items": [
+      "Avec le téléphone à l'horizontale, l'aperçu n'est plus trop petit (la zone d'aide et le panneau de droite sont réduits). La barre du haut est aussi plus fine"
+     ]
+    },
+    "de": {
+     "title": "Layout im Querformat",
+     "items": [
+      "Bei quer gehaltenem Handy ist die Vorschau nicht mehr zu klein (Hilfefeld und rechtes Feld wurden verkleinert). Auch die obere Leiste ist schmaler"
+     ]
+    },
+    "ja": {
+     "title": "横画面の配置",
+     "items": [
+      "スマホを横向きにするとプレビューが小さすぎた問題を修正しました (案内欄と右側の欄を縮小)。上部バーも薄くなりました"
+     ]
+    },
+    "zh": {
+     "title": "横屏布局",
+     "items": [
+      "修复了手机横屏时预览太小的问题（缩小了提示框和右侧面板）。顶部栏也更窄了"
+     ]
+    },
+    "pt": {
+     "title": "Layout com a tela deitada",
+     "items": [
+      "Com o celular na horizontal, a prévia não fica mais pequena demais (a caixa de ajuda e o painel direito foram reduzidos). A barra superior também ficou mais fina"
+     ]
+    },
+    "ru": {
+     "title": "Горизонтальная раскладка",
+     "items": [
+      "Если повернуть телефон горизонтально, предпросмотр больше не слишком маленький (поле подсказки и правая панель уменьшены). Верхняя панель тоже стала тоньше"
+     ]
+    },
+    "tr": {
+     "title": "Yatay ekran düzeni",
+     "items": [
+      "Telefon yatay tutulduğunda önizlemenin çok küçük kalması düzeltildi (yardım kutusu ve sağ panel küçültüldü). Üst çubuk da daha ince"
+     ]
+    },
+    "it": {
+     "title": "Layout in orizzontale",
+     "items": [
+      "Con il telefono in orizzontale l'anteprima non è più troppo piccola (riquadro di aiuto e pannello destro ridotti). Anche la barra superiore è più sottile"
+     ]
+    },
+    "pl": {
+     "title": "Układ w poziomie",
+     "items": [
+      "Po obróceniu telefonu poziomo podgląd nie jest już za mały (pole pomocy i prawy panel zostały zmniejszone). Górny pasek jest też cieńszy"
+     ]
+    },
+    "ar": {
+     "title": "تخطيط الشاشة الأفقية",
+     "items": [
+      "أُصلحت مشكلة صِغر المعاينة عند تدوير الهاتف أفقيًا (صُغّر مربع الإرشادات واللوحة اليمنى). وأصبح الشريط العلوي أنحف أيضًا"
+     ]
+    },
+    "nw": {
+     "title": "Sideways phone layout",
+     "items": [
+      "On a phone held sideways the preview is bigger (the help box and side panel are shorter) and the top bar is slimmer"
+     ]
+    },
+    "gk": {
+     "title": "가로 화면 배치",
+     "items": [
+      "휴대폰을 가로로 눕히면 미리보기가 너무 작던 것을 고쳤어요 (안내 칸과 오른쪽 칸을 줄임). 위쪽 바도 더 얇아요"
      ]
     }
    }
@@ -155,6 +955,110 @@
       "'Add my illustration' lets you pick an SVG, PNG or WebP picture file",
       "Backspace no longer deletes a scene or text. Only the Delete key does"
      ]
+    },
+    "es": {
+     "title": "Añadir ilustraciones, borrar solo con la tecla Supr",
+     "items": [
+      "La pestaña «Insertar» tiene 10 ilustraciones (sol, nube, corazón, estrella, bocadillo, rayo, corona, visto, flecha, bandera). Al pulsar una se añade como clip de imagen en la posición del cabezal",
+      "Con «Añadir mi ilustración» también puedes insertar archivos de imagen SVG, PNG o WebP",
+      "Retroceso ya no borra escenas ni textos; solo la tecla Supr"
+     ]
+    },
+    "fr": {
+     "title": "Ajout d'illustrations, suppression uniquement avec Suppr",
+     "items": [
+      "L'onglet « Insérer » propose 10 illustrations (soleil, nuage, cœur, étoile, bulle, éclair, couronne, coche, flèche, drapeau). Un clic l'ajoute comme clip image à la tête de lecture",
+      "« Ajouter mon illustration » permet aussi d'insérer des images SVG, PNG ou WebP",
+      "Retour arrière ne supprime plus une scène ou un texte ; seule la touche Suppr le fait"
+     ]
+    },
+    "de": {
+     "title": "Illustrationen einfügen, Löschen nur mit Entf",
+     "items": [
+      "Der Tab „Einfügen“ hat 10 Illustrationen (Sonne, Wolke, Herz, Stern, Sprechblase, Blitz, Krone, Häkchen, Pfeil, Flagge). Ein Klick fügt sie als Bildclip an der Abspielposition ein",
+      "Mit „Eigene Illustration einfügen“ lassen sich auch SVG-, PNG- oder WebP-Bilddateien einfügen",
+      "Rücktaste löscht keine Szenen oder Texte mehr; nur noch die Entf-Taste"
+     ]
+    },
+    "ja": {
+     "title": "イラストの追加、削除は Delete キーのみ",
+     "items": [
+      "「挿入」タブにイラスト 10 種類 (太陽、雲、ハート、星、吹き出し、稲妻、王冠、チェック、矢印、旗) が加わりました。押すと再生ヘッドの位置に画像クリップとして入ります",
+      "「自分のイラストを追加」で SVG・PNG・WebP の画像ファイルも入れられます",
+      "シーンや文字を削除するとき、Backspace キーでは削除されなくなり、Delete キーでのみ削除されます"
+     ]
+    },
+    "zh": {
+     "title": "添加插画，只能用 Delete 键删除",
+     "items": [
+      "“插入”标签页新增 10 种插画（太阳、云、爱心、星星、对话气泡、闪电、皇冠、对勾、箭头、旗帜）。点击即可作为图片片段放到播放头位置",
+      "通过“添加我的插画”也可以放入 SVG、PNG、WebP 图片文件",
+      "删除场景或文字时，Backspace 键不再删除，只有 Delete 键才会删除"
+     ]
+    },
+    "pt": {
+     "title": "Adicionar ilustrações, apagar só com a tecla Delete",
+     "items": [
+      "A aba 'Inserir' ganhou 10 ilustrações (sol, nuvem, coração, estrela, balão de fala, raio, coroa, visto, seta, bandeira). Toque numa para adicioná-la como clipe de imagem na posição da agulha",
+      "Com 'Adicionar minha ilustração' você também pode inserir arquivos de imagem SVG, PNG ou WebP",
+      "Backspace não apaga mais cenas ou textos; só a tecla Delete"
+     ]
+    },
+    "ru": {
+     "title": "Добавление иллюстраций, удаление только клавишей Delete",
+     "items": [
+      "На вкладке «Вставка» появилось 10 иллюстраций (солнце, облако, сердце, звезда, облачко речи, молния, корона, галочка, стрелка, флаг). Нажатие добавляет её как клип-изображение в позицию курсора воспроизведения",
+      "Кнопкой «Добавить свою иллюстрацию» можно вставить и файлы изображений SVG, PNG или WebP",
+      "Backspace больше не удаляет сцены и текст — только клавиша Delete"
+     ]
+    },
+    "tr": {
+     "title": "İllüstrasyon ekleme, silme yalnızca Delete tuşuyla",
+     "items": [
+      "'Ekle' sekmesine 10 illüstrasyon geldi (güneş, bulut, kalp, yıldız, konuşma balonu, şimşek, taç, onay işareti, ok, bayrak). Basınca oynatma çubuğunun konumuna resim klibi olarak eklenir",
+      "'Kendi illüstrasyonumu ekle' ile SVG, PNG veya WebP resim dosyaları da eklenebilir",
+      "Sahne veya yazı silerken Backspace artık silmiyor; yalnızca Delete tuşu siler"
+     ]
+    },
+    "it": {
+     "title": "Aggiunta di illustrazioni, eliminazione solo con Canc",
+     "items": [
+      "La scheda «Inserisci» ha 10 illustrazioni (sole, nuvola, cuore, stella, fumetto, fulmine, corona, spunta, freccia, bandiera). Premendone una la aggiungi come clip immagine alla posizione della testina",
+      "Con «Aggiungi la mia illustrazione» puoi inserire anche file immagine SVG, PNG o WebP",
+      "Backspace non elimina più scene o testi; lo fa solo il tasto Canc"
+     ]
+    },
+    "pl": {
+     "title": "Dodawanie ilustracji, usuwanie tylko klawiszem Delete",
+     "items": [
+      "Karta „Wstaw” ma 10 ilustracji (słońce, chmura, serce, gwiazda, dymek, błyskawica, korona, ptaszek, strzałka, flaga). Kliknięcie dodaje ją jako klip obrazu w miejscu głowicy odtwarzania",
+      "Przyciskiem „Dodaj własną ilustrację” można też wstawić pliki obrazów SVG, PNG lub WebP",
+      "Backspace nie usuwa już scen ani tekstów; robi to tylko klawisz Delete"
+     ]
+    },
+    "ar": {
+     "title": "إضافة رسوم توضيحية، والحذف بمفتاح Delete فقط",
+     "items": [
+      "أصبح في تبويب «إدراج» 10 رسوم توضيحية (شمس، سحابة، قلب، نجمة، فقاعة كلام، برق، تاج، علامة صح، سهم، علم). عند الضغط على أحدها يُضاف كمقطع صورة عند موضع مؤشر التشغيل",
+      "يمكنك عبر «إضافة رسمي التوضيحي» إدراج ملفات صور SVG وPNG وWebP أيضًا",
+      "لم يعد مفتاح Backspace يحذف المشاهد أو النصوص، والحذف الآن بمفتاح Delete فقط"
+     ]
+    },
+    "nw": {
+     "title": "Add illustrations, delete only with the Delete key",
+     "items": [
+      "The Insert tab has 10 illustrations (sun, cloud, heart, star, speech bubble, lightning, crown, check, arrow, flag). Press one to add it as a picture clip at the playhead",
+      "'Add my illustration' lets you pick an SVG, PNG or WebP picture file",
+      "Backspace no longer deletes a scene or text. Only the Delete key does"
+     ]
+    },
+    "gk": {
+     "title": "일러스트 넣기, 지우기는 Delete 키만",
+     "items": [
+      "「넣기」 탭에 일러스트 10가지(해, 구름, 하트, 별, 말풍선, 번개, 왕관, 체크, 화살표, 깃발)가 생겼어요. 누르면 재생 막대 위치에 그림 클립으로 들어가요",
+      "「내 일러스트 넣기」로 SVG·PNG·WebP 그림 파일도 넣을 수 있어요",
+      "장면이나 글자를 지울 때 Backspace 키로는 더 이상 지워지지 않고 Delete 키로만 지워져요"
+     ]
     }
    }
   },
@@ -170,6 +1074,84 @@
      "title": "AI script and subtitle translation",
      "items": [
       "Project tab \"✨ AI 대본·자막 번역\": write a topic to get a scene-by-scene script, or translate the current subtitles; the result goes into the bulk subtitle box with times"
+     ]
+    },
+    "es": {
+     "title": "Guion con IA y traducción de subtítulos",
+     "items": [
+      "Pestaña Proyecto, «✨ Guion IA · traducir subtítulos»: escribe un tema para obtener un guion por escenas, o traduce los subtítulos actuales al idioma elegido; el resultado va al cuadro «Añadir subtítulos en bloque» con sus tiempos"
+     ]
+    },
+    "fr": {
+     "title": "Script par IA et traduction des sous-titres",
+     "items": [
+      "Onglet Projet, « ✨ Script IA · traduire les sous-titres » : saisissez un sujet pour obtenir un script scène par scène, ou traduisez les sous-titres actuels dans la langue choisie ; le résultat est placé avec les temps dans la zone « Ajouter des sous-titres en bloc »"
+     ]
+    },
+    "de": {
+     "title": "KI-Drehbuch und Untertitelübersetzung",
+     "items": [
+      "Projekt-Tab „✨ KI-Drehbuch · Untertitel übersetzen“: Ein Thema eingeben ergibt ein Drehbuch Szene für Szene, oder die aktuellen Untertitel werden in die gewählte Sprache übersetzt; das Ergebnis landet mit Zeiten im Feld „Untertitel gesammelt einfügen“"
+     ]
+    },
+    "ja": {
+     "title": "AI 台本作成・字幕翻訳",
+     "items": [
+      "プロジェクトタブ「✨ AI 台本・字幕翻訳」: テーマを書くとシーンごとの台本を、今の字幕は選んだ言語に翻訳して、「字幕をまとめて入れる」欄に時間付きで入れます"
+     ]
+    },
+    "zh": {
+     "title": "AI 生成脚本、翻译字幕",
+     "items": [
+      "项目标签页“✨ AI 脚本·字幕翻译”：输入主题即可生成分场景脚本，也可把当前字幕翻译成所选语言，结果会连同时间一起放进“批量添加字幕”框"
+     ]
+    },
+    "pt": {
+     "title": "Roteiro com IA e tradução de legendas",
+     "items": [
+      "Aba Projeto, '✨ Roteiro IA · traduzir legendas': escreva um tema para gerar um roteiro cena a cena, ou traduza as legendas atuais para o idioma escolhido; o resultado vai para a caixa 'Adicionar legendas em lote' com os tempos"
+     ]
+    },
+    "ru": {
+     "title": "Сценарий от ИИ и перевод субтитров",
+     "items": [
+      "Вкладка «Проект», «✨ Сценарий ИИ · перевод субтитров»: напишите тему, чтобы получить сценарий по сценам, или переведите текущие субтитры на выбранный язык; результат вместе со временем попадает в поле «Добавить субтитры списком»"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ ile senaryo ve altyazı çevirisi",
+     "items": [
+      "Proje sekmesi '✨ YZ senaryo · altyazı çevirisi': bir konu yazınca sahne sahne senaryo oluşturur ya da mevcut altyazıları seçilen dile çevirir; sonuç zamanlarıyla birlikte 'Toplu altyazı ekle' kutusuna yerleşir"
+     ]
+    },
+    "it": {
+     "title": "Copione con IA e traduzione dei sottotitoli",
+     "items": [
+      "Scheda Progetto, «✨ Copione IA · traduzione sottotitoli»: scrivi un tema per ottenere un copione scena per scena, oppure traduci i sottotitoli attuali nella lingua scelta; il risultato finisce con i tempi nella casella «Aggiungi sottotitoli in blocco»"
+     ]
+    },
+    "pl": {
+     "title": "Scenariusz z AI i tłumaczenie napisów",
+     "items": [
+      "Karta Projekt, „✨ Scenariusz AI · tłumaczenie napisów”: wpisz temat, aby dostać scenariusz scena po scenie, albo przetłumacz obecne napisy na wybrany język; wynik trafia z czasami do pola „Wstaw napisy hurtem”"
+     ]
+    },
+    "ar": {
+     "title": "إنشاء نص بالذكاء الاصطناعي وترجمة الترجمات النصية",
+     "items": [
+      "في تبويب المشروع «✨ نص بالذكاء الاصطناعي · ترجمة الترجمات»: اكتب موضوعًا لتحصل على نص مقسّم حسب المشاهد، أو ترجم الترجمات الحالية إلى اللغة المختارة، وتوضع النتيجة مع التوقيتات في خانة «إدراج الترجمات دفعة واحدة»"
+     ]
+    },
+    "nw": {
+     "title": "AI script and subtitle translation",
+     "items": [
+      "Project tab \"✨ AI 대본·자막 번역\": write a topic to get a scene-by-scene script, or translate the current subtitles; the result goes into the bulk subtitle box with times"
+     ]
+    },
+    "gk": {
+     "title": "AI 대본 만들기·자막 번역",
+     "items": [
+      "프로젝트 탭 '✨ AI 대본·자막 번역': 주제를 쓰면 장면별 대본을, 지금 자막은 고른 언어로 번역해서 '자막 한꺼번에 넣기' 칸에 시간과 함께 넣어 줘요"
      ]
     }
    }
@@ -2998,7 +3980,148 @@
    "date": "2026-11-05",
    "build": "v2",
    "title": "Fry Video 2: 더 많은 편집 기능",
-   "tr": {"en": {"title": "Fry Video 2: more editing features", "items": ["7 transition effects between clips: fade, push, wipe, grow, spin and others", "Motion (keyframes): set the start and end position, size and rotation to animate", "Chroma key (removes a green background), shape clips (heart, star, circle, square and more) and emoji", "Sound waveform shown inside the clip; record directly with the microphone", "Paste several lines of subtitles at once and place them with timing"]}},
+   "tr": {
+    "en": {
+     "title": "Fry Video 2: more editing features",
+     "items": [
+      "7 transition effects between clips: fade, push, wipe, grow, spin and others",
+      "Motion (keyframes): set the start and end position, size and rotation to animate",
+      "Chroma key (removes a green background), shape clips (heart, star, circle, square and more) and emoji",
+      "Sound waveform shown inside the clip; record directly with the microphone",
+      "Paste several lines of subtitles at once and place them with timing"
+     ]
+    },
+    "es": {
+     "title": "Fry Video 2: más funciones de edición",
+     "items": [
+      "7 efectos de transición entre clips (fundido, empujar, barrido, ampliar, girar)",
+      "Movimiento (fotogramas clave): define posición, tamaño y rotación al inicio y al final para animar",
+      "Croma (quita el fondo verde), clips de formas (corazón, estrella, círculo, cuadrado, etc.) y emojis",
+      "Forma de onda del sonido dentro del clip y grabación directa con el micrófono",
+      "Pega varias líneas de subtítulos a la vez y colócalas con sus tiempos"
+     ]
+    },
+    "fr": {
+     "title": "Fry Video 2 : plus de fonctions de montage",
+     "items": [
+      "7 effets de transition entre clips (fondu, poussée, balayage, agrandissement, rotation)",
+      "Mouvement (images clés) : définissez position, taille et rotation au début et à la fin pour animer",
+      "Incrustation (suppression du fond vert), clips de formes (cœur, étoile, cercle, carré, etc.) et émojis",
+      "Forme d'onde du son affichée dans le clip, enregistrement direct au micro",
+      "Collez plusieurs lignes de sous-titres d'un coup et placez-les avec leurs temps"
+     ]
+    },
+    "de": {
+     "title": "Fry Video 2: mehr Schnittfunktionen",
+     "items": [
+      "7 Übergangseffekte zwischen Clips (Überblenden, Schieben, Wischen, Vergrößern, Drehen)",
+      "Bewegung (Keyframes): Position, Größe und Drehung für Anfang und Ende festlegen und animieren",
+      "Chroma Key (entfernt grünen Hintergrund), Formclips (Herz, Stern, Kreis, Quadrat usw.) und Emojis",
+      "Ton-Wellenform im Clip sichtbar, direkte Aufnahme mit dem Mikrofon",
+      "Mehrere Untertitelzeilen auf einmal einfügen und zeitlich platzieren"
+     ]
+    },
+    "ja": {
+     "title": "Fry Video 2: さらに多くの編集機能",
+     "items": [
+      "クリップ間のトランジション効果 7 種類 (フェード・プッシュ・ワイプ・ズーム・回転)",
+      "動き (キーフレーム): 開始と終了の位置・大きさ・回転を決めて動かす",
+      "クロマキー (緑の背景を消す)、図形クリップ (ハート・星・円・四角など) と絵文字の追加",
+      "音の波形がクリップ内に表示され、マイクで直接録音",
+      "字幕を複数行まとめて貼り付け、時間に合わせて配置"
+     ]
+    },
+    "zh": {
+     "title": "Fry Video 2：更多编辑功能",
+     "items": [
+      "片段之间的 7 种转场效果（淡入淡出、推入、擦除、放大、旋转）",
+      "运动（关键帧）：设定开始和结束的位置、大小和旋转来制作动画",
+      "抠像（去除绿色背景）、形状片段（爱心、星星、圆形、方形等）和表情符号",
+      "片段内显示声音波形，可直接用麦克风录音",
+      "一次粘贴多行字幕并按时间放置"
+     ]
+    },
+    "pt": {
+     "title": "Fry Video 2: mais recursos de edição",
+     "items": [
+      "7 efeitos de transição entre clipes (esmaecer, empurrar, varrer, ampliar, girar)",
+      "Movimento (quadros-chave): defina posição, tamanho e rotação no início e no fim para animar",
+      "Chroma key (remove o fundo verde), clipes de formas (coração, estrela, círculo, quadrado etc.) e emojis",
+      "Forma de onda do som dentro do clipe e gravação direta pelo microfone",
+      "Cole várias linhas de legenda de uma vez e posicione-as com os tempos"
+     ]
+    },
+    "ru": {
+     "title": "Fry Video 2: больше функций монтажа",
+     "items": [
+      "7 эффектов перехода между клипами (затухание, сдвиг, шторка, увеличение, вращение)",
+      "Движение (ключевые кадры): задайте положение, размер и поворот в начале и в конце для анимации",
+      "Хромакей (удаление зелёного фона), клипы-фигуры (сердце, звезда, круг, квадрат и др.) и эмодзи",
+      "Звуковая волна видна внутри клипа, запись прямо с микрофона",
+      "Вставка нескольких строк субтитров сразу с расстановкой по времени"
+     ]
+    },
+    "tr": {
+     "title": "Fry Video 2: daha fazla düzenleme özelliği",
+     "items": [
+      "Klipler arasında 7 geçiş efekti (solma, itme, silme, büyüme, dönme)",
+      "Hareket (ana kareler): başlangıç ve bitişteki konum, boyut ve dönüşü belirleyip canlandırma",
+      "Krom anahtar (yeşil arka planı silme), şekil klipleri (kalp, yıldız, daire, kare vb.) ve emoji ekleme",
+      "Ses dalga biçimi klibin içinde görünür, mikrofonla doğrudan kayıt",
+      "Birden çok altyazı satırını tek seferde yapıştırıp zamanlamasıyla yerleştirme"
+     ]
+    },
+    "it": {
+     "title": "Fry Video 2: più funzioni di montaggio",
+     "items": [
+      "7 effetti di transizione tra clip (dissolvenza, spinta, tendina, ingrandimento, rotazione)",
+      "Movimento (fotogrammi chiave): imposta posizione, dimensione e rotazione iniziali e finali per animare",
+      "Chroma key (rimuove lo sfondo verde), clip di forme (cuore, stella, cerchio, quadrato ecc.) ed emoji",
+      "Forma d'onda dell'audio visibile nella clip, registrazione diretta dal microfono",
+      "Incolla più righe di sottotitoli in una volta e posizionale con i tempi"
+     ]
+    },
+    "pl": {
+     "title": "Fry Video 2: więcej funkcji montażu",
+     "items": [
+      "7 efektów przejścia między klipami (przenikanie, wypychanie, wycieranie, powiększanie, obrót)",
+      "Ruch (klatki kluczowe): ustaw pozycję, rozmiar i obrót na początku i końcu, aby animować",
+      "Kluczowanie kolorem (usuwa zielone tło), klipy kształtów (serce, gwiazda, koło, kwadrat itd.) i emoji",
+      "Przebieg dźwięku widoczny w klipie, nagrywanie wprost z mikrofonu",
+      "Wklejanie wielu linii napisów naraz z ustawieniem czasów"
+     ]
+    },
+    "ar": {
+     "title": "Fry Video 2: مزيد من ميزات التحرير",
+     "items": [
+      "7 تأثيرات انتقال بين المقاطع (تلاشٍ، دفع، مسح، تكبير، دوران)",
+      "الحركة (الإطارات المفتاحية): حدّد الموضع والحجم والدوران في البداية والنهاية لتحريك العنصر",
+      "مفتاح الكروما (إزالة الخلفية الخضراء)، ومقاطع الأشكال (قلب، نجمة، دائرة، مربع وغيرها) والرموز التعبيرية",
+      "يظهر شكل موجة الصوت داخل المقطع، مع التسجيل مباشرة بالميكروفون",
+      "لصق عدة أسطر من الترجمات النصية دفعة واحدة ووضعها حسب التوقيت"
+     ]
+    },
+    "nw": {
+     "title": "Fry Video 2: more editing features",
+     "items": [
+      "7 transition effects between clips: fade, push, wipe, grow, spin and others",
+      "Motion (keyframes): set the start and end position, size and rotation to animate",
+      "Chroma key (removes a green background), shape clips (heart, star, circle, square and more) and emoji",
+      "Sound waveform shown inside the clip; record directly with the microphone",
+      "Paste several lines of subtitles at once and place them with timing"
+     ]
+    },
+    "gk": {
+     "title": "Fry Video 2: 더 많은 편집 기능",
+     "items": [
+      "클립 사이 이어지는 효과 7가지(서서히·밀기·닦기·커지며·돌며)",
+      "움직임(키프레임): 시작과 끝의 위치·크기·회전을 정해 움직이게",
+      "크로마키(초록 배경 지우기), 도형 클립(하트·별·원·네모 등)과 이모지 넣기",
+      "소리 파형이 클립 안에 보이고, 마이크로 바로 녹음",
+      "자막 여러 줄을 한 번에 붙여 넣어 시간 맞춰 넣기"
+     ]
+    }
+   },
    "items": [
     "클립 사이 이어지는 효과 7가지(서서히·밀기·닦기·커지며·돌며)",
     "움직임(키프레임): 시작과 끝의 위치·크기·회전을 정해 움직이게",
@@ -3011,7 +4134,162 @@
    "date": "2026-11-05",
    "build": "v1",
    "title": "Fry Video 첫 공개",
-   "tr": {"en": {"title": "Fry Video first release", "items": ["Add video, picture and sound files and drag them on the timeline; drag the ends to shorten, cut at the playhead, duplicate and delete", "Two video lines (video and overlay), a text line and a sound line. Layer video over video and change size, position and opacity", "Text (subtitles): size, colour, outline, text box, position, and fade, slide up, from side, grow, pop and one-letter-at-a-time effects", "Volume, fade in and out, speed from 0.25 to 4 times, 7 colour effects (black and white, old photo, sharpen and more), plus brightness, contrast, saturation and blur", "Aspect ratio 16:9, 9:16, 1:1, 4:3 or 21:9; save the current frame as PNG", "Export the finished video as mp4 or webm (recorded by playing from start to end); files and edits saved automatically on this device"]}},
+   "tr": {
+    "en": {
+     "title": "Fry Video first release",
+     "items": [
+      "Add video, picture and sound files and drag them on the timeline; drag the ends to shorten, cut at the playhead, duplicate and delete",
+      "Two video lines (video and overlay), a text line and a sound line. Layer video over video and change size, position and opacity",
+      "Text (subtitles): size, colour, outline, text box, position, and fade, slide up, from side, grow, pop and one-letter-at-a-time effects",
+      "Volume, fade in and out, speed from 0.25 to 4 times, 7 colour effects (black and white, old photo, sharpen and more), plus brightness, contrast, saturation and blur",
+      "Aspect ratio 16:9, 9:16, 1:1, 4:3 or 21:9; save the current frame as PNG",
+      "Export the finished video as mp4 or webm (recorded by playing from start to end); files and edits saved automatically on this device"
+     ]
+    },
+    "es": {
+     "title": "Primera versión de Fry Video",
+     "items": [
+      "Añade archivos de vídeo, imagen y sonido y arrástralos en la línea de tiempo; arrastra los extremos para acortar, corta en el cabezal, duplica y borra",
+      "Dos pistas de vídeo (vídeo y superposición), una de texto y una de sonido. Superpón vídeo sobre vídeo y cambia tamaño, posición y opacidad",
+      "Texto (subtítulos): tamaño, color, contorno, cuadro de texto, posición y efectos de fundido, subir, desde el lado, ampliar, pop y letra a letra",
+      "Volumen, fundido de entrada y salida, velocidad de 0.25 a 4x, 7 efectos de color (blanco y negro, foto antigua, nitidez, etc.) y brillo, contraste, saturación y desenfoque",
+      "Relación de aspecto 16:9, 9:16, 1:1, 4:3 o 21:9; guarda el fotograma actual como PNG",
+      "Exporta el vídeo final en mp4 o webm (se graba reproduciéndolo de principio a fin); los archivos y la edición se guardan automáticamente en este dispositivo"
+     ]
+    },
+    "fr": {
+     "title": "Première version de Fry Video",
+     "items": [
+      "Ajoutez des fichiers vidéo, image et son et faites-les glisser sur la timeline ; tirez les extrémités pour raccourcir, coupez à la tête de lecture, dupliquez et supprimez",
+      "Deux pistes vidéo (vidéo et superposition), une piste texte et une piste son. Superposez une vidéo sur une autre et changez taille, position et opacité",
+      "Texte (sous-titres) : taille, couleur, contour, encadré, position, et effets fondu, montée, depuis le côté, agrandissement, pop et lettre par lettre",
+      "Volume, fondu en entrée et en sortie, vitesse de 0.25 à 4x, 7 effets de couleur (noir et blanc, photo ancienne, netteté, etc.) plus luminosité, contraste, saturation et flou",
+      "Format 16:9, 9:16, 1:1, 4:3 ou 21:9 ; enregistrer l'image actuelle en PNG",
+      "Exportez la vidéo finale en mp4 ou webm (enregistrée en la lisant du début à la fin) ; fichiers et montage enregistrés automatiquement sur cet appareil"
+     ]
+    },
+    "de": {
+     "title": "Erste Version von Fry Video",
+     "items": [
+      "Video-, Bild- und Sounddateien hinzufügen und auf der Zeitleiste verschieben; Enden ziehen zum Kürzen, an der Abspielposition schneiden, duplizieren und löschen",
+      "Zwei Videospuren (Video und Overlay), eine Textspur und eine Tonspur. Video über Video legen und Größe, Position und Deckkraft ändern",
+      "Text (Untertitel): Größe, Farbe, Kontur, Textfeld, Position sowie Effekte Einblenden, Hochgleiten, von der Seite, Vergrößern, Pop und Buchstabe für Buchstabe",
+      "Lautstärke, Ein- und Ausblenden, Geschwindigkeit 0.25- bis 4-fach, 7 Farbeffekte (Schwarzweiß, altes Foto, Schärfen usw.) sowie Helligkeit, Kontrast, Sättigung und Weichzeichnen",
+      "Seitenverhältnis 16:9, 9:16, 1:1, 4:3 oder 21:9; aktuelles Bild als PNG speichern",
+      "Fertiges Video als mp4 oder webm exportieren (wird beim Abspielen von Anfang bis Ende aufgenommen); Dateien und Bearbeitung werden automatisch auf diesem Gerät gespeichert"
+     ]
+    },
+    "ja": {
+     "title": "Fry Video 初公開",
+     "items": [
+      "動画・画像・音声ファイルを入れてタイムラインでドラッグ移動、両端をドラッグして短縮、再生ヘッドの位置でカット、複製・削除",
+      "動画トラック 2 本 (動画・オーバーレイ)、文字トラック、音声トラック。動画の上に動画を重ねて大きさ・位置・透明度を変更",
+      "文字 (字幕): 大きさ・色・縁取り・テキストボックス・位置と、フェード・せり上がり・横から・ズーム・ポン・1 文字ずつの効果",
+      "音量、フェードイン・フェードアウト、速度 0.25〜4 倍、色効果 7 種類 (白黒・セピア・シャープなど) と明るさ・コントラスト・彩度・ぼかし",
+      "画面比率 16:9・9:16・1:1・4:3・21:9、今の場面を PNG で保存",
+      "完成した動画を mp4 または webm でダウンロード (最初から最後まで再生しながら録画)、ファイルと編集内容はこの端末に自動保存"
+     ]
+    },
+    "zh": {
+     "title": "Fry Video 首次发布",
+     "items": [
+      "添加视频、图片和声音文件，在时间轴上拖动；拖动两端缩短，在播放头位置剪切，复制和删除",
+      "两条视频轨（视频、叠加）、文字轨和声音轨。可在视频上叠加视频并调整大小、位置和透明度",
+      "文字（字幕）：大小、颜色、描边、文本框、位置，以及淡入、上升、侧入、放大、弹出、逐字等效果",
+      "音量、淡入淡出、0.25~4 倍速、7 种色彩效果（黑白、老照片、锐化等），以及亮度、对比度、饱和度和模糊",
+      "画面比例 16:9、9:16、1:1、4:3、21:9，可将当前画面保存为 PNG",
+      "将成品视频导出为 mp4 或 webm（从头到尾播放并录制），文件和编辑内容自动保存在本设备上"
+     ]
+    },
+    "pt": {
+     "title": "Primeira versão do Fry Video",
+     "items": [
+      "Adicione arquivos de vídeo, imagem e som e arraste-os na linha do tempo; arraste as pontas para encurtar, corte na agulha, duplique e exclua",
+      "Duas faixas de vídeo (vídeo e sobreposição), uma de texto e uma de som. Sobreponha vídeo sobre vídeo e mude tamanho, posição e opacidade",
+      "Texto (legendas): tamanho, cor, contorno, caixa de texto, posição e efeitos de esmaecer, subir, pelo lado, ampliar, pop e letra por letra",
+      "Volume, fade in e fade out, velocidade de 0.25 a 4x, 7 efeitos de cor (preto e branco, foto antiga, nitidez etc.) e brilho, contraste, saturação e desfoque",
+      "Proporção 16:9, 9:16, 1:1, 4:3 ou 21:9; salve o quadro atual como PNG",
+      "Exporte o vídeo final em mp4 ou webm (gravado tocando do início ao fim); arquivos e edições salvos automaticamente neste dispositivo"
+     ]
+    },
+    "ru": {
+     "title": "Первый выпуск Fry Video",
+     "items": [
+      "Добавляйте видео, изображения и звук и перетаскивайте их на таймлайне; тяните края, чтобы укоротить, режьте в позиции курсора, дублируйте и удаляйте",
+      "Две видеодорожки (видео и наложение), текстовая и звуковая дорожки. Накладывайте видео на видео и меняйте размер, положение и прозрачность",
+      "Текст (субтитры): размер, цвет, обводка, плашка, положение и эффекты появления, подъёма, выезда сбоку, увеличения, «поп» и по одной букве",
+      "Громкость, плавное нарастание и затухание, скорость от 0.25 до 4x, 7 цветовых эффектов (чёрно-белый, старое фото, резкость и др.), а также яркость, контраст, насыщенность и размытие",
+      "Соотношение сторон 16:9, 9:16, 1:1, 4:3 или 21:9; сохранение текущего кадра в PNG",
+      "Экспорт готового видео в mp4 или webm (записывается при воспроизведении от начала до конца); файлы и правки автоматически сохраняются на этом устройстве"
+     ]
+    },
+    "tr": {
+     "title": "Fry Video ilk sürüm",
+     "items": [
+      "Video, resim ve ses dosyaları ekleyip zaman çizelgesinde sürükleyin; uçlarını sürükleyerek kısaltın, oynatma çubuğunda kesin, çoğaltın ve silin",
+      "İki video izi (video ve bindirme), bir yazı izi ve bir ses izi. Videonun üstüne video bindirip boyut, konum ve saydamlığı değiştirin",
+      "Yazı (altyazı): boyut, renk, kenar çizgisi, yazı kutusu, konum ve solma, yukarı kayma, yandan gelme, büyüme, pop ve harf harf efektleri",
+      "Ses düzeyi, yavaşça açılma ve kapanma, 0.25-4 kat hız, 7 renk efekti (siyah beyaz, eski fotoğraf, keskinleştirme vb.) ile parlaklık, kontrast, doygunluk ve bulanıklık",
+      "En boy oranı 16:9, 9:16, 1:1, 4:3 veya 21:9; geçerli kareyi PNG olarak kaydetme",
+      "Bitmiş videoyu mp4 veya webm olarak indirin (baştan sona oynatılarak kaydedilir); dosyalar ve düzenlemeler bu cihaza otomatik kaydedilir"
+     ]
+    },
+    "it": {
+     "title": "Prima versione di Fry Video",
+     "items": [
+      "Aggiungi file video, immagine e audio e trascinali sulla timeline; trascina le estremità per accorciare, taglia alla testina, duplica ed elimina",
+      "Due tracce video (video e sovrapposizione), una traccia testo e una audio. Sovrapponi video a video e cambia dimensione, posizione e opacità",
+      "Testo (sottotitoli): dimensione, colore, contorno, riquadro, posizione ed effetti dissolvenza, salita, dal lato, ingrandimento, pop e lettera per lettera",
+      "Volume, dissolvenza in entrata e in uscita, velocità da 0.25 a 4x, 7 effetti colore (bianco e nero, foto d'epoca, nitidezza ecc.) più luminosità, contrasto, saturazione e sfocatura",
+      "Proporzioni 16:9, 9:16, 1:1, 4:3 o 21:9; salva il fotogramma corrente come PNG",
+      "Esporta il video finito in mp4 o webm (registrato riproducendolo dall'inizio alla fine); file e modifiche salvati automaticamente su questo dispositivo"
+     ]
+    },
+    "pl": {
+     "title": "Pierwsze wydanie Fry Video",
+     "items": [
+      "Dodawaj pliki wideo, obrazów i dźwięku i przeciągaj je na osi czasu; przeciągaj końce, by skracać, tnij w miejscu głowicy, duplikuj i usuwaj",
+      "Dwie ścieżki wideo (wideo i nakładka), ścieżka tekstu i ścieżka dźwięku. Nakładaj wideo na wideo i zmieniaj rozmiar, pozycję i przezroczystość",
+      "Tekst (napisy): rozmiar, kolor, obrys, ramka tekstu, pozycja oraz efekty przenikania, wjazdu w górę, z boku, powiększenia, pop i litera po literze",
+      "Głośność, płynne narastanie i wyciszanie, prędkość od 0.25 do 4x, 7 efektów kolorów (czarno-biały, stare zdjęcie, wyostrzenie itd.) oraz jasność, kontrast, nasycenie i rozmycie",
+      "Proporcje 16:9, 9:16, 1:1, 4:3 lub 21:9; zapis bieżącej klatki jako PNG",
+      "Eksport gotowego wideo do mp4 lub webm (nagrywane podczas odtwarzania od początku do końca); pliki i edycja zapisują się automatycznie na tym urządzeniu"
+     ]
+    },
+    "ar": {
+     "title": "الإصدار الأول من Fry Video",
+     "items": [
+      "أضف ملفات الفيديو والصور والصوت واسحبها على الخط الزمني؛ اسحب الطرفين للتقصير، وقصّ عند موضع مؤشر التشغيل، وانسخ واحذف",
+      "مساران للفيديو (فيديو وتراكب)، ومسار للنص، ومسار للصوت. ضع فيديو فوق فيديو وغيّر الحجم والموضع والشفافية",
+      "النص (الترجمات): الحجم واللون والحدّ ومربع النص والموضع، وتأثيرات التلاشي والصعود والدخول من الجانب والتكبير والظهور المفاجئ وحرفًا بحرف",
+      "مستوى الصوت، والتلاشي دخولًا وخروجًا، والسرعة من 0.25 إلى 4 أضعاف، و7 تأثيرات لونية (أبيض وأسود، صورة قديمة، زيادة الحدّة وغيرها) مع السطوع والتباين والتشبع والتمويه",
+      "نسبة العرض إلى الارتفاع 16:9 أو 9:16 أو 1:1 أو 4:3 أو 21:9؛ وحفظ المشهد الحالي بصيغة PNG",
+      "صدّر الفيديو النهائي بصيغة mp4 أو webm (يُسجَّل أثناء تشغيله من البداية إلى النهاية)؛ وتُحفظ الملفات والتعديلات تلقائيًا على هذا الجهاز"
+     ]
+    },
+    "nw": {
+     "title": "Fry Video first release",
+     "items": [
+      "Add video, picture and sound files and drag them on the timeline; drag the ends to shorten, cut at the playhead, duplicate and delete",
+      "Two video lines (video and overlay), a text line and a sound line. Layer video over video and change size, position and opacity",
+      "Text (subtitles): size, colour, outline, text box, position, and fade, slide up, from side, grow, pop and one-letter-at-a-time effects",
+      "Volume, fade in and out, speed from 0.25 to 4 times, 7 colour effects (black and white, old photo, sharpen and more), plus brightness, contrast, saturation and blur",
+      "Aspect ratio 16:9, 9:16, 1:1, 4:3 or 21:9; save the current frame as PNG",
+      "Export the finished video as mp4 or webm (recorded by playing from start to end); files and edits saved automatically on this device"
+     ]
+    },
+    "gk": {
+     "title": "Fry Video 첫 공개",
+     "items": [
+      "영상·그림·소리 파일을 넣고 타임라인에서 끌어 옮기기, 양 끝을 끌어 줄이기, 재생 막대 위치에서 자르기, 복제·지우기",
+      "영상 두 줄(영상·겹침), 글자 줄, 소리 줄. 영상 위에 영상을 겹치고 크기·위치·투명도 바꾸기",
+      "글자(자막): 크기·색·테두리·글자 상자·위치와 서서히·올라옴·옆에서·커지며·톡·한 글자씩 효과",
+      "소리 크기, 서서히 커지고 작아지기, 빠르기 0.25~4배, 색 효과 7가지(흑백·옛날 사진·선명하게 등)와 밝기·대비·색 진하기·흐리게",
+      "화면 비율 16:9·9:16·1:1·4:3·21:9, 지금 장면 PNG로 저장",
+      "완성 영상을 mp4 또는 webm으로 받기(처음부터 끝까지 재생하며 녹화), 파일과 편집 내용은 이 기기에 자동 저장"
+     ]
+    }
+   },
    "items": [
     "영상·그림·소리 파일을 넣고 타임라인에서 끌어 옮기기, 양 끝을 끌어 줄이기, 재생 막대 위치에서 자르기, 복제·지우기",
     "영상 두 줄(영상·겹침), 글자 줄, 소리 줄. 영상 위에 영상을 겹치고 크기·위치·투명도 바꾸기",

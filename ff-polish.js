@@ -12,12 +12,12 @@
   },{passive:false});
 
 /* Start hint: while a document is empty, a small bar at the bottom offers the ways to begin. It is not a popup: it never blocks the page,
-   disappears as soon as anything is typed, drawn or opened, and the X hides it for good. window.FFStartHint({id, isEmpty, buttons:[[label,fn],...]}) */
+   disappears as soon as anything is typed, drawn or opened, and the X hides it for good. window.FFStartHint({id, isEmpty, buttons:[[label,fn,translations],...]}); translations is the English text or a full FFT row [en,es,fr,de,ja,zh,pt,ru,tr,nw,gk,it,pl,ar] */
 window.FFStartHint=function(o){
   var hid=false; try{ hid=localStorage.getItem('ffstart.'+o.id)==='1'; }catch(e){}
   if(hid) return;
   var T=function(x){ return window.FFT&&FFT.T?FFT.T(x):x; };
-  if(window.FFT&&FFT.add){ try{ var add={}; add['처음이세요? 이렇게 시작해요']=['First time? Ways to start']; add['이 안내 닫기']=['Close this hint']; o.buttons.forEach(function(b){ if(b[2]) add[b[0]]=[b[2]]; }); FFT.add(add); }catch(e){} }
+  if(window.FFT&&FFT.add){ try{ var add={}; add['처음이세요? 이렇게 시작해요']=['First time? Ways to start','¿Primera vez? Así puedes empezar','Première fois ? Voici comment commencer','Zum ersten Mal hier? So fängst du an','初めてですか？ここから始めましょう','第一次用？这样开始','Primeira vez? Comece assim','Впервые здесь? Начните так','İlk kez mi? Böyle başla','First time? Ways to start','처음이세요? 이렇게 시작해요','Prima volta? Ecco come iniziare','Pierwszy raz? Zacznij tak','أول مرة؟ ابدأ هكذا']; add['이 안내 닫기']=['Close this hint','Cerrar esta ayuda','Fermer cette aide','Hinweis schließen','この案内を閉じる','关闭此提示','Fechar esta dica','Закрыть подсказку','Bu ipucunu kapat','Close this hint','이 안내 닫기','Chiudi questo suggerimento','Zamknij tę wskazówkę','إغلاق هذا التلميح']; o.buttons.forEach(function(b){ if(b[2]) add[b[0]]=typeof b[2]==='string'?[b[2]]:b[2]; }); FFT.add(add); }catch(e){} }
   var bar=document.createElement('div'); bar.className='ffstart'; bar.setAttribute('role','region'); bar.hidden=true;
   var t=document.createElement('span'); t.className='ffs-t'; t.textContent=T('처음이세요? 이렇게 시작해요'); bar.appendChild(t);
   o.buttons.forEach(function(b){ var x=document.createElement('button'); x.type='button'; x.className='tbtn'; x.textContent=T(b[0]); x.onclick=function(){ try{ b[1](); }catch(e){} }; bar.appendChild(x); });
@@ -30,7 +30,7 @@ window.FFStartHint=function(o){
 };
 
   if((document.documentElement.getAttribute('data-tool')||'')!=='draw') return;
-  if(window.FFT&&FFT.add) FFT.add({'눌러서 접고 펴기':['Press to fold or unfold']});
+  if(window.FFT&&FFT.add) FFT.add({'눌러서 접고 펴기':["Press to fold or unfold", "Pulsa para contraer o expandir", "Appuie pour replier ou déplier", "Drücken zum Ein- oder Ausklappen", "押して折りたたむ・展開", "点击折叠或展开", "Toque para recolher ou expandir", "Нажми, чтобы свернуть или развернуть", "Katlamak veya açmak için bas", "Press to fold or unfold", "눌러서 접고 펴기", "Premi per comprimere o espandere", "Naciśnij, aby zwinąć lub rozwinąć", "اضغط للطي أو التوسيع"]});
   var KEY='ffdraw.fold', fold={};
   try{ fold=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){}
   function save(){ try{ localStorage.setItem(KEY,JSON.stringify(fold)); }catch(e){} }

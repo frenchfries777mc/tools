@@ -4,6 +4,130 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v48",
+   "title": "줄 설명과 알아서 하는 AI",
+   "items": [
+    "코드 줄 위에 마우스를 올리면 그 명령이 무엇인지 설명이 떠요. BeaconScript, 파이썬, JavaScript, Java, HTML, PHP, SQL 모두 되고, 설명은 고른 언어로 나와요",
+    "AI 도우미에서 설명·고치기·만들기를 따로 고르지 않아도 돼요. 하고 싶은 걸 적으면 AI가 알아서 설명하거나 코드를 고쳐 써 줘요",
+    "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Line tips and an AI that decides for itself",
+     "items": [
+      "Hover over a line of code to see what the command does. Works for BeaconScript, Python, JavaScript, Java, HTML, PHP and SQL, in the language you picked",
+      "The AI helper no longer needs you to choose explain, fix or write. Type what you want and the AI explains or writes the code on its own",
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "es": {
+     "title": "Ayuda por línea e IA que decide sola",
+     "items": [
+      "Pasa el ratón sobre una línea de código para ver qué hace la orden. Funciona con BeaconScript, Python, JavaScript, Java, HTML, PHP y SQL, en el idioma que elegiste",
+      "Ya no hace falta elegir entre explicar, arreglar o crear en el ayudante de IA. Escribe lo que quieres y la IA explica o escribe el código por sí sola",
+      "Al abrirlo por primera vez, una ayuda «¿Primera vez?» abajo te deja elegir cómo empezar. Desaparece cuando creas algo y ✕ la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Aide par ligne et IA qui décide seule",
+     "items": [
+      "Survole une ligne de code pour voir ce que fait la commande. Fonctionne pour BeaconScript, Python, JavaScript, Java, HTML, PHP et SQL, dans la langue choisie",
+      "Plus besoin de choisir entre expliquer, corriger ou créer dans l’assistant IA. Écris ce que tu veux et l’IA explique ou écrit le code toute seule",
+      "À la première ouverture, une aide « Première fois ? » en bas te propose comment commencer. Elle disparaît dès que tu crées quelque chose, et ✕ la masque pour de bon"
+     ]
+    },
+    "de": {
+     "title": "Zeilenhilfe und eine KI, die selbst entscheidet",
+     "items": [
+      "Fahr mit der Maus über eine Codezeile, um zu sehen, was der Befehl macht. Klappt für BeaconScript, Python, JavaScript, Java, HTML, PHP und SQL, in deiner gewählten Sprache",
+      "Im KI-Helfer musst du nicht mehr zwischen Erklären, Reparieren und Schreiben wählen. Schreib, was du willst, und die KI erklärt oder schreibt den Code selbst",
+      "Beim ersten Öffnen zeigt unten ein Hinweis „Zum ersten Mal hier?“ Wege zum Start. Er verschwindet, sobald du etwas machst, und ✕ blendet ihn dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "行の説明と自分で判断する AI",
+     "items": [
+      "コードの行にマウスを乗せると、その命令の説明が出ます。BeaconScript、Python、JavaScript、Java、HTML、PHP、SQL に対応し、説明は選んだ言語で出ます",
+      "AI ヘルパーで説明・修正・作成を選ぶ必要がなくなりました。やりたいことを書くと、AI が自分で説明したりコードを書いたりします",
+      "はじめて開くと下に「初めてですか？」の案内が出て、始め方をすぐ選べます。何か作ると消え、✕ を押すともう出ません"
+     ]
+    },
+    "zh": {
+     "title": "逐行说明和自己判断的 AI",
+     "items": [
+      "把鼠标放在代码行上，就会显示这条命令的作用。支持 BeaconScript、Python、JavaScript、Java、HTML、PHP 和 SQL，说明使用你选择的语言",
+      "AI 助手不再需要你选择解释、修改或编写。写下你想做的事，AI 会自己解释或写代码",
+      "第一次打开时，下方会出现“第一次用？”提示，可以马上选择开始方式。做出内容后提示会消失，按 ✕ 就不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dicas por linha e IA que decide sozinha",
+     "items": [
+      "Passe o mouse sobre uma linha de código para ver o que o comando faz. Funciona com BeaconScript, Python, JavaScript, Java, HTML, PHP e SQL, no idioma escolhido",
+      "No assistente de IA você não precisa mais escolher entre explicar, corrigir ou criar. Escreva o que quer e a IA explica ou escreve o código sozinha",
+      "Ao abrir pela primeira vez, uma dica \"Primeira vez?\" embaixo deixa você escolher como começar. Ela some quando você cria algo, e ✕ a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказки к строкам и ИИ, который решает сам",
+     "items": [
+      "Наведите мышь на строку кода, чтобы увидеть, что делает команда. Работает для BeaconScript, Python, JavaScript, Java, HTML, PHP и SQL, на выбранном языке",
+      "В ИИ-помощнике больше не нужно выбирать между «объяснить», «исправить» и «написать». Напишите, что хотите, и ИИ сам объяснит или напишет код",
+      "При первом открытии внизу появляется подсказка «Впервые здесь?» с вариантами начала. Она исчезает, когда вы что-то создаёте, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Satır ipuçları ve kendi karar veren yapay zekâ",
+     "items": [
+      "Bir kod satırının üzerine gelince komutun ne yaptığı görünür. BeaconScript, Python, JavaScript, Java, HTML, PHP ve SQL'de, seçtiğin dilde çalışır",
+      "Yapay zekâ yardımcısında artık açıkla, düzelt ya da yaz seçmen gerekmiyor. Ne istediğini yaz, yapay zekâ kendisi açıklar ya da kodu yazar",
+      "İlk açtığında altta \"İlk kez mi?\" ipucu çıkar ve nasıl başlayacağını hemen seçebilirsin. Bir şey yapınca kaybolur, ✕ ile bir daha görünmez"
+     ]
+    },
+    "nw": {
+     "title": "Line tips and an AI that decides for itself",
+     "items": [
+      "Hover over a line of code to see what the command does. Works for BeaconScript, Python, JavaScript, Java, HTML, PHP and SQL, in the language you picked",
+      "The AI helper no longer needs you to choose explain, fix or write. Type what you want and the AI explains or writes the code on its own",
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "줄 설명과 알아서 하는 AI",
+     "items": [
+      "코드 줄 위에 마우스를 올리면 그 명령이 무엇인지 설명이 떠요. BeaconScript, 파이썬, JavaScript, Java, HTML, PHP, SQL 모두 되고, 설명은 고른 언어로 나와요",
+      "AI 도우미에서 설명·고치기·만들기를 따로 고르지 않아도 돼요. 하고 싶은 걸 적으면 AI가 알아서 설명하거나 코드를 고쳐 써 줘요",
+      "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+     ]
+    },
+    "it": {
+     "title": "Suggerimenti per riga e un’IA che decide da sola",
+     "items": [
+      "Passa il mouse su una riga di codice per vedere cosa fa il comando. Funziona con BeaconScript, Python, JavaScript, Java, HTML, PHP e SQL, nella lingua scelta",
+      "Nell’assistente IA non serve più scegliere tra spiegare, correggere o creare. Scrivi cosa vuoi e l’IA spiega o scrive il codice da sola",
+      "Alla prima apertura, in basso compare il suggerimento «Prima volta?» per scegliere come iniziare. Sparisce quando crei qualcosa e ✕ lo nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedzi do linii i AI, która sama decyduje",
+     "items": [
+      "Najedź myszą na linię kodu, aby zobaczyć, co robi polecenie. Działa dla BeaconScript, Python, JavaScript, Java, HTML, PHP i SQL, w wybranym języku",
+      "W pomocniku AI nie trzeba już wybierać między wyjaśnianiem, poprawianiem i pisaniem. Napisz, czego chcesz, a AI sama wyjaśni albo napisze kod",
+      "Przy pierwszym otwarciu na dole pojawia się podpowiedź „Pierwszy raz?”, żeby od razu wybrać sposób rozpoczęcia. Znika, gdy coś stworzysz, a ✕ ukrywa ją na stałe"
+     ]
+    },
+    "ar": {
+     "title": "شرح للأسطر وذكاء اصطناعي يقرر بنفسه",
+     "items": [
+      "مرّر الفأرة فوق سطر من الشيفرة لترى ما يفعله الأمر. يعمل مع BeaconScript وPython وJavaScript وJava وHTML وPHP وSQL، باللغة التي اخترتها",
+      "لم يعد عليك في مساعد الذكاء الاصطناعي الاختيار بين الشرح أو الإصلاح أو الكتابة. اكتب ما تريده وسيشرح الذكاء الاصطناعي أو يكتب الشيفرة بنفسه",
+      "عند الفتح لأول مرة يظهر في الأسفل تلميح «أول مرة؟» لتختار طريقة البدء مباشرة. يختفي عندما تصنع شيئًا، وزر ✕ يخفيه نهائيًا"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v47",
    "title": "코드 접기",
    "items": [
@@ -16,6 +140,97 @@
      "items": [
       "Click ▾ next to a line number to fold that block (function, define, on, ...) and ▸ to unfold it",
       "Typing while folded unfolds everything, and Run and Save always include the folded lines"
+     ]
+    },
+    "es": {
+     "title": "Plegado de código",
+     "items": [
+      "Haz clic en ▾ junto al número de línea para plegar ese bloque (función, define, on, ...) y en ▸ para desplegarlo",
+      "Al escribir con partes plegadas se despliega automáticamente, y Ejecutar y Guardar siempre incluyen las líneas plegadas"
+     ]
+    },
+    "fr": {
+     "title": "Repli du code",
+     "items": [
+      "Cliquez sur ▾ à côté d'un numéro de ligne pour replier ce bloc (fonction, define, on, ...) et sur ▸ pour le déplier",
+      "Taper du texte déplie automatiquement, et Exécuter comme Enregistrer incluent toujours les lignes repliées"
+     ]
+    },
+    "de": {
+     "title": "Code einklappen",
+     "items": [
+      "Klick auf ▾ neben der Zeilennummer klappt den Block ein (Funktion, define, on, ...), ▸ klappt ihn wieder aus",
+      "Tippen bei eingeklapptem Code klappt automatisch aus, und Ausführen und Speichern umfassen immer auch die eingeklappten Zeilen"
+     ]
+    },
+    "ja": {
+     "title": "コードの折りたたみ",
+     "items": [
+      "行番号の横の▾を押すとそのブロック（関数、define、onなど）を折りたたみ、▸を押すと展開します",
+      "折りたたんだまま文字を入力すると自動で展開し、実行・保存は折りたたんだ部分まですべて含みます"
+     ]
+    },
+    "zh": {
+     "title": "代码折叠",
+     "items": [
+      "点击行号旁的 ▾ 折叠该代码块（函数、define、on 等），点击 ▸ 展开",
+      "折叠状态下输入文字会自动展开，运行和保存始终包含折叠部分"
+     ]
+    },
+    "pt": {
+     "title": "Recolher código",
+     "items": [
+      "Clique em ▾ ao lado do número da linha para recolher aquele bloco (função, define, on, ...) e em ▸ para expandi-lo",
+      "Digitar com partes recolhidas expande tudo automaticamente, e Executar e Salvar sempre incluem as linhas recolhidas"
+     ]
+    },
+    "ru": {
+     "title": "Сворачивание кода",
+     "items": [
+      "Нажмите ▾ рядом с номером строки, чтобы свернуть блок (функцию, define, on и т. п.), и ▸, чтобы развернуть",
+      "При вводе текста свёрнутое автоматически разворачивается, а запуск и сохранение всегда включают свёрнутые строки"
+     ]
+    },
+    "tr": {
+     "title": "Kod katlama",
+     "items": [
+      "O bloğu (fonksiyon, define, on, ...) katlamak için satır numarasının yanındaki ▾ işaretine, açmak için ▸ işaretine tıklayın",
+      "Katlıyken yazmaya başlayınca otomatik açılır; Çalıştır ve Kaydet katlanmış satırları her zaman içerir"
+     ]
+    },
+    "it": {
+     "title": "Compressione del codice",
+     "items": [
+      "Clicca ▾ accanto al numero di riga per comprimere quel blocco (funzione, define, on, ...) e ▸ per espanderlo",
+      "Scrivendo con parti compresse tutto si espande automaticamente, ed Esegui e Salva includono sempre le righe compresse"
+     ]
+    },
+    "pl": {
+     "title": "Zwijanie kodu",
+     "items": [
+      "Kliknij ▾ obok numeru wiersza, aby zwinąć blok (funkcja, define, on, ...), i ▸, aby go rozwinąć",
+      "Pisanie przy zwiniętym kodzie automatycznie go rozwija, a Uruchom i Zapisz zawsze obejmują zwinięte wiersze"
+     ]
+    },
+    "ar": {
+     "title": "طي الكود",
+     "items": [
+      "انقر ▾ بجانب رقم السطر لطي تلك الكتلة (دالة، define، on، ...) وانقر ▸ لفتحها",
+      "الكتابة أثناء الطي تفتح الكود تلقائيًا، ويشمل التشغيل والحفظ دائمًا الأسطر المطوية"
+     ]
+    },
+    "nw": {
+     "title": "Code folding",
+     "items": [
+      "Click ▾ next to a line number to fold that block (function, define, on, ...) and ▸ to unfold it",
+      "Typing while folded unfolds everything, and Run and Save always include the folded lines"
+     ]
+    },
+    "gk": {
+     "title": "코드 접기",
+     "items": [
+      "줄 번호 옆 ▾를 누르면 그 블록(함수, define, on 등)을 접고, ▸를 누르면 펼쳐요",
+      "접어 둔 채로 글자를 입력하면 자동으로 펼쳐지고, 실행·저장은 접힌 부분까지 모두 포함해요"
      ]
     }
    }
@@ -35,6 +250,97 @@
       "An AI pill next to Result opens a big window to ask about your code",
       "The Explain / Fix / Write buttons are replaced by one Send button that picks what to do from your question"
      ]
+    },
+    "es": {
+     "title": "La IA ahora es una pastilla junto a Resultado, con una ventana grande",
+     "items": [
+      "Una pastilla de IA junto a Resultado abre una ventana grande para preguntar sobre tu código",
+      "Los botones Explicar código · Corregir · Escribir se sustituyen por un único botón Enviar que decide qué hacer según tu pregunta (explicar, corregir o escribir)"
+     ]
+    },
+    "fr": {
+     "title": "L'IA devient une pastille à côté de Résultat, avec une grande fenêtre",
+     "items": [
+      "Une pastille IA à côté de Résultat ouvre une grande fenêtre pour poser des questions sur votre code",
+      "Les boutons Expliquer · Corriger · Écrire sont remplacés par un seul bouton Envoyer qui choisit quoi faire selon votre question (expliquer, corriger ou écrire)"
+     ]
+    },
+    "de": {
+     "title": "KI jetzt als Pille neben Ergebnis, mit großem Fenster",
+     "items": [
+      "Eine KI-Pille neben Ergebnis öffnet ein großes Fenster für Fragen zu deinem Code",
+      "Die Schaltflächen Erklären · Korrigieren · Schreiben sind durch eine einzige Senden-Schaltfläche ersetzt, die anhand deiner Frage entscheidet (erklären, korrigieren oder schreiben)"
+     ]
+    },
+    "ja": {
+     "title": "AIを結果の横のピルに、大きなウィンドウで質問",
+     "items": [
+      "結果の横にAIのピルができ、押すと大きなウィンドウでコードについて質問できます",
+      "コード説明 · 直して · 作って のボタンをなくし、送信ひとつにまとめました（質問内容に合わせて説明・修正・作成を自動で行います）"
+     ]
+    },
+    "zh": {
+     "title": "AI 改为结果旁的胶囊按钮，在大窗口中提问",
+     "items": [
+      "结果旁新增 AI 胶囊按钮，点击后可在大窗口中询问代码相关问题",
+      "移除“解释代码 · 帮我修 · 帮我写”按钮，合并为一个发送按钮（会根据问题内容自动解释、修改或编写）"
+     ]
+    },
+    "pt": {
+     "title": "A IA agora é uma pílula ao lado de Resultado, com janela grande",
+     "items": [
+      "Uma pílula de IA ao lado de Resultado abre uma janela grande para perguntar sobre seu código",
+      "Os botões Explicar código · Corrigir · Escrever foram trocados por um só botão Enviar, que escolhe o que fazer pela sua pergunta (explicar, corrigir ou escrever)"
+     ]
+    },
+    "ru": {
+     "title": "ИИ теперь — кнопка-таблетка рядом с «Результатом», с большим окном",
+     "items": [
+      "Кнопка ИИ рядом с «Результатом» открывает большое окно для вопросов о коде",
+      "Кнопки «Объяснить код · Исправить · Написать» заменены одной кнопкой «Отправить», которая сама выбирает действие по вашему вопросу (объяснить, исправить или написать)"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ artık Sonuç'un yanında bir hap düğmesi, büyük pencereyle",
+     "items": [
+      "Sonuç'un yanındaki yapay zekâ hap düğmesi, kodunuz hakkında soru sormak için büyük bir pencere açar",
+      "Kodu açıkla · Düzelt · Yaz düğmeleri kaldırıldı, yerine sorunuza göre ne yapacağını seçen tek bir Gönder düğmesi geldi (açıklama, düzeltme veya yazma)"
+     ]
+    },
+    "it": {
+     "title": "L'IA ora è una pillola accanto a Risultato, con una finestra grande",
+     "items": [
+      "Una pillola IA accanto a Risultato apre una finestra grande per fare domande sul tuo codice",
+      "I pulsanti Spiega codice · Correggi · Scrivi sono sostituiti da un unico pulsante Invia che sceglie cosa fare in base alla domanda (spiegare, correggere o scrivere)"
+     ]
+    },
+    "pl": {
+     "title": "AI to teraz pigułka obok Wyniku, z dużym oknem",
+     "items": [
+      "Pigułka AI obok Wyniku otwiera duże okno, w którym można pytać o kod",
+      "Przyciski Wyjaśnij kod · Popraw · Napisz zastąpiono jednym przyciskiem Wyślij, który sam wybiera działanie na podstawie pytania (wyjaśnienie, poprawka lub napisanie)"
+     ]
+    },
+    "ar": {
+     "title": "الذكاء الاصطناعي الآن زر صغير بجانب النتيجة مع نافذة كبيرة",
+     "items": [
+      "زر الذكاء الاصطناعي بجانب النتيجة يفتح نافذة كبيرة لتسأل عن الكود",
+      "استُبدلت أزرار شرح الكود · أصلحه · اكتبه بزر إرسال واحد يختار ما يفعله حسب سؤالك (الشرح أو الإصلاح أو الكتابة)"
+     ]
+    },
+    "nw": {
+     "title": "AI is now a pill next to Result, with a big window",
+     "items": [
+      "An AI pill next to Result opens a big window to ask about your code",
+      "The Explain / Fix / Write buttons are replaced by one Send button that picks what to do from your question"
+     ]
+    },
+    "gk": {
+     "title": "AI를 결과 옆 알약으로, 큰 창에서 질문",
+     "items": [
+      "결과 옆에 AI 알약이 생겨서 누르면 큰 창에서 코드에 대해 물어볼 수 있어요",
+      "코드 설명 · 고쳐 줘 · 만들어 줘 단추를 없애고 보내기 하나로 합쳤어요 (질문 내용에 맞게 알아서 설명, 고치기, 만들기를 해요)"
+     ]
     }
    }
   },
@@ -52,6 +358,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, la rueda del ratón sobre ella ahora la desplaza hacia los lados",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils dépasse la largeur de l'écran, la molette de la souris la fait maintenant défiler sur le côté",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad sie jetzt seitwärts",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in jedem Tool gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横にスクロールできます",
+      "言語選択欄を小さくし、上部バーの高さをすべてのツールでそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验改进",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可横向移动",
+      "语言选择框变小了，顶部栏在每个工具中高度一致"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "O seletor de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçim kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre lateralmente",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in ogni strumento"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، تمرّره عجلة الفأرة فوقه الآن إلى الجانبين",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -71,6 +468,97 @@
       "Fry Code now has its own sky blue accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "Fry Code ahora tiene su propio color de acento azul cielo, así que cada herramienta se distingue fácilmente",
+      "Los contornos dorados de todos los botones y cuadros ahora son gris suave. El color se mantiene en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "Fry Code a maintenant sa propre couleur d'accent bleu ciel, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur reste sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Farbe pro Tool und dezentere Rahmen",
+     "items": [
+      "Fry Code hat jetzt eine eigene Akzentfarbe (Himmelblau), so lässt sich jedes Tool leicht unterscheiden",
+      "Goldene Rahmen an allen Schaltflächen und Feldern sind jetzt hellgrau. Farbe bleibt nur am ausgewählten Tab und an wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Codeのテーマカラーが水色になりました。ツールごとに色が違うので、どのツールか一目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。色が残るのは選択中のタブと、保存・実行などの重要なボタンだけです"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更低调",
+     "items": [
+      "Fry Code 的主题色改为天蓝色。每个工具颜色不同，一眼就能分辨",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页以及保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "O Fry Code agora tem sua própria cor de destaque azul-celeste, então cada ferramenta é fácil de identificar",
+      "Os contornos dourados de todos os botões e campos agora são cinza claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Code теперь свой акцентный цвет — голубой, поэтому инструменты легко различать",
+      "Золотые рамки у всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araca özel renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Code artık kendine ait gök mavisi vurgu rengine sahip; böylece her araç kolayca ayırt edilir",
+      "Tüm düğme ve kutulardaki altın rengi çerçeveler artık açık gri. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalıyor"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Fry Code ora ha il suo colore di accento azzurro, così ogni strumento si riconosce subito",
+      "I contorni dorati di tutti i pulsanti e campi ora sono grigio chiaro. Il colore resta sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Kolor dla każdego narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Code ma teraz własny kolor akcentu (błękitny), dzięki czemu łatwo odróżnić każde narzędzie",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح لـ Fry Code لون مميز خاص به (أزرق سماوي)، فيسهل التمييز بين الأدوات",
+      "أصبحت الحدود الذهبية لكل الأزرار والمربعات رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Code now has its own sky blue accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Code의 대표 색이 하늘색으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -86,6 +574,84 @@
      "title": "AI helper for BeaconScript",
      "items": [
       "With BeaconScript selected, the AI helper (explain, fix, write) now answers using BeaconScript syntax instead of saying it does not know it yet"
+     ]
+    },
+    "es": {
+     "title": "Asistente de IA para BeaconScript",
+     "items": [
+      "Con BeaconScript seleccionado, el asistente de IA (explicar, corregir, escribir) ahora responde con la sintaxis de BeaconScript en lugar de decir que aún no lo conoce"
+     ]
+    },
+    "fr": {
+     "title": "Assistant IA pour BeaconScript",
+     "items": [
+      "Avec BeaconScript sélectionné, l'assistant IA (expliquer, corriger, écrire) répond maintenant selon la syntaxe de BeaconScript au lieu de dire qu'il ne le connaît pas encore"
+     ]
+    },
+    "de": {
+     "title": "KI-Assistent für BeaconScript",
+     "items": [
+      "Ist BeaconScript ausgewählt, antwortet der KI-Assistent (erklären, korrigieren, schreiben) jetzt mit BeaconScript-Syntax, statt zu sagen, dass er es noch nicht kennt"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScriptでもAIアシスタント",
+     "items": [
+      "BeaconScriptを選んでAIアシスタント（コード説明 · 直して · 作って）を押しても、「まだよくわかりません」ではなく、AIがBeaconScriptの文法に合わせて答えます"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 也能用 AI 助手",
+     "items": [
+      "选择 BeaconScript 后使用 AI 助手（解释代码 · 帮我修 · 帮我写），AI 会按 BeaconScript 语法回答，而不再说“还不太了解”"
+     ]
+    },
+    "pt": {
+     "title": "Assistente de IA para BeaconScript",
+     "items": [
+      "Com o BeaconScript selecionado, o assistente de IA (explicar, corrigir, escrever) agora responde com a sintaxe do BeaconScript em vez de dizer que ainda não o conhece"
+     ]
+    },
+    "ru": {
+     "title": "ИИ-помощник для BeaconScript",
+     "items": [
+      "Если выбран BeaconScript, ИИ-помощник (объяснить, исправить, написать) теперь отвечает по синтаксису BeaconScript, а не говорит, что пока его не знает"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript için yapay zekâ yardımcısı",
+     "items": [
+      "BeaconScript seçiliyken yapay zekâ yardımcısı (açıkla, düzelt, yaz) artık “henüz pek bilmiyorum” demek yerine BeaconScript söz dizimine göre yanıt veriyor"
+     ]
+    },
+    "it": {
+     "title": "Assistente IA per BeaconScript",
+     "items": [
+      "Con BeaconScript selezionato, l'assistente IA (spiega, correggi, scrivi) ora risponde usando la sintassi di BeaconScript invece di dire che non lo conosce ancora"
+     ]
+    },
+    "pl": {
+     "title": "Asystent AI dla BeaconScript",
+     "items": [
+      "Gdy wybrany jest BeaconScript, asystent AI (wyjaśnij, popraw, napisz) odpowiada teraz zgodnie ze składnią BeaconScript, zamiast mówić, że jeszcze go nie zna"
+     ]
+    },
+    "ar": {
+     "title": "مساعد الذكاء الاصطناعي لـ BeaconScript",
+     "items": [
+      "عند اختيار BeaconScript، يجيب مساعد الذكاء الاصطناعي (الشرح، الإصلاح، الكتابة) الآن وفق صياغة BeaconScript بدل أن يقول إنه لا يعرفها بعد"
+     ]
+    },
+    "nw": {
+     "title": "AI helper for BeaconScript",
+     "items": [
+      "With BeaconScript selected, the AI helper (explain, fix, write) now answers using BeaconScript syntax instead of saying it does not know it yet"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript에서도 AI 도우미",
+     "items": [
+      "BeaconScript를 고르고 AI 도우미(코드 설명 · 고쳐 줘 · 만들어 줘)를 눌러도 \"아직 잘 몰라요\" 대신 AI가 BeaconScript 문법에 맞춰 답해요"
      ]
     }
    }
@@ -103,6 +669,84 @@
      "items": [
       "If the code finishes but print or console.log never ran, a one-line \"No output\" note now appears"
      ]
+    },
+    "es": {
+     "title": "Aviso cuando no hay salida",
+     "items": [
+      "Si el código termina pero print o console.log nunca se ejecutó y el resultado queda vacío, aparece una línea de aviso «No hay salida»"
+     ]
+    },
+    "fr": {
+     "title": "Message quand il n'y a pas de sortie",
+     "items": [
+      "Si le code se termine sans que print ou console.log ait été exécuté et que le résultat est vide, une ligne « Aucune sortie » s'affiche"
+     ]
+    },
+    "de": {
+     "title": "Hinweis, wenn es keine Ausgabe gibt",
+     "items": [
+      "Endet der Code, ohne dass print oder console.log je ausgeführt wurde, und das Ergebnis bleibt leer, erscheint eine Zeile „Keine Ausgabe“"
+     ]
+    },
+    "ja": {
+     "title": "出力がないときの案内",
+     "items": [
+      "コードが終わってもprintやconsole.logが一度も実行されず結果が空のときは、「出力がありません」という案内を1行表示します"
+     ]
+    },
+    "zh": {
+     "title": "没有输出时的提示",
+     "items": [
+      "代码运行结束但 print 或 console.log 一次都没有执行、结果为空时，会显示一行“没有输出”提示"
+     ]
+    },
+    "pt": {
+     "title": "Aviso quando não há saída",
+     "items": [
+      "Se o código termina mas print ou console.log nunca rodou e o resultado fica vazio, aparece uma linha de aviso “Sem saída”"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка при отсутствии вывода",
+     "items": [
+      "Если код завершился, но print или console.log ни разу не выполнились и результат пуст, появляется строка «Нет вывода»"
+     ]
+    },
+    "tr": {
+     "title": "Çıktı olmadığında bilgi",
+     "items": [
+      "Kod bittiğinde print veya console.log hiç çalışmadıysa ve sonuç boşsa, tek satırlık bir “Çıktı yok” notu gösterilir"
+     ]
+    },
+    "it": {
+     "title": "Avviso quando non c'è output",
+     "items": [
+      "Se il codice termina ma print o console.log non sono mai stati eseguiti e il risultato è vuoto, compare una riga “Nessun output”"
+     ]
+    },
+    "pl": {
+     "title": "Komunikat przy braku wyjścia",
+     "items": [
+      "Jeśli kod się zakończy, a print ani console.log ani razu się nie wykonały i wynik jest pusty, pojawia się wiersz „Brak wyjścia”"
+     ]
+    },
+    "ar": {
+     "title": "تنبيه عند عدم وجود مخرجات",
+     "items": [
+      "إذا انتهى الكود دون أن يُنفَّذ print أو console.log ولو مرة وبقيت النتيجة فارغة، يظهر سطر تنبيه «لا توجد مخرجات»"
+     ]
+    },
+    "nw": {
+     "title": "Note when there is no output",
+     "items": [
+      "If the code finishes but print or console.log never ran, a one-line \"No output\" note now appears"
+     ]
+    },
+    "gk": {
+     "title": "출력이 없을 때 안내",
+     "items": [
+      "코드가 끝났는데 print나 console.log가 한 번도 실행되지 않아 결과가 비면, \"출력이 없어요\" 안내 한 줄을 보여 줘요"
+     ]
     }
    }
   },
@@ -118,6 +762,84 @@
      "title": "Sideways phone layout",
      "items": [
       "On a phone held sideways, code and result sit side by side instead of stacked, and the top bar is slimmer"
+     ]
+    },
+    "es": {
+     "title": "Diseño con el móvil en horizontal",
+     "items": [
+      "Con el móvil en horizontal, el código y el resultado se ven uno al lado del otro en vez de uno encima del otro. En horizontal la barra superior es más delgada"
+     ]
+    },
+    "fr": {
+     "title": "Disposition avec le téléphone à l'horizontale",
+     "items": [
+      "Téléphone à l'horizontale, le code et le résultat s'affichent côte à côte au lieu de l'un au-dessus de l'autre. En paysage, la barre du haut est plus fine"
+     ]
+    },
+    "de": {
+     "title": "Layout für Smartphone im Querformat",
+     "items": [
+      "Im Querformat stehen Code und Ergebnis nebeneinander statt übereinander. Die obere Leiste ist im Querformat schmaler"
+     ]
+    },
+    "ja": {
+     "title": "横向き画面のレイアウト",
+     "items": [
+      "スマホを横向きにすると、コードと結果が上下ではなく左右に並んで表示されるようにしました。横向きの画面では上部バーがより細くなります"
+     ]
+    },
+    "zh": {
+     "title": "横屏布局",
+     "items": [
+      "手机横放时，代码和结果改为左右并排显示，而不是上下排列。横屏时顶部栏更窄"
+     ]
+    },
+    "pt": {
+     "title": "Layout com o celular deitado",
+     "items": [
+      "Com o celular deitado, o código e o resultado ficam lado a lado em vez de um sobre o outro. Na tela deitada, a barra superior é mais fina"
+     ]
+    },
+    "ru": {
+     "title": "Раскладка для телефона в горизонтальном положении",
+     "items": [
+      "В горизонтальном положении телефона код и результат располагаются рядом, а не друг под другом. Верхняя панель в горизонтальной ориентации тоньше"
+     ]
+    },
+    "tr": {
+     "title": "Yatay telefon düzeni",
+     "items": [
+      "Telefon yatay tutulduğunda kod ve sonuç alt alta yerine yan yana görünür. Yatay ekranda üst çubuk daha ince"
+     ]
+    },
+    "it": {
+     "title": "Layout con il telefono in orizzontale",
+     "items": [
+      "Con il telefono in orizzontale, codice e risultato stanno affiancati invece che uno sopra l'altro. In orizzontale la barra superiore è più sottile"
+     ]
+    },
+    "pl": {
+     "title": "Układ dla telefonu w poziomie",
+     "items": [
+      "Przy telefonie w poziomie kod i wynik są obok siebie zamiast jeden pod drugim. W poziomie górny pasek jest cieńszy"
+     ]
+    },
+    "ar": {
+     "title": "تخطيط الهاتف في الوضع الأفقي",
+     "items": [
+      "عند إمالة الهاتف أفقيًا يظهر الكود والنتيجة جنبًا إلى جنب بدل أن يكون أحدهما فوق الآخر. وفي الوضع الأفقي صار الشريط العلوي أنحف"
+     ]
+    },
+    "nw": {
+     "title": "Sideways phone layout",
+     "items": [
+      "On a phone held sideways, code and result sit side by side instead of stacked, and the top bar is slimmer"
+     ]
+    },
+    "gk": {
+     "title": "가로 화면 배치",
+     "items": [
+      "휴대폰을 가로로 눕히면 코드와 결과가 위아래 대신 나란히 보이게 했어요. 가로 화면에서 위쪽 바가 더 얇아요"
      ]
     }
    }
@@ -141,6 +863,123 @@
       "PHP gets colouring, bracket and quote checks and a structure view only. It cannot run in the browser",
       "Both languages have auto-complete words and examples (PHP 3, SQL 4)"
      ]
+    },
+    "es": {
+     "title": "Se añadieron los lenguajes PHP y SQL",
+     "items": [
+      "PHP y SQL están en la lista de lenguajes, por encima de BeaconScript",
+      "SQL se ejecuta directamente en el navegador. El motor SQL (unos 0,7MB) se carga la primera vez y los resultados aparecen como tablas. Una sentencia errónea indica en qué línea está. Cada ejecución empieza con una base de datos vacía",
+      "PHP solo tiene coloreado, comprobación de paréntesis y comillas y vista de estructura. No se puede ejecutar en el navegador",
+      "Ambos lenguajes incluyen palabras de autocompletado y ejemplos (PHP 3, SQL 4)"
+     ]
+    },
+    "fr": {
+     "title": "Ajout des langages PHP et SQL",
+     "items": [
+      "PHP et SQL figurent dans la liste des langages, au-dessus de BeaconScript",
+      "SQL s'exécute directement dans le navigateur. Le moteur SQL (environ 0,7MB) se charge la première fois et les résultats s'affichent en tableaux. Une instruction erronée indique sa ligne. Chaque exécution part d'une base de données vide",
+      "PHP bénéficie seulement de la coloration, de la vérification des parenthèses et guillemets et de la vue de structure. Il ne peut pas s'exécuter dans le navigateur",
+      "Les deux langages ont des mots d'autocomplétion et des exemples (PHP 3, SQL 4)"
+     ]
+    },
+    "de": {
+     "title": "Sprachen PHP und SQL hinzugefügt",
+     "items": [
+      "PHP und SQL stehen in der Sprachliste, über BeaconScript",
+      "SQL läuft direkt im Browser. Die SQL-Engine (etwa 0,7MB) wird beim ersten Mal geladen, Ergebnisse erscheinen als Tabellen. Bei einer fehlerhaften Anweisung wird die Zeile angezeigt. Jeder Lauf beginnt mit einer leeren Datenbank",
+      "PHP bietet nur Hervorhebung, Klammer- und Anführungszeichenprüfung und Strukturansicht. Im Browser ausführen lässt es sich nicht",
+      "Beide Sprachen haben Autovervollständigungswörter und Beispiele (PHP 3, SQL 4)"
+     ]
+    },
+    "ja": {
+     "title": "言語にPHP、SQLを追加",
+     "items": [
+      "言語一覧にPHPとSQLができ、BeaconScriptより上にあります",
+      "SQLはブラウザですぐに実行できます。最初の1回だけSQLエンジン（約0.7MB）を読み込み、結果は表で表示します。間違った文は何行目かを教えます。実行するたびに空のデータベースから始まります",
+      "PHPは色分け、括弧・引用符のチェック、構造表示だけを手伝います。ブラウザで直接は実行できません",
+      "どちらの言語にも自動補完の単語と例（PHP 3、SQL 4）が入っています"
+     ]
+    },
+    "zh": {
+     "title": "新增 PHP 和 SQL 语言",
+     "items": [
+      "语言列表新增 PHP 和 SQL，位于 BeaconScript 上方",
+      "SQL 可直接在浏览器中运行。首次运行时加载 SQL 引擎（约 0.7MB），结果以表格显示。语句有误时会提示在第几行。每次运行都从空数据库开始",
+      "PHP 只提供语法着色、括号和引号检查以及结构视图，不能在浏览器中直接运行",
+      "两种语言都带有自动补全词和示例（PHP 3 个、SQL 4 个）"
+     ]
+    },
+    "pt": {
+     "title": "Linguagens PHP e SQL adicionadas",
+     "items": [
+      "PHP e SQL estão na lista de linguagens, acima do BeaconScript",
+      "O SQL roda direto no navegador. O motor SQL (cerca de 0,7MB) carrega na primeira vez e os resultados aparecem como tabelas. Uma instrução errada mostra em que linha está. Cada execução começa com um banco de dados vazio",
+      "O PHP tem só coloração, verificação de parênteses e aspas e visão da estrutura. Não roda no navegador",
+      "As duas linguagens têm palavras de autocompletar e exemplos (PHP 3, SQL 4)"
+     ]
+    },
+    "ru": {
+     "title": "Добавлены языки PHP и SQL",
+     "items": [
+      "PHP и SQL появились в списке языков, выше BeaconScript",
+      "SQL выполняется прямо в браузере. При первом запуске загружается движок SQL (около 0,7MB), результаты выводятся таблицами. Для ошибочного запроса указывается номер строки. Каждый запуск начинается с пустой базы данных",
+      "Для PHP есть только подсветка, проверка скобок и кавычек и просмотр структуры. Запустить его в браузере нельзя",
+      "Для обоих языков есть слова автодополнения и примеры (PHP 3, SQL 4)"
+     ]
+    },
+    "tr": {
+     "title": "PHP ve SQL dilleri eklendi",
+     "items": [
+      "PHP ve SQL dil listesinde, BeaconScript'in üstünde",
+      "SQL doğrudan tarayıcıda çalışır. SQL motoru (yaklaşık 0,7MB) ilk seferde yüklenir ve sonuçlar tablo olarak görünür. Hatalı bir ifade hangi satırda olduğunu söyler. Her çalıştırma boş bir veritabanıyla başlar",
+      "PHP için yalnızca renklendirme, parantez ve tırnak denetimi ve yapı görünümü var. Tarayıcıda çalıştırılamaz",
+      "İki dilde de otomatik tamamlama sözcükleri ve örnekler (PHP 3, SQL 4) bulunuyor"
+     ]
+    },
+    "it": {
+     "title": "Aggiunti i linguaggi PHP e SQL",
+     "items": [
+      "PHP e SQL sono nell'elenco dei linguaggi, sopra BeaconScript",
+      "SQL si esegue direttamente nel browser. Il motore SQL (circa 0,7MB) si carica la prima volta e i risultati appaiono come tabelle. Un'istruzione errata indica la riga in cui si trova. Ogni esecuzione parte da un database vuoto",
+      "PHP ha solo colorazione, controllo di parentesi e virgolette e vista della struttura. Non si può eseguire nel browser",
+      "Entrambi i linguaggi hanno parole di completamento automatico ed esempi (PHP 3, SQL 4)"
+     ]
+    },
+    "pl": {
+     "title": "Dodano języki PHP i SQL",
+     "items": [
+      "PHP i SQL są na liście języków, powyżej BeaconScript",
+      "SQL działa bezpośrednio w przeglądarce. Silnik SQL (ok. 0,7MB) ładuje się za pierwszym razem, a wyniki pojawiają się jako tabele. Przy błędnym poleceniu wskazany jest numer wiersza. Każde uruchomienie zaczyna się od pustej bazy danych",
+      "PHP ma tylko kolorowanie, sprawdzanie nawiasów i cudzysłowów oraz widok struktury. Nie da się go uruchomić w przeglądarce",
+      "Oba języki mają słowa autouzupełniania i przykłady (PHP 3, SQL 4)"
+     ]
+    },
+    "ar": {
+     "title": "إضافة لغتَي PHP وSQL",
+     "items": [
+      "أصبحت PHP وSQL في قائمة اللغات، فوق BeaconScript",
+      "تعمل SQL مباشرة في المتصفح. يُحمَّل محرك SQL (نحو 0.7MB) في المرة الأولى، وتظهر النتائج في جداول. وتُبيّن العبارة الخاطئة رقم سطرها. ويبدأ كل تشغيل بقاعدة بيانات فارغة",
+      "تحصل PHP فقط على التلوين وفحص الأقواس وعلامات الاقتباس وعرض البنية، ولا يمكن تشغيلها في المتصفح",
+      "تتضمن اللغتان كلمات للإكمال التلقائي وأمثلة (PHP 3، SQL 4)"
+     ]
+    },
+    "nw": {
+     "title": "Languages PHP and SQL added",
+     "items": [
+      "PHP and SQL are in the language list, above BeaconScript",
+      "SQL runs right in the browser. The SQL engine (about 0.7MB) loads the first time, and results appear as tables. A wrong statement tells you which line it is on. Every run starts from an empty database",
+      "PHP gets colouring, bracket and quote checks and a structure view only. It cannot run in the browser",
+      "Both languages have auto-complete words and examples (PHP 3, SQL 4)"
+     ]
+    },
+    "gk": {
+     "title": "언어 PHP, SQL 추가",
+     "items": [
+      "언어 목록에 PHP와 SQL이 생겼고, BeaconScript보다 위에 있어요",
+      "SQL은 브라우저에서 바로 실행돼요. 처음 한 번 SQL 엔진(약 0.7MB)을 불러오고, 결과는 표로 나와요. 틀린 문장은 몇 번째 줄인지 알려 줘요. 실행할 때마다 빈 데이터베이스에서 시작해요",
+      "PHP는 색칠, 괄호·따옴표 검사, 구조 보기만 도와줘요. 브라우저에서 바로 실행하지는 못해요",
+      "두 언어 모두 자동완성 단어와 예제(PHP 3, SQL 4)가 들어 있어요"
+     ]
     }
    }
   },
@@ -158,6 +997,97 @@
      "items": [
       "Under the result pane, \"✨ AI 도우미\" can explain code, fix errors and write code from a description",
       "Fixed or new code goes into the file only after you press apply"
+     ]
+    },
+    "es": {
+     "title": "Asistente de IA: explicar, corregir, escribir",
+     "items": [
+      "Bajo el panel de resultados, «✨ AI 도우미» puede explicar código, corregir errores y escribir código a partir de una descripción",
+      "El código corregido o nuevo entra en el archivo solo después de pulsar Aplicar"
+     ]
+    },
+    "fr": {
+     "title": "Assistant IA : expliquer, corriger, écrire",
+     "items": [
+      "Sous le panneau des résultats, « ✨ AI 도우미 » peut expliquer le code, corriger les erreurs et écrire du code à partir d'une description",
+      "Le code corrigé ou nouveau n'est inséré qu'après avoir cliqué sur Appliquer"
+     ]
+    },
+    "de": {
+     "title": "KI-Assistent: erklären, korrigieren, schreiben",
+     "items": [
+      "Unter dem Ergebnisbereich kann „✨ AI 도우미“ Code erklären, Fehler beheben und Code aus einer Beschreibung schreiben",
+      "Korrigierter oder neuer Code wird erst nach Klick auf Übernehmen in die Datei eingefügt"
+     ]
+    },
+    "ja": {
+     "title": "AIアシスタント：説明・直して・作って",
+     "items": [
+      "結果欄の下の「✨ AI 도우미」で、コードの説明、エラーの修正、言葉でのコード作成ができます",
+      "直したコードと作ったコードは「適用」を押すと入ります"
+     ]
+    },
+    "zh": {
+     "title": "AI 助手：解释、帮我修、帮我写",
+     "items": [
+      "在结果区下方的“✨ AI 도우미”中，可以解释代码、修复错误，以及用文字描述生成代码",
+      "修改后的代码和生成的代码需要点击“应用”才会放入文件"
+     ]
+    },
+    "pt": {
+     "title": "Assistente de IA: explicar, corrigir, escrever",
+     "items": [
+      "Abaixo do painel de resultado, “✨ AI 도우미” pode explicar código, corrigir erros e escrever código a partir de uma descrição",
+      "O código corrigido ou novo só entra no arquivo depois que você aperta Aplicar"
+     ]
+    },
+    "ru": {
+     "title": "ИИ-помощник: объяснить, исправить, написать",
+     "items": [
+      "Под панелью результата «✨ AI 도우미» умеет объяснять код, исправлять ошибки и писать код по описанию",
+      "Исправленный или новый код попадает в файл только после нажатия «Применить»"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ yardımcısı: açıkla, düzelt, yaz",
+     "items": [
+      "Sonuç bölmesinin altındaki “✨ AI 도우미” kodu açıklayabilir, hataları düzeltebilir ve bir tariften kod yazabilir",
+      "Düzeltilen veya yeni kod ancak Uygula'ya bastıktan sonra dosyaya girer"
+     ]
+    },
+    "it": {
+     "title": "Assistente IA: spiega, correggi, scrivi",
+     "items": [
+      "Sotto il pannello dei risultati, “✨ AI 도우미” può spiegare il codice, correggere errori e scrivere codice da una descrizione",
+      "Il codice corretto o nuovo entra nel file solo dopo aver premuto Applica"
+     ]
+    },
+    "pl": {
+     "title": "Asystent AI: wyjaśnij, popraw, napisz",
+     "items": [
+      "Pod panelem wyniku „✨ AI 도우미” potrafi wyjaśnić kod, poprawić błędy i napisać kod na podstawie opisu",
+      "Poprawiony lub nowy kod trafia do pliku dopiero po naciśnięciu Zastosuj"
+     ]
+    },
+    "ar": {
+     "title": "مساعد الذكاء الاصطناعي: الشرح والإصلاح والكتابة",
+     "items": [
+      "أسفل لوحة النتيجة يستطيع «✨ AI 도우미» شرح الكود وإصلاح الأخطاء وكتابة كود من وصف",
+      "لا يدخل الكود المُصلَح أو الجديد إلى الملف إلا بعد الضغط على تطبيق"
+     ]
+    },
+    "nw": {
+     "title": "AI helper: explain, fix, write",
+     "items": [
+      "Under the result pane, \"✨ AI 도우미\" can explain code, fix errors and write code from a description",
+      "Fixed or new code goes into the file only after you press apply"
+     ]
+    },
+    "gk": {
+     "title": "AI 도우미: 설명·고쳐 줘·만들어 줘",
+     "items": [
+      "결과 칸 아래 '✨ AI 도우미'에서 코드 설명, 오류 고치기, 말로 코드 만들기를 할 수 있어요",
+      "고친 코드와 만든 코드는 '적용'을 눌러야 들어가요"
      ]
     }
    }
@@ -2037,6 +2967,84 @@
      "items": [
       "Re-checked every b189-b191 command, event and % value; fixed the missing damage player N (heal/damage are checked for 1-100)"
      ]
+    },
+    "es": {
+     "title": "Revisión completa de comandos de BeaconScript",
+     "items": [
+      "Se volvieron a revisar todos los comandos, eventos y valores % de b189-b191 y se corrigió el damage player N que faltaba (heal/damage se comprueban de 1 a 100)"
+     ]
+    },
+    "fr": {
+     "title": "Vérification complète des commandes BeaconScript",
+     "items": [
+      "Toutes les commandes, événements et valeurs % de b189-b191 ont été revérifiés ; correction du damage player N manquant (heal/damage vérifiés de 1 à 100)"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: alle Befehle geprüft",
+     "items": [
+      "Alle Befehle, Ereignisse und %-Werte aus b189-b191 erneut geprüft; fehlendes damage player N behoben (heal/damage werden von 1 bis 100 geprüft)"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript のコマンドを総点検",
+     "items": [
+      "b189〜b191 のコマンド・イベント・% 値をまとめて確認し直し、抜けていた damage player N を修正しました (heal・damage は 1〜100 をチェック)"
+     ]
+    },
+    "zh": {
+     "title": "全面检查 BeaconScript 命令",
+     "items": [
+      "重新检查了 b189~b191 的全部命令、事件和 % 值，修复了缺失的 damage player N（heal/damage 检查范围为 1~100）"
+     ]
+    },
+    "pt": {
+     "title": "Verificação completa dos comandos do BeaconScript",
+     "items": [
+      "Todos os comandos, eventos e valores % de b189-b191 foram verificados de novo; corrigido o damage player N que faltava (heal/damage são verificados de 1 a 100)"
+     ]
+    },
+    "ru": {
+     "title": "Полная проверка команд BeaconScript",
+     "items": [
+      "Заново проверены все команды, события и значения % из b189-b191; исправлена пропущенная damage player N (heal/damage проверяются от 1 до 100)"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript komutlarının tam kontrolü",
+     "items": [
+      "b189-b191 komutları, olayları ve % değerleri yeniden kontrol edildi; eksik olan damage player N düzeltildi (heal/damage 1-100 arasında kontrol edilir)"
+     ]
+    },
+    "it": {
+     "title": "Controllo completo dei comandi BeaconScript",
+     "items": [
+      "Ricontrollati tutti i comandi, eventi e valori % di b189-b191; corretto il damage player N mancante (heal/damage sono controllati da 1 a 100)"
+     ]
+    },
+    "pl": {
+     "title": "Pełne sprawdzenie poleceń BeaconScript",
+     "items": [
+      "Ponownie sprawdzono wszystkie polecenia, zdarzenia i wartości % z b189-b191; naprawiono brakujące damage player N (heal/damage sprawdzane w zakresie 1-100)"
+     ]
+    },
+    "ar": {
+     "title": "فحص شامل لأوامر BeaconScript",
+     "items": [
+      "أُعيد فحص جميع أوامر وأحداث وقيم % في b189-b191، وأُصلح الأمر المفقود damage player N (يُفحص heal/damage من 1 إلى 100)"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript full command check",
+     "items": [
+      "Re-checked every b189-b191 command, event and % value; fixed the missing damage player N (heal/damage are checked for 1-100)"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript 명령 전부 점검",
+     "items": [
+      "b189~b191 명령·이벤트·% 값을 한 번에 다시 확인해서 빠졌던 damage player N을 고쳤어요 (heal·damage는 1~100까지 검사)"
+     ]
     }
    }
   },
@@ -2054,6 +3062,97 @@
      "items": [
       "Variables can be written in braces like {score} (set variable {score} to 3, if variable {score} >= 5:, and inside texts). {_name_} shows as a local variable",
       "Recognises %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (Potato API needed)"
+     ]
+    },
+    "es": {
+     "title": "BeaconScript: notación {variable} y nuevos valores %",
+     "items": [
+      "Las variables se pueden escribir entre llaves, como {score} (set variable {score} to 3, if variable {score} >= 5:, y {score} dentro de textos). {_nombre_} se muestra como variable local",
+      "Reconoce los marcadores %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (requiere Potato API)"
+     ]
+    },
+    "fr": {
+     "title": "BeaconScript : notation {variable} et nouvelles valeurs %",
+     "items": [
+      "Les variables peuvent s'écrire entre accolades, comme {score} (set variable {score} to 3, if variable {score} >= 5:, et {score} dans les textes). {_nom_} s'affiche comme variable locale",
+      "Reconnaît les marqueurs %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (Potato API requis)"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: {Variable}-Schreibweise und neue %-Werte",
+     "items": [
+      "Variablen können in geschweiften Klammern geschrieben werden, z. B. {score} (set variable {score} to 3, if variable {score} >= 5:, und {score} in Texten). {_name_} wird als lokale Variable angezeigt",
+      "Erkennt die Platzhalter %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (Potato API nötig)"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript の {変数} 表記と新しい % 値",
+     "items": [
+      "変数を {score} のように波かっこで書けます (set variable {score} to 3、if variable {score} >= 5:、文章の中の {score})。{_名前_} はローカル変数として表示されます",
+      "%nearest_player% %random_player% %farest_player% %nearest_mob% %random_mob% %farest_mob% %nearest_monster% %random_monster% %farest_monster% %player's_uuid% %mod_name% %mod_uuid% %crafted_item% %placed_block% %distroyed_block% のプレースホルダーを認識 (Potato API が必要)"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript {变量} 写法和新的 % 值",
+     "items": [
+      "变量可以用花括号书写，如 {score}（set variable {score} to 3、if variable {score} >= 5:、文字中的 {score}）。{_名称_} 显示为局部变量",
+      "识别占位符 %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block%（需要 Potato API）"
+     ]
+    },
+    "pt": {
+     "title": "BeaconScript: notação {variável} e novos valores %",
+     "items": [
+      "As variáveis podem ser escritas entre chaves, como {score} (set variable {score} to 3, if variable {score} >= 5:, e {score} dentro de textos). {_nome_} aparece como variável local",
+      "Reconhece os marcadores %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (requer Potato API)"
+     ]
+    },
+    "ru": {
+     "title": "BeaconScript: запись {переменная} и новые значения %",
+     "items": [
+      "Переменные можно писать в фигурных скобках, например {score} (set variable {score} to 3, if variable {score} >= 5:, а также {score} в тексте). {_имя_} показывается как локальная переменная",
+      "Распознаёт заполнители %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (нужен Potato API)"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript {değişken} yazımı ve yeni % değerleri",
+     "items": [
+      "Değişkenler {score} gibi süslü parantezle yazılabilir (set variable {score} to 3, if variable {score} >= 5:, metin içindeki {score}). {_ad_} yerel değişken olarak gösterilir",
+      "%nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% yer tutucularını tanır (Potato API gerekir)"
+     ]
+    },
+    "it": {
+     "title": "BeaconScript: notazione {variabile} e nuovi valori %",
+     "items": [
+      "Le variabili si possono scrivere tra graffe, come {score} (set variable {score} to 3, if variable {score} >= 5:, e {score} nei testi). {_nome_} appare come variabile locale",
+      "Riconosce i segnaposto %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (serve Potato API)"
+     ]
+    },
+    "pl": {
+     "title": "BeaconScript: zapis {zmienna} i nowe wartości %",
+     "items": [
+      "Zmienne można zapisywać w nawiasach klamrowych, np. {score} (set variable {score} to 3, if variable {score} >= 5:, a także {score} w tekście). {_nazwa_} jest pokazywana jako zmienna lokalna",
+      "Rozpoznaje symbole zastępcze %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (wymaga Potato API)"
+     ]
+    },
+    "ar": {
+     "title": "BeaconScript: كتابة {متغير} وقيم % جديدة",
+     "items": [
+      "يمكن كتابة المتغيرات بين أقواس معقوفة مثل {score} (set variable {score} to 3، if variable {score} >= 5:، و{score} داخل النصوص). يظهر {_الاسم_} كمتغير محلي",
+      "يتعرّف على العناصر النائبة %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (يتطلب Potato API)"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript {variable} notation and new % values",
+     "items": [
+      "Variables can be written in braces like {score} (set variable {score} to 3, if variable {score} >= 5:, and inside texts). {_name_} shows as a local variable",
+      "Recognises %nearest_player%, %random_player%, %farest_player%, %nearest_mob%, %random_mob%, %farest_mob%, %nearest_monster%, %random_monster%, %farest_monster%, %player's_uuid%, %mod_name%, %mod_uuid%, %crafted_item%, %placed_block%, %distroyed_block% (Potato API needed)"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript {변수} 표기와 새 % 값",
+     "items": [
+      "변수를 {score}처럼 중괄호로 쓸 수 있어요 (set variable {score} to 3, if variable {score} >= 5:, 글 안의 {score}). {_이름_}은 지역 변수로 보여 줘요",
+      "%nearest_player% %random_player% %farest_player% %nearest_mob% %random_mob% %farest_mob% %nearest_monster% %random_monster% %farest_monster% %player's_uuid% %mod_name% %mod_uuid% %crafted_item% %placed_block% %distroyed_block% 자리표시 인식 (Potato API 필요)"
      ]
     }
    }
@@ -2079,6 +3178,136 @@
       "%attacker% %victim% %player% %random% %player_ITEM_count% placeholders (Potato API needed)",
       "Suggestions go word by word (play, sound, sound name), plus a new 'Sounds and loops' example"
      ]
+    },
+    "es": {
+     "title": "BeaconScript: comandos de sonido, repetición, curación, hora y clima",
+     "items": [
+      "Comprueba play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N y broadcast \"texto\"",
+      "Comprueba set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds y set variable x to random A to B",
+      "Eventos on death y on respawn, y la condición if %attacker% is (not) player:",
+      "Marcadores %attacker% %victim% %player% %random% %player_ITEM_count% (requiere Potato API)",
+      "El autocompletado avanza palabra por palabra (play → sound → nombre del sonido), y nuevo ejemplo 'Sonidos y repeticiones'"
+     ]
+    },
+    "fr": {
+     "title": "BeaconScript : commandes de son, boucle, soin, heure et météo",
+     "items": [
+      "Vérifie play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N et broadcast \"texte\"",
+      "Vérifie set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds et set variable x to random A to B",
+      "Événements on death et on respawn, et condition if %attacker% is (not) player:",
+      "Marqueurs %attacker% %victim% %player% %random% %player_ITEM_count% (Potato API requis)",
+      "La saisie automatique avance mot par mot (play → sound → nom du son), et nouvel exemple « Sons et boucles »"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: Befehle für Sound, Schleife, Heilung, Zeit und Wetter",
+     "items": [
+      "Prüft play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N und broadcast \"Text\"",
+      "Prüft set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds und set variable x to random A to B",
+      "Ereignisse on death und on respawn sowie die Bedingung if %attacker% is (not) player:",
+      "Platzhalter %attacker% %victim% %player% %random% %player_ITEM_count% (Potato API nötig)",
+      "Vorschläge gehen Wort für Wort weiter (play → sound → Soundname), plus neues Beispiel 'Sounds und Schleifen'"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript の音・繰り返し・回復・時間・天気コマンド",
+     "items": [
+      "play sound hit (click・hurt・swing・bow・hit・break)、loop N times: (1〜20)、heal/damage player N、broadcast \"文章\" をチェック",
+      "set time day・night・noon・midnight・sunrise・sunset・0〜23、set weather clear・rain・storm、give effect NAME N seconds、set variable x to random A to B をチェック",
+      "on death、on respawn イベントと if %attacker% is (not) player: 条件",
+      "%attacker% %victim% %player% %random% %player_ITEM_count% プレースホルダー (Potato API が必要)",
+      "自動補完が play → sound → 音の名前のように一語ずつ続き、例題「音と繰り返し」を追加"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 声音、循环、回血、时间和天气命令",
+     "items": [
+      "检查 play sound hit（click、hurt、swing、bow、hit、break）、loop N times:（1~20）、heal/damage player N、broadcast \"文字\"",
+      "检查 set time day/night/noon/midnight/sunrise/sunset/0~23、set weather clear/rain/storm、give effect NAME N seconds、set variable x to random A to B",
+      "on death、on respawn 事件和 if %attacker% is (not) player: 条件",
+      "%attacker% %victim% %player% %random% %player_ITEM_count% 占位符（需要 Potato API）",
+      "自动补全按单词逐个推荐（play → sound → 声音名称），并新增示例“声音和循环”"
+     ]
+    },
+    "pt": {
+     "title": "BeaconScript: comandos de som, repetição, cura, hora e clima",
+     "items": [
+      "Verifica play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N e broadcast \"texto\"",
+      "Verifica set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds e set variable x to random A to B",
+      "Eventos on death e on respawn, e a condição if %attacker% is (not) player:",
+      "Marcadores %attacker% %victim% %player% %random% %player_ITEM_count% (requer Potato API)",
+      "O autocompletar segue palavra por palavra (play → sound → nome do som), e novo exemplo 'Sons e repetições'"
+     ]
+    },
+    "ru": {
+     "title": "BeaconScript: команды звука, повтора, лечения, времени и погоды",
+     "items": [
+      "Проверяет play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N и broadcast \"текст\"",
+      "Проверяет set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds и set variable x to random A to B",
+      "События on death и on respawn, условие if %attacker% is (not) player:",
+      "Заполнители %attacker% %victim% %player% %random% %player_ITEM_count% (нужен Potato API)",
+      "Автодополнение идёт по одному слову (play → sound → название звука), новый пример «Звуки и повторы»"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript ses, döngü, iyileştirme, zaman ve hava komutları",
+     "items": [
+      "play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N ve broadcast \"metin\" kontrol edilir",
+      "set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds ve set variable x to random A to B kontrol edilir",
+      "on death ve on respawn olayları ile if %attacker% is (not) player: koşulu",
+      "%attacker% %victim% %player% %random% %player_ITEM_count% yer tutucuları (Potato API gerekir)",
+      "Otomatik tamamlama kelime kelime ilerler (play → sound → ses adı) ve yeni 'Sesler ve döngüler' örneği eklendi"
+     ]
+    },
+    "it": {
+     "title": "BeaconScript: comandi di suono, ripetizione, cura, ora e meteo",
+     "items": [
+      "Controlla play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N e broadcast \"testo\"",
+      "Controlla set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds e set variable x to random A to B",
+      "Eventi on death e on respawn e la condizione if %attacker% is (not) player:",
+      "Segnaposto %attacker% %victim% %player% %random% %player_ITEM_count% (serve Potato API)",
+      "Il completamento automatico procede parola per parola (play → sound → nome del suono), e nuovo esempio 'Suoni e ripetizioni'"
+     ]
+    },
+    "pl": {
+     "title": "BeaconScript: polecenia dźwięku, pętli, leczenia, czasu i pogody",
+     "items": [
+      "Sprawdza play sound hit (click, hurt, swing, bow, hit, break), loop N times: (1-20), heal/damage player N i broadcast \"tekst\"",
+      "Sprawdza set time day/night/noon/midnight/sunrise/sunset/0-23, set weather clear/rain/storm, give effect NAME N seconds i set variable x to random A to B",
+      "Zdarzenia on death i on respawn oraz warunek if %attacker% is (not) player:",
+      "Symbole zastępcze %attacker% %victim% %player% %random% %player_ITEM_count% (wymaga Potato API)",
+      "Podpowiedzi idą słowo po słowie (play → sound → nazwa dźwięku), nowy przykład „Dźwięki i pętle”"
+     ]
+    },
+    "ar": {
+     "title": "BeaconScript: أوامر الصوت والتكرار والعلاج والوقت والطقس",
+     "items": [
+      "يفحص play sound hit (click، hurt، swing، bow، hit، break)، وloop N times: (1-20)، وheal/damage player N، وbroadcast \"نص\"",
+      "يفحص set time day/night/noon/midnight/sunrise/sunset/0-23، وset weather clear/rain/storm، وgive effect NAME N seconds، وset variable x to random A to B",
+      "حدثا on death وon respawn، والشرط if %attacker% is (not) player:",
+      "العناصر النائبة %attacker% %victim% %player% %random% %player_ITEM_count% (يتطلب Potato API)",
+      "الإكمال التلقائي يقترح كلمة بكلمة (play ← sound ← اسم الصوت)، مع مثال جديد «الأصوات والتكرار»"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript sound, loop, heal, time and weather commands",
+     "items": [
+      "Checks play sound hit, loop N times:, heal/damage player N, broadcast \"text\"",
+      "Checks set time, set weather, give effect NAME N seconds, set variable x to random A to B",
+      "on death / on respawn events and if %attacker% is (not) player: conditions",
+      "%attacker% %victim% %player% %random% %player_ITEM_count% placeholders (Potato API needed)",
+      "Suggestions go word by word (play, sound, sound name), plus a new 'Sounds and loops' example"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript 소리·반복·회복·시간·날씨 명령",
+     "items": [
+      "play sound hit (click·hurt·swing·bow·hit·break), loop N times: (1~20), heal/damage player N, broadcast \"글\" 검사",
+      "set time day·night·noon·midnight·sunrise·sunset·0~23, set weather clear·rain·storm, give effect 이름 N seconds, set variable x to random A to B 검사",
+      "on death, on respawn 이벤트와 if %attacker% is (not) player: 조건",
+      "%attacker% %victim% %player% %random% %player_아이템_count% 자리표시 (Potato API 필요)",
+      "자동완성이 play → sound → 소리 이름처럼 한 단어씩 이어지고, 예제 '소리와 반복' 추가"
+     ]
     }
    }
   },
@@ -2099,6 +3328,110 @@
       "Checks and previews the variable commands: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ...",
       "Recognises %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, checks the 100-character limit for say/chat, new 'Stone counter' example"
      ]
+    },
+    "es": {
+     "title": "BeaconScript: sugerencias palabra por palabra y variables",
+     "items": [
+      "Al escribir o se sugiere on; después de on, world/join/mine...; después de world, generate, una palabra a la vez (Tab la inserta y se abre la siguiente lista)",
+      "Comprueba y previsualiza los comandos de variables: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Reconoce %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, comprueba el límite de 100 caracteres de say/chat y nuevo ejemplo 'Contador de piedras'"
+     ]
+    },
+    "fr": {
+     "title": "BeaconScript : suggestions mot par mot et variables",
+     "items": [
+      "Taper o propose on ; après on, world/join/mine... ; après world, generate, un mot à la fois (Tab l'insère et la liste suivante s'ouvre)",
+      "Vérifie et prévisualise les commandes de variables : set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Reconnaît %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, vérifie la limite de 100 caractères de say/chat, nouvel exemple « Compteur de pierres »"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: Vorschläge Wort für Wort und Variablen",
+     "items": [
+      "Bei o wird on vorgeschlagen, nach on world/join/mine..., nach world generate, immer ein Wort (Tab fügt es ein und die nächste Liste öffnet sich)",
+      "Prüft und zeigt Variablenbefehle in der Vorschau: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Erkennt %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, prüft das 100-Zeichen-Limit für say/chat, neues Beispiel 'Steinzähler'"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript の自動補完を一語ずつ、変数コマンド",
+     "items": [
+      "o と打つと on、on の次は world・join・mine…、world の次は generate のように一語ずつ続けて提案 (Tab で入れるとすぐ次の単語リストが出ます)",
+      "変数コマンドのチェック・プレビュー: set variable、add … to variable、subtract … from variable、reset variable、if variable … (>= <= > < = !=)",
+      "%var_name%、%player_hp%、%player_max_hp%、%player_item%、%player_biome%、%world_day%、%world_time% プレースホルダーを認識、say/chat の 100 文字チェック、例題「石カウンター」を追加"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 逐词自动补全和变量命令",
+     "items": [
+      "输入 o 推荐 on，on 之后推荐 world/join/mine…，world 之后推荐 generate，逐词接续（按 Tab 插入后会立即弹出下一个单词列表）",
+      "检查并预览变量命令：set variable、add … to variable、subtract … from variable、reset variable、if variable …（>= <= > < = !=）",
+      "识别 %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time% 占位符，检查 say/chat 的 100 字限制，新增示例“数石头”"
+     ]
+    },
+    "pt": {
+     "title": "BeaconScript: sugestões palavra por palavra e variáveis",
+     "items": [
+      "Ao digitar o, sugere on; depois de on, world/join/mine...; depois de world, generate, uma palavra por vez (Tab insere e a próxima lista abre)",
+      "Verifica e mostra a prévia dos comandos de variáveis: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Reconhece %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, verifica o limite de 100 caracteres de say/chat e novo exemplo 'Contador de pedras'"
+     ]
+    },
+    "ru": {
+     "title": "BeaconScript: подсказки по одному слову и переменные",
+     "items": [
+      "При вводе o предлагается on, после on — world/join/mine..., после world — generate, по одному слову (Tab вставляет слово и сразу открывает следующий список)",
+      "Проверка и предпросмотр команд переменных: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Распознаёт %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, проверяет лимит 100 символов для say/chat, новый пример «Счётчик камня»"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript kelime kelime öneriler ve değişkenler",
+     "items": [
+      "o yazınca on, on'dan sonra world/join/mine..., world'den sonra generate gibi kelime kelime önerilir (Tab ile eklenince sonraki liste hemen açılır)",
+      "Değişken komutlarını kontrol eder ve önizler: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "%var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time% yer tutucularını tanır, say/chat için 100 karakter sınırını kontrol eder, yeni 'Taş sayacı' örneği"
+     ]
+    },
+    "it": {
+     "title": "BeaconScript: suggerimenti parola per parola e variabili",
+     "items": [
+      "Digitando o viene suggerito on, dopo on world/join/mine..., dopo world generate, una parola alla volta (Tab la inserisce e si apre subito l'elenco successivo)",
+      "Controlla e mostra in anteprima i comandi delle variabili: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Riconosce %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, controlla il limite di 100 caratteri di say/chat, nuovo esempio 'Contapietre'"
+     ]
+    },
+    "pl": {
+     "title": "BeaconScript: podpowiedzi słowo po słowie i zmienne",
+     "items": [
+      "Po wpisaniu o podpowiada on, po on world/join/mine..., po world generate, po jednym słowie (Tab wstawia słowo i od razu otwiera następną listę)",
+      "Sprawdza i pokazuje podgląd poleceń zmiennych: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ... (>= <= > < = !=)",
+      "Rozpoznaje %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, sprawdza limit 100 znaków dla say/chat, nowy przykład „Licznik kamienia”"
+     ]
+    },
+    "ar": {
+     "title": "BeaconScript: اقتراحات كلمة بكلمة والمتغيرات",
+     "items": [
+      "عند كتابة o يُقترح on، وبعد on يُقترح world/join/mine...، وبعد world يُقترح generate، كلمة واحدة في كل مرة (يدرجها Tab وتظهر القائمة التالية فورًا)",
+      "فحص ومعاينة أوامر المتغيرات: set variable، وadd ... to variable، وsubtract ... from variable، وreset variable، وif variable ... (>= <= > < = !=)",
+      "يتعرّف على %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%، ويفحص حد 100 حرف لـ say/chat، مع مثال جديد «عدّاد الحجارة»"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript word-by-word suggestions and variables",
+     "items": [
+      "Typing o suggests on, then world/join/mine..., then generate, one word at a time (Tab inserts it and the next list opens)",
+      "Checks and previews the variable commands: set variable, add ... to variable, subtract ... from variable, reset variable, if variable ...",
+      "Recognises %var_name%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time%, checks the 100-character limit for say/chat, new 'Stone counter' example"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript 자동완성을 한 단어씩, 변수 명령",
+     "items": [
+      "o를 치면 on, on 다음에는 world·join·mine…, world 다음에는 generate 처럼 한 단어씩 이어서 추천 (Tab으로 넣으면 다음 단어 목록이 바로 떠요)",
+      "변수 명령 검사·미리보기: set variable, add … to variable, subtract … from variable, reset variable, if variable … (>= <= > < = !=)",
+      "%var_이름%, %player_hp%, %player_max_hp%, %player_item%, %player_biome%, %world_day%, %world_time% 자리표시 인식, say/chat 100자 검사, 예제 '돌 세기' 추가"
+     ]
     }
    }
   },
@@ -2115,6 +3448,84 @@
      "items": [
       "Recognises the %player_z% placeholder (Potato API needed)"
      ]
+    },
+    "es": {
+     "title": "BeaconScript: %player_z%",
+     "items": [
+      "Reconoce el marcador %player_z% (requiere Potato API)"
+     ]
+    },
+    "fr": {
+     "title": "BeaconScript : %player_z%",
+     "items": [
+      "Reconnaît le marqueur %player_z% (Potato API requis)"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: %player_z% hinzugefügt",
+     "items": [
+      "Erkennt den Platzhalter %player_z% (Potato API nötig)"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript に %player_z% を追加",
+     "items": [
+      "%player_z% プレースホルダーを認識 (Potato API が必要)"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 新增 %player_z%",
+     "items": [
+      "识别 %player_z% 占位符（需要 Potato API）"
+     ]
+    },
+    "pt": {
+     "title": "BeaconScript: %player_z%",
+     "items": [
+      "Reconhece o marcador %player_z% (requer Potato API)"
+     ]
+    },
+    "ru": {
+     "title": "BeaconScript: добавлен %player_z%",
+     "items": [
+      "Распознаёт заполнитель %player_z% (нужен Potato API)"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript %player_z% eklendi",
+     "items": [
+      "%player_z% yer tutucusunu tanır (Potato API gerekir)"
+     ]
+    },
+    "it": {
+     "title": "BeaconScript: aggiunto %player_z%",
+     "items": [
+      "Riconosce il segnaposto %player_z% (serve Potato API)"
+     ]
+    },
+    "pl": {
+     "title": "BeaconScript: dodano %player_z%",
+     "items": [
+      "Rozpoznaje symbol zastępczy %player_z% (wymaga Potato API)"
+     ]
+    },
+    "ar": {
+     "title": "BeaconScript: إضافة %player_z%",
+     "items": [
+      "يتعرّف على العنصر النائب %player_z% (يتطلب Potato API)"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript %player_z%",
+     "items": [
+      "Recognises the %player_z% placeholder (Potato API needed)"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript %player_z% 추가",
+     "items": [
+      "%player_z% 자리표시를 알아봄 (Potato API 필요)"
+     ]
     }
    }
   },
@@ -2130,6 +3541,84 @@
      "title": "%…% shown in the BeaconScript preview",
      "items": [
       "Placeholders such as %player_name% inside texts get their own card in the preview, marked '(Potato API needed)'"
+     ]
+    },
+    "es": {
+     "title": "%…% en la vista previa de BeaconScript",
+     "items": [
+      "Los marcadores como %player_name% dentro de textos aparecen en su propia tarjeta en la vista previa, marcados con '(requiere Potato API)'"
+     ]
+    },
+    "fr": {
+     "title": "%…% affiché dans l'aperçu BeaconScript",
+     "items": [
+      "Les marqueurs comme %player_name% dans les textes ont leur propre carte dans l'aperçu, avec la mention « (Potato API requis) »"
+     ]
+    },
+    "de": {
+     "title": "%…% in der BeaconScript-Vorschau",
+     "items": [
+      "Platzhalter wie %player_name% in Texten erscheinen in der Vorschau als eigene Karte mit dem Hinweis '(Potato API nötig)'"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript のプレビューに %…% を表示",
+     "items": [
+      "文章の中の %player_name% などのプレースホルダーがプレビューに別のカードで表示され、「(Potato API が必要)」が付きます"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 预览中显示 %…%",
+     "items": [
+      "文字中的 %player_name% 等占位符会在预览中单独显示为卡片，并标注“（需要 Potato API）”"
+     ]
+    },
+    "pt": {
+     "title": "%…% na prévia do BeaconScript",
+     "items": [
+      "Marcadores como %player_name% dentro de textos aparecem em um cartão próprio na prévia, marcados com '(requer Potato API)'"
+     ]
+    },
+    "ru": {
+     "title": "%…% в предпросмотре BeaconScript",
+     "items": [
+      "Заполнители вроде %player_name% в тексте показываются в предпросмотре отдельной карточкой с пометкой «(нужен Potato API)»"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript önizlemesinde %…% gösterimi",
+     "items": [
+      "Metin içindeki %player_name% gibi yer tutucular önizlemede ayrı bir kartta '(Potato API gerekir)' notuyla gösterilir"
+     ]
+    },
+    "it": {
+     "title": "%…% nell'anteprima di BeaconScript",
+     "items": [
+      "I segnaposto come %player_name% nei testi hanno una scheda a parte nell'anteprima, con la nota '(serve Potato API)'"
+     ]
+    },
+    "pl": {
+     "title": "%…% w podglądzie BeaconScript",
+     "items": [
+      "Symbole zastępcze, takie jak %player_name% w tekście, mają w podglądzie osobną kartę z dopiskiem „(wymaga Potato API)”"
+     ]
+    },
+    "ar": {
+     "title": "عرض %…% في معاينة BeaconScript",
+     "items": [
+      "تظهر العناصر النائبة مثل %player_name% داخل النصوص في بطاقة خاصة بها في المعاينة، مع عبارة «(يتطلب Potato API)»"
+     ]
+    },
+    "nw": {
+     "title": "%…% shown in the BeaconScript preview",
+     "items": [
+      "Placeholders such as %player_name% inside texts get their own card in the preview, marked '(Potato API needed)'"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript 미리보기에 %…% 표시",
+     "items": [
+      "글 안의 %player_name% 같은 자리표시가 미리보기에 따로 카드로 나오고 '(Potato API 필요)'가 붙음"
      ]
     }
    }
@@ -2148,6 +3637,97 @@
      "items": [
       "Checks and previews disable/enable collision of (tree, rock, ore, water, block, item names)",
       "Recognises %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% in texts and suggests the right one for typos (they only turn into values with the Potato API mod)"
+     ]
+    },
+    "es": {
+     "title": "BeaconScript: colisiones y marcadores",
+     "items": [
+      "Comprueba y previsualiza disable collision of / enable collision of (tree, rock, ore, water, block, nombres de objetos)",
+      "Reconoce %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% dentro de textos y, si hay un error, sugiere '¿Quisiste decir…?' (solo se convierten en valores con el mod Potato API)"
+     ]
+    },
+    "fr": {
+     "title": "BeaconScript : collisions et marqueurs",
+     "items": [
+      "Vérifie et prévisualise disable collision of / enable collision of (tree, rock, ore, water, block, noms d'objets)",
+      "Reconnaît %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% dans les textes et propose « Vouliez-vous dire… ? » en cas de faute (ils ne deviennent des valeurs qu'avec le mod Potato API)"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: Kollision und Platzhalter",
+     "items": [
+      "Prüft und zeigt disable collision of / enable collision of (tree, rock, ore, water, block, Itemnamen) in der Vorschau",
+      "Erkennt %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% in Texten und schlägt bei Tippfehlern 'Meintest du …?' vor (sie werden nur mit dem Potato-API-Mod zu Werten)"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript の当たり判定オフとプレースホルダー",
+     "items": [
+      "disable collision of / enable collision of (tree・rock・ore・water・block・アイテム名) のチェックとプレビュー",
+      "文章の中の %player_name% %player_location% %world_player_count% %online_player% %player_x% %player_y% %world_name% を認識し、間違いは「もしかして…?」で知らせます (Potato API モードでのみ値に変わります)"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 关闭碰撞和占位符",
+     "items": [
+      "检查并预览 disable collision of / enable collision of（tree、rock、ore、water、block、物品名称）",
+      "识别文字中的 %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name%，写错时会提示“你是不是想写…？”（仅在 Potato API 模组中才会变为实际值）"
+     ]
+    },
+    "pt": {
+     "title": "BeaconScript: colisão e marcadores",
+     "items": [
+      "Verifica e mostra a prévia de disable collision of / enable collision of (tree, rock, ore, water, block, nomes de itens)",
+      "Reconhece %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% dentro de textos e, se houver erro, sugere 'Você quis dizer…?' (só viram valores com o mod Potato API)"
+     ]
+    },
+    "ru": {
+     "title": "BeaconScript: столкновения и заполнители",
+     "items": [
+      "Проверка и предпросмотр disable collision of / enable collision of (tree, rock, ore, water, block, названия предметов)",
+      "Распознаёт %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% в тексте и при опечатке подсказывает «Может быть, …?» (значения подставляются только с модом Potato API)"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript çarpışma ve yer tutucular",
+     "items": [
+      "disable collision of / enable collision of (tree, rock, ore, water, block, eşya adları) kontrol edilir ve önizlenir",
+      "Metin içindeki %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% tanınır, hatalıysa 'Bunu mu demek istediniz…?' diye önerilir (yalnızca Potato API moduyla değere dönüşür)"
+     ]
+    },
+    "it": {
+     "title": "BeaconScript: collisioni e segnaposto",
+     "items": [
+      "Controlla e mostra in anteprima disable collision of / enable collision of (tree, rock, ore, water, block, nomi di oggetti)",
+      "Riconosce %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% nei testi e, in caso di errore, suggerisce 'Forse intendevi…?' (diventano valori solo con la mod Potato API)"
+     ]
+    },
+    "pl": {
+     "title": "BeaconScript: kolizje i symbole zastępcze",
+     "items": [
+      "Sprawdza i pokazuje podgląd disable collision of / enable collision of (tree, rock, ore, water, block, nazwy przedmiotów)",
+      "Rozpoznaje %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% w tekście, a przy literówce podpowiada „Czy chodziło o…?” (wartości pojawiają się tylko z modem Potato API)"
+     ]
+    },
+    "ar": {
+     "title": "BeaconScript: إيقاف التصادم والعناصر النائبة",
+     "items": [
+      "فحص ومعاينة disable collision of / enable collision of (tree، rock، ore، water، block، أسماء العناصر)",
+      "يتعرّف على %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% داخل النصوص، وعند الخطأ يقترح «هل تقصد…؟» (لا تتحول إلى قيم إلا مع تعديل Potato API)"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript collision and placeholders",
+     "items": [
+      "Checks and previews disable/enable collision of (tree, rock, ore, water, block, item names)",
+      "Recognises %player_name%, %player_location%, %world_player_count%, %online_player%, %player_x%, %player_y%, %world_name% in texts and suggests the right one for typos (they only turn into values with the Potato API mod)"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript 부딪힘 끄기와 자리표시",
+     "items": [
+      "disable collision of / enable collision of (tree·rock·ore·water·block·아이템 이름) 검사와 미리보기",
+      "글 안의 %player_name% %player_location% %world_player_count% %online_player% %player_x% %player_y% %world_name% 를 알아보고, 틀리면 '혹시 …?'로 알려 줌 (Potato API 모드에서만 값으로 바뀜)"
      ]
     }
    }
@@ -2168,6 +3748,110 @@
       "Checks and explains fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain, with an optional biome (start forest desert volcano jungle mesa rock mangrove ice)",
       "Checks remove all trees/rocks/ores/structures and suggests the right word for typos",
       "Coordinates starting with ~ show as relative to the spawn, and a new 'Empty start island' example"
+     ]
+    },
+    "es": {
+     "title": "BeaconScript: comandos de terreno",
+     "items": [
+      "Comprueba fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain y lo explica palabra por palabra (con nombre de bioma opcional: start forest desert volcano jungle mesa rock mangrove ice)",
+      "Comprueba remove all trees/rocks/ores/structures y sugiere '¿Quisiste decir…?' ante errores",
+      "Las coordenadas que empiezan por ~ se muestran relativas a la posición inicial, y nuevo ejemplo 'Isla inicial vacía'"
+     ]
+    },
+    "fr": {
+     "title": "BeaconScript : commandes de terrain",
+     "items": [
+      "Vérifie fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain et l'explique mot par mot (biome facultatif : start forest desert volcano jungle mesa rock mangrove ice)",
+      "Vérifie remove all trees/rocks/ores/structures et propose « Vouliez-vous dire… ? » en cas de faute",
+      "Les coordonnées commençant par ~ s'affichent par rapport au point de départ, nouvel exemple « Île de départ vide »"
+     ]
+    },
+    "de": {
+     "title": "BeaconScript: Geländebefehle",
+     "items": [
+      "Prüft fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain und erklärt es Wort für Wort (optional mit Biom: start forest desert volcano jungle mesa rock mangrove ice)",
+      "Prüft remove all trees/rocks/ores/structures und schlägt bei Tippfehlern 'Meintest du …?' vor",
+      "Koordinaten mit ~ werden relativ zum Startpunkt angezeigt, plus neues Beispiel 'Leere Startinsel'"
+     ]
+    },
+    "ja": {
+     "title": "BeaconScript の地形変更コマンド",
+     "items": [
+      "fill ~x ~z ~x2 ~z2 to land・beach・ocean・mountain をチェックし単語ごとに解説 (後ろに地域名: start forest desert volcano jungle mesa rock mangrove ice)",
+      "remove all trees・rocks・ores・structures をチェック、つづりの間違いは「もしかして…?」で知らせます",
+      "~ で始まる座標を「開始位置基準」で表示し、例題に「空のスタート島」を追加"
+     ]
+    },
+    "zh": {
+     "title": "BeaconScript 地形命令",
+     "items": [
+      "检查 fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain 并逐词解释（后面可加地区名：start forest desert volcano jungle mesa rock mangrove ice）",
+      "检查 remove all trees/rocks/ores/structures，拼写错误时提示“你是不是想写…？”",
+      "以 ~ 开头的坐标显示为相对出生点的位置，并新增示例“空白初始岛”"
+     ]
+    },
+    "pt": {
+     "title": "BeaconScript: comandos de terreno",
+     "items": [
+      "Verifica fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain e explica palavra por palavra (com bioma opcional: start forest desert volcano jungle mesa rock mangrove ice)",
+      "Verifica remove all trees/rocks/ores/structures e sugere 'Você quis dizer…?' para erros de digitação",
+      "Coordenadas que começam com ~ aparecem em relação ao ponto inicial, e novo exemplo 'Ilha inicial vazia'"
+     ]
+    },
+    "ru": {
+     "title": "BeaconScript: команды изменения местности",
+     "items": [
+      "Проверяет fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain и разбирает по словам (необязательный биом: start forest desert volcano jungle mesa rock mangrove ice)",
+      "Проверяет remove all trees/rocks/ores/structures и при опечатке подсказывает «Может быть, …?»",
+      "Координаты, начинающиеся с ~, показываются относительно точки старта, новый пример «Пустой стартовый остров»"
+     ]
+    },
+    "tr": {
+     "title": "BeaconScript arazi komutları",
+     "items": [
+      "fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain kontrol edilir ve kelime kelime açıklanır (isteğe bağlı biyom: start forest desert volcano jungle mesa rock mangrove ice)",
+      "remove all trees/rocks/ores/structures kontrol edilir, yazım hatalarında 'Bunu mu demek istediniz…?' önerilir",
+      "~ ile başlayan koordinatlar başlangıç noktasına göre gösterilir ve yeni 'Boş başlangıç adası' örneği eklendi"
+     ]
+    },
+    "it": {
+     "title": "BeaconScript: comandi del terreno",
+     "items": [
+      "Controlla fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain e lo spiega parola per parola (bioma facoltativo: start forest desert volcano jungle mesa rock mangrove ice)",
+      "Controlla remove all trees/rocks/ores/structures e in caso di errore suggerisce 'Forse intendevi…?'",
+      "Le coordinate che iniziano con ~ sono mostrate rispetto al punto di partenza, nuovo esempio 'Isola iniziale vuota'"
+     ]
+    },
+    "pl": {
+     "title": "BeaconScript: polecenia terenu",
+     "items": [
+      "Sprawdza fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain i objaśnia słowo po słowie (opcjonalny biom: start forest desert volcano jungle mesa rock mangrove ice)",
+      "Sprawdza remove all trees/rocks/ores/structures, a przy literówce podpowiada „Czy chodziło o…?”",
+      "Współrzędne zaczynające się od ~ są pokazywane względem punktu startu, nowy przykład „Pusta wyspa startowa”"
+     ]
+    },
+    "ar": {
+     "title": "BeaconScript: أوامر تغيير التضاريس",
+     "items": [
+      "يفحص fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain ويشرحه كلمة بكلمة (مع اسم منطقة اختياري: start forest desert volcano jungle mesa rock mangrove ice)",
+      "يفحص remove all trees/rocks/ores/structures ويقترح «هل تقصد…؟» عند الخطأ الإملائي",
+      "تُعرض الإحداثيات التي تبدأ بـ ~ نسبةً إلى نقطة البداية، مع مثال جديد «جزيرة بداية فارغة»"
+     ]
+    },
+    "nw": {
+     "title": "BeaconScript terrain commands",
+     "items": [
+      "Checks and explains fill ~x ~z ~x2 ~z2 to land/beach/ocean/mountain, with an optional biome (start forest desert volcano jungle mesa rock mangrove ice)",
+      "Checks remove all trees/rocks/ores/structures and suggests the right word for typos",
+      "Coordinates starting with ~ show as relative to the spawn, and a new 'Empty start island' example"
+     ]
+    },
+    "gk": {
+     "title": "BeaconScript 땅 바꾸기 명령",
+     "items": [
+      "fill ~x ~z ~x2 ~z2 to land·beach·ocean·mountain 명령을 검사하고 단어별로 풀어 보여 줌(뒤에 지역 이름: start forest desert volcano jungle mesa rock mangrove ice)",
+      "remove all trees·rocks·ores·structures 검사, 틀린 철자는 '혹시 …?'로 알려 줌",
+      "~ 로 시작하는 좌표를 '시작 위치 기준'으로 보여 주고, 예제에 '빈 시작 섬' 추가"
      ]
     }
    }

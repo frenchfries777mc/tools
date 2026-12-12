@@ -3,6 +3,100 @@
  "name": "Tools 사이트",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v70",
+   "title": "다른 언어 번역 채우기",
+   "items": [
+    "최근에 추가돼 한국어와 영어로만 있던 문장과 패치노트를 스페인어, 프랑스어, 독일어, 일본어, 포르투갈어, 러시아어, 튀르키예어, 이탈리아어, 폴란드어, 아랍어로도 번역했어요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Translations filled in for other languages",
+     "items": [
+      "Recent text and patch notes that only existed in Korean and English are now also in Spanish, French, German, Japanese, Portuguese, Russian, Turkish, Italian, Polish and Arabic"
+     ]
+    },
+    "es": {
+     "title": "Traducciones completadas para otros idiomas",
+     "items": [
+      "Los textos y notas de versión recientes que solo estaban en coreano e inglés ahora también están en español, francés, alemán, japonés, portugués, ruso, turco, italiano, polaco y árabe"
+     ]
+    },
+    "fr": {
+     "title": "Traductions complétées pour les autres langues",
+     "items": [
+      "Les textes et notes de version récents qui n’existaient qu’en coréen et en anglais sont maintenant aussi en espagnol, français, allemand, japonais, portugais, russe, turc, italien, polonais et arabe"
+     ]
+    },
+    "de": {
+     "title": "Übersetzungen für andere Sprachen ergänzt",
+     "items": [
+      "Neue Texte und Patchnotes, die es nur auf Koreanisch und Englisch gab, gibt es jetzt auch auf Spanisch, Französisch, Deutsch, Japanisch, Portugiesisch, Russisch, Türkisch, Italienisch, Polnisch und Arabisch"
+     ]
+    },
+    "ja": {
+     "title": "ほかの言語の翻訳を追加",
+     "items": [
+      "韓国語と英語だけだった最近の文章とパッチノートを、スペイン語・フランス語・ドイツ語・日本語・ポルトガル語・ロシア語・トルコ語・イタリア語・ポーランド語・アラビア語にも翻訳しました"
+     ]
+    },
+    "zh": {
+     "title": "补全其他语言的翻译",
+     "items": [
+      "最近只有韩语和英语的文字和更新说明，现在也有西班牙语、法语、德语、日语、葡萄牙语、俄语、土耳其语、意大利语、波兰语和阿拉伯语版本"
+     ]
+    },
+    "pt": {
+     "title": "Traduções completadas para outros idiomas",
+     "items": [
+      "Textos e notas de atualização recentes que só existiam em coreano e inglês agora também estão em espanhol, francês, alemão, japonês, português, russo, turco, italiano, polonês e árabe"
+     ]
+    },
+    "ru": {
+     "title": "Добавлены переводы на другие языки",
+     "items": [
+      "Новые тексты и примечания к выпускам, которые были только на корейском и английском, теперь есть на испанском, французском, немецком, японском, португальском, русском, турецком, итальянском, польском и арабском"
+     ]
+    },
+    "tr": {
+     "title": "Diğer diller için çeviriler tamamlandı",
+     "items": [
+      "Yalnızca Korece ve İngilizce olan yeni metinler ve sürüm notları artık İspanyolca, Fransızca, Almanca, Japonca, Portekizce, Rusça, Türkçe, İtalyanca, Lehçe ve Arapça da var"
+     ]
+    },
+    "nw": {
+     "title": "Translations filled in for other languages",
+     "items": [
+      "Recent text and patch notes that only existed in Korean and English are now also in Spanish, French, German, Japanese, Portuguese, Russian, Turkish, Italian, Polish and Arabic"
+     ]
+    },
+    "gk": {
+     "title": "다른 언어 번역 채우기",
+     "items": [
+      "최근에 추가돼 한국어와 영어로만 있던 문장과 패치노트를 스페인어, 프랑스어, 독일어, 일본어, 포르투갈어, 러시아어, 튀르키예어, 이탈리아어, 폴란드어, 아랍어로도 번역했어요"
+     ]
+    },
+    "it": {
+     "title": "Traduzioni completate per le altre lingue",
+     "items": [
+      "I testi e le note di versione recenti che esistevano solo in coreano e inglese ora sono anche in spagnolo, francese, tedesco, giapponese, portoghese, russo, turco, italiano, polacco e arabo"
+     ]
+    },
+    "pl": {
+     "title": "Uzupełniono tłumaczenia na inne języki",
+     "items": [
+      "Nowe teksty i informacje o wersjach, które były tylko po koreańsku i angielsku, są teraz także po hiszpańsku, francusku, niemiecku, japońsku, portugalsku, rosyjsku, turecku, włosku, polsku i arabsku"
+     ]
+    },
+    "ar": {
+     "title": "إكمال الترجمات للغات الأخرى",
+     "items": [
+      "النصوص وملاحظات الإصدار الحديثة التي كانت بالكورية والإنجليزية فقط أصبحت الآن أيضًا بالإسبانية والفرنسية والألمانية واليابانية والبرتغالية والروسية والتركية والإيطالية والبولندية والعربية"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v69",
    "title": "언어 목록에서 중국어를 뺐어요",
@@ -14,6 +108,84 @@
      "title": "Chinese removed from the language list",
      "items": [
       "Chinese is no longer in the language picker. If you had it saved, the page uses your browser language (or English)"
+     ]
+    },
+    "es": {
+     "title": "Se quitó el chino de la lista de idiomas",
+     "items": [
+      "El chino ya no está en el selector de idioma. Si lo tenías guardado, la página usa el idioma del navegador (o inglés si no está disponible)"
+     ]
+    },
+    "fr": {
+     "title": "Le chinois retiré de la liste des langues",
+     "items": [
+      "Le chinois n'est plus dans le sélecteur de langue. Si vous l'aviez enregistré, la page utilise la langue du navigateur (ou l'anglais à défaut)"
+     ]
+    },
+    "de": {
+     "title": "Chinesisch aus der Sprachliste entfernt",
+     "items": [
+      "Chinesisch ist nicht mehr in der Sprachauswahl. Wer es gespeichert hatte, sieht die Seite in der Browsersprache (sonst Englisch)"
+     ]
+    },
+    "ja": {
+     "title": "言語一覧から中国語を外しました",
+     "items": [
+      "言語選択から中国語がなくなりました。中国語で保存していた方は、ブラウザーの言語 (なければ英語) で表示されます"
+     ]
+    },
+    "zh": {
+     "title": "语言列表中移除了中文",
+     "items": [
+      "语言选择中不再有中文。之前保存为中文的用户将以浏览器语言显示（若不支持则为英文）"
+     ]
+    },
+    "pt": {
+     "title": "O chinês saiu da lista de idiomas",
+     "items": [
+      "O chinês não está mais no seletor de idioma. Quem o tinha salvo vê a página no idioma do navegador (ou em inglês)"
+     ]
+    },
+    "ru": {
+     "title": "Китайский убран из списка языков",
+     "items": [
+      "Китайского больше нет в выборе языка. Если он был сохранён, страница показывается на языке браузера (или на английском)"
+     ]
+    },
+    "tr": {
+     "title": "Dil listesinden Çince kaldırıldı",
+     "items": [
+      "Çince artık dil seçiminde yok. Çince kayıtlı olanlar sayfayı tarayıcı dilinde (yoksa İngilizce) görür"
+     ]
+    },
+    "it": {
+     "title": "Il cinese è stato tolto dall'elenco delle lingue",
+     "items": [
+      "Il cinese non è più nel selettore della lingua. Se l'avevi salvato, la pagina usa la lingua del browser (o l'inglese)"
+     ]
+    },
+    "pl": {
+     "title": "Chiński usunięty z listy języków",
+     "items": [
+      "Chińskiego nie ma już w wyborze języka. Jeśli był zapisany, strona używa języka przeglądarki (a w razie braku angielskiego)"
+     ]
+    },
+    "ar": {
+     "title": "إزالة الصينية من قائمة اللغات",
+     "items": [
+      "لم تعد الصينية موجودة في اختيار اللغة. إذا كانت محفوظة لديك، تُعرض الصفحة بلغة المتصفح (أو بالإنجليزية إن لم تتوفر)"
+     ]
+    },
+    "nw": {
+     "title": "Chinese removed from the language list",
+     "items": [
+      "Chinese is no longer in the language picker. If you had it saved, the page uses your browser language (or English)"
+     ]
+    },
+    "gk": {
+     "title": "언어 목록에서 중국어를 뺐어요",
+     "items": [
+      "언어 선택에서 중국어가 사라졌어요. 중국어로 저장돼 있던 분은 브라우저 언어(없으면 영어)로 보여요"
      ]
     }
    }
@@ -30,6 +202,84 @@
      "title": "Usage bar matches Pro storage limit",
      "items": [
       "The server storage bar now follows your own limit (16 MB free, 24 MB Pro)"
+     ]
+    },
+    "es": {
+     "title": "Barra de uso acorde al límite de almacenamiento Pro",
+     "items": [
+      "La barra de uso del almacenamiento en el servidor sigue tu propio límite (16 MB gratis, 24 MB Pro)"
+     ]
+    },
+    "fr": {
+     "title": "Barre d'utilisation adaptée à la limite Pro",
+     "items": [
+      "La barre d'utilisation du stockage serveur suit désormais votre limite (16 Mo gratuit, 24 Mo Pro)"
+     ]
+    },
+    "de": {
+     "title": "Nutzungsbalken passend zum Pro-Speicherlimit",
+     "items": [
+      "Der Balken für den Serverspeicher richtet sich jetzt nach deinem Limit (16 MB kostenlos, 24 MB Pro)"
+     ]
+    },
+    "ja": {
+     "title": "プロの保存上限に合わせた使用量バー",
+     "items": [
+      "サーバー保管の使用量バーが自分の保存上限 (無料 16MB、プロ 24MB) に合わせて表示されます"
+     ]
+    },
+    "zh": {
+     "title": "用量条与专业版存储上限一致",
+     "items": [
+      "服务器存储用量条会按照你的存储上限显示（免费 16MB，专业版 24MB）"
+     ]
+    },
+    "pt": {
+     "title": "Barra de uso conforme o limite do Pro",
+     "items": [
+      "A barra de uso do armazenamento no servidor agora segue o seu limite (16 MB grátis, 24 MB Pro)"
+     ]
+    },
+    "ru": {
+     "title": "Шкала использования учитывает лимит Pro",
+     "items": [
+      "Шкала хранилища на сервере теперь соответствует вашему лимиту (16 МБ бесплатно, 24 МБ Pro)"
+     ]
+    },
+    "tr": {
+     "title": "Pro depolama sınırına uygun kullanım çubuğu",
+     "items": [
+      "Sunucu depolama kullanım çubuğu artık kendi sınırınıza göre gösterilir (ücretsiz 16 MB, Pro 24 MB)"
+     ]
+    },
+    "it": {
+     "title": "Barra di utilizzo adeguata al limite Pro",
+     "items": [
+      "La barra dello spazio sul server ora segue il tuo limite (16 MB gratis, 24 MB Pro)"
+     ]
+    },
+    "pl": {
+     "title": "Pasek użycia zgodny z limitem Pro",
+     "items": [
+      "Pasek miejsca na serwerze pokazuje teraz Twój limit (16 MB za darmo, 24 MB w Pro)"
+     ]
+    },
+    "ar": {
+     "title": "شريط الاستخدام يطابق حد تخزين Pro",
+     "items": [
+      "أصبح شريط استخدام التخزين على الخادم يتبع حدك الخاص (16 MB مجانًا، 24 MB في Pro)"
+     ]
+    },
+    "nw": {
+     "title": "Usage bar matches Pro storage limit",
+     "items": [
+      "The server storage bar now follows your own limit (16 MB free, 24 MB Pro)"
+     ]
+    },
+    "gk": {
+     "title": "프로 저장 한도에 맞는 사용량 막대",
+     "items": [
+      "서버 보관 사용량 막대가 내 저장 한도(무료 16MB, 프로 24MB)에 맞게 보여요"
      ]
     }
    }
@@ -48,6 +298,97 @@
      "items": [
       "The top button row of Fry Video, Fry Draw, Fry Docs, Fry Score and Fry Code was cut off on the right in phone portrait and landscape. It now wraps onto a second row when it is narrow",
       "The play buttons under the Fry Video preview were cut off on both sides. They are now centered and wrap"
+     ]
+    },
+    "es": {
+     "title": "Arreglados los botones superiores cortados en el teléfono",
+     "items": [
+      "La fila de botones superior de Fry Video, Fry Draw, Fry Docs, Fry Score y Fry Code se cortaba a la derecha en el teléfono, en vertical y horizontal. Ahora pasa a dos filas cuando no cabe",
+      "Los botones de reproducción bajo la vista previa de Fry Video se cortaban por ambos lados. Ahora están centrados y saltan de línea"
+     ]
+    },
+    "fr": {
+     "title": "Boutons du haut coupés sur téléphone corrigés",
+     "items": [
+      "La rangée de boutons du haut de Fry Video, Fry Draw, Fry Docs, Fry Score et Fry Code était coupée à droite sur téléphone, en portrait et en paysage. Elle passe maintenant sur deux lignes quand c'est étroit",
+      "Les boutons de lecture sous l'aperçu de Fry Video étaient coupés des deux côtés. Ils sont maintenant centrés et passent à la ligne"
+     ]
+    },
+    "de": {
+     "title": "Abgeschnittene obere Schaltflächen auf dem Handy behoben",
+     "items": [
+      "Die obere Schaltflächenleiste von Fry Video, Fry Draw, Fry Docs, Fry Score und Fry Code wurde auf dem Handy im Hoch- und Querformat rechts abgeschnitten. Wenn es eng ist, bricht sie jetzt in eine zweite Zeile um",
+      "Die Wiedergabetasten unter der Vorschau von Fry Video wurden an beiden Seiten abgeschnitten. Sie sind jetzt zentriert und brechen um"
+     ]
+    },
+    "ja": {
+     "title": "スマホで上部ボタンが切れていた問題を修正",
+     "items": [
+      "Fry Video、Fry Draw、Fry Docs、Fry Score、Fry Code の上部ボタン列がスマホの縦・横で右側が切れていたのを、狭いときは 2 行に折り返すようにしました",
+      "Fry Video のプレビュー下の再生ボタンが左右で切れていたのを、中央にまとめて折り返すようにしました"
+     ]
+    },
+    "zh": {
+     "title": "修复手机上顶部按钮被截断",
+     "items": [
+      "Fry Video、Fry Draw、Fry Docs、Fry Score、Fry Code 的顶部按钮行在手机竖屏和横屏下右侧被截断，现在空间不够时会换成两行",
+      "Fry Video 预览下方的播放按钮两侧被截断，现在改为居中并自动换行"
+     ]
+    },
+    "pt": {
+     "title": "Corrigidos botões superiores cortados no celular",
+     "items": [
+      "A fileira de botões superior de Fry Video, Fry Draw, Fry Docs, Fry Score e Fry Code era cortada à direita no celular, em pé e deitado. Agora passa para duas linhas quando falta espaço",
+      "Os botões de reprodução abaixo da prévia do Fry Video eram cortados nos dois lados. Agora ficam centralizados e quebram a linha"
+     ]
+    },
+    "ru": {
+     "title": "Исправлены обрезанные верхние кнопки на телефоне",
+     "items": [
+      "Верхний ряд кнопок в Fry Video, Fry Draw, Fry Docs, Fry Score и Fry Code обрезался справа на телефоне в вертикальной и горизонтальной ориентации. Теперь при нехватке места он переносится во вторую строку",
+      "Кнопки воспроизведения под предпросмотром Fry Video обрезались с обеих сторон. Теперь они по центру и переносятся"
+     ]
+    },
+    "tr": {
+     "title": "Telefonda kesilen üst düğmeler düzeltildi",
+     "items": [
+      "Fry Video, Fry Draw, Fry Docs, Fry Score ve Fry Code'un üst düğme satırı telefonda dikey ve yatayda sağdan kesiliyordu. Artık dar olduğunda iki satıra iner",
+      "Fry Video önizlemesinin altındaki oynatma düğmeleri iki yandan kesiliyordu. Artık ortalanır ve alt satıra geçer"
+     ]
+    },
+    "it": {
+     "title": "Corretti i pulsanti in alto tagliati sul telefono",
+     "items": [
+      "La fila di pulsanti in alto di Fry Video, Fry Draw, Fry Docs, Fry Score e Fry Code veniva tagliata a destra sul telefono, in verticale e in orizzontale. Ora va su due righe quando lo spazio è poco",
+      "I pulsanti di riproduzione sotto l'anteprima di Fry Video erano tagliati su entrambi i lati. Ora sono centrati e vanno a capo"
+     ]
+    },
+    "pl": {
+     "title": "Poprawiono ucięte górne przyciski na telefonie",
+     "items": [
+      "Górny rząd przycisków w Fry Video, Fry Draw, Fry Docs, Fry Score i Fry Code był ucinany z prawej na telefonie w pionie i poziomie. Teraz przy braku miejsca przechodzi do drugiego wiersza",
+      "Przyciski odtwarzania pod podglądem Fry Video były ucinane z obu stron. Teraz są wyśrodkowane i zawijają się"
+     ]
+    },
+    "ar": {
+     "title": "إصلاح قص الأزرار العلوية على الهاتف",
+     "items": [
+      "كان صف الأزرار العلوي في Fry Video, Fry Draw, Fry Docs, Fry Score وFry Code يُقص من اليمين على الهاتف عموديًا وأفقيًا، وأصبح الآن ينزل إلى سطرين عندما تضيق المساحة",
+      "كانت أزرار التشغيل أسفل معاينة Fry Video تُقص من الجانبين، وأصبحت الآن في الوسط وتلتف إلى سطر جديد"
+     ]
+    },
+    "nw": {
+     "title": "Fixed top buttons being cut off on phones",
+     "items": [
+      "The top button row of Fry Video, Fry Draw, Fry Docs, Fry Score and Fry Code was cut off on the right in phone portrait and landscape. It now wraps onto a second row when it is narrow",
+      "The play buttons under the Fry Video preview were cut off on both sides. They are now centered and wrap"
+     ]
+    },
+    "gk": {
+     "title": "폰에서 위쪽 단추가 잘리던 것 고침",
+     "items": [
+      "Fry Video, Fry Draw, Fry Docs, Fry Score, Fry Code의 위쪽 단추 줄이 폰 세로·가로에서 오른쪽이 잘리던 것을, 좁으면 두 줄로 내려오게 고쳤어요",
+      "Fry Video 미리보기 아래 재생 단추들이 양쪽으로 잘리던 것도 가운데 모아 줄바꿈되게 고쳤어요"
      ]
     }
    }
@@ -75,6 +416,149 @@
       "'Open in Fry Code' on the code tab sends the code to Fry Code so you can keep editing it there. Each language also has examples (JavaScript 6, Python 7, BeaconScript 7)",
       "Edit together follows the language too. A guest opens in the language the host is using"
      ]
+    },
+    "es": {
+     "title": "Bloques de JavaScript, Python y BeaconScript en Fry Blocks",
+     "items": [
+      "Con el botón de idioma de arriba en Fry Blocks puedes elegir HTML · JavaScript · Python · BeaconScript. Cada idioma guarda sus propios proyectos y todos se abren desde la lista de archivos",
+      "Se añadieron unos 330 bloques de JavaScript, unos 330 de Python y 175 de BeaconScript: salida y entrada, variables, cálculos, texto, listas, diccionarios, bucles, funciones, tiempo, aleatorio, lienzo, tortuga, eventos y crear nuevos objetos, monstruos, minerales, edificios y ventanas",
+      "Pulsa ▶ Ejecutar para ver el resultado a la derecha. Python se descarga (unos 10MB) la primera vez. También hay campo de entrada y dibujo con tortuga",
+      "Si el código tiene un error, el bloque que generó esa línea muestra ⚠ con una explicación. BeaconScript se comprueba en cuanto cambias un bloque, y con «Aplicar ya» puedes probarlo en un mundo de Beaconfall",
+      "«Abrir en Fry Code» en la pestaña de código envía el código a Fry Code para seguir editándolo. Cada idioma trae ejemplos (JavaScript 6, Python 7, BeaconScript 7)",
+      "Editar juntos también sigue el idioma. Los invitados abren en el idioma que usa el anfitrión"
+     ]
+    },
+    "fr": {
+     "title": "Blocs JavaScript, Python et BeaconScript dans Fry Blocks",
+     "items": [
+      "Le bouton de langue en haut de Fry Blocks permet de choisir HTML · JavaScript · Python · BeaconScript. Chaque langue garde ses propres projets, et tous s'ouvrent depuis la liste des fichiers",
+      "Environ 330 blocs JavaScript, environ 330 blocs Python et 175 blocs BeaconScript ajoutés : sortie et entrée, variables, calculs, texte, listes, dictionnaires, boucles, fonctions, temps, aléatoire, canevas, tortue, événements, et création d'objets, monstres, minerais, bâtiments et fenêtres",
+      "Appuyez sur ▶ Exécuter pour voir le résultat à droite. Python se télécharge (environ 10MB) la première fois. Champ de saisie et dessin à la tortue pris en charge",
+      "Si le code est faux, le bloc qui a produit la ligne affiche ⚠ avec une explication. BeaconScript est vérifié dès qu'un bloc change, et « Appliquer maintenant » permet de l'essayer dans un monde Beaconfall",
+      "« Ouvrir dans Fry Code » dans l'onglet code envoie le code vers Fry Code pour continuer à le modifier. Chaque langue a des exemples (JavaScript 6, Python 7, BeaconScript 7)",
+      "L'édition à plusieurs suit aussi la langue. Un invité ouvre dans la langue utilisée par l'hôte"
+     ]
+    },
+    "de": {
+     "title": "JavaScript-, Python- und BeaconScript-Blöcke in Fry Blocks",
+     "items": [
+      "Mit der Sprachschaltfläche oben in Fry Blocks wählst du zwischen HTML · JavaScript · Python · BeaconScript. Jede Sprache hat eigene Projekte, und alle öffnen sich aus der Dateiliste",
+      "Rund 330 JavaScript-Blöcke, rund 330 Python-Blöcke und 175 BeaconScript-Blöcke hinzugefügt: Ausgabe und Eingabe, Variablen, Rechnen, Text, Listen, Wörterbücher, Schleifen, Funktionen, Zeit, Zufall, Zeichenfläche, Turtle, Ereignisse sowie neue Items, Monster, Erze, Gebäude und Fenster erstellen",
+      "Mit ▶ Ausführen erscheint das Ergebnis rechts. Python wird beim ersten Mal heruntergeladen (ca. 10MB). Eingabefeld und Turtle-Grafik werden unterstützt",
+      "Ist der Code falsch, zeigt der Block, der die Zeile erzeugt hat, ein ⚠ mit Erklärung. BeaconScript wird bei jeder Blockänderung sofort geprüft, und mit „Sofort anwenden“ lässt es sich in einer Beaconfall-Welt ausprobieren",
+      "„In Fry Code öffnen“ im Code-Tab schickt den Code an Fry Code zum Weiterbearbeiten. Jede Sprache hat Beispiele (JavaScript 6, Python 7, BeaconScript 7)",
+      "Gemeinsames Bearbeiten folgt ebenfalls der Sprache. Gäste öffnen in der Sprache, die der Gastgeber nutzt"
+     ]
+    },
+    "ja": {
+     "title": "Fry Blocks で JavaScript・Python・BeaconScript ブロック",
+     "items": [
+      "Fry Blocks 上部の言語ボタンで HTML · JavaScript · Python · BeaconScript から選べます。言語ごとにプロジェクトが別々に保存され、ファイル一覧からそのまま開けます",
+      "JavaScript ブロック約 330 個、Python ブロック約 330 個、BeaconScript ブロック 175 個を追加しました。出力・入力、変数、計算、文字、リスト、辞書、繰り返し、関数、時間、ランダム、お絵かき、タートル、イベント、新しいアイテム・モンスター・鉱石・建物・ウィンドウ作りまであります",
+      "▶ 実行を押すと右側に結果が出ます。Python は最初の 1 回だけ Python (約 10MB) をダウンロードします。入力欄とタートルの絵にも対応",
+      "コードが間違っていると、その行を作ったブロックに ⚠ と説明が出ます。BeaconScript はブロックを変えるとすぐ文法をチェックし、「すぐ適用」で Beaconfall のワールドに入れて試すこともできます",
+      "コードタブの「Fry Code で開く」でコードを Fry Code に送り、続けて編集できます。言語ごとに例題も入れました (JavaScript 6、Python 7、BeaconScript 7)",
+      "一緒に編集も言語に合わせます。ゲストはホストが使っている言語で開きます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Blocks 支持 JavaScript、Python 和 BeaconScript 积木",
+     "items": [
+      "用 Fry Blocks 顶部的语言按钮可在 HTML · JavaScript · Python · BeaconScript 之间选择。每种语言的项目分开保存，都能从文件列表直接打开",
+      "新增约 330 个 JavaScript 积木、约 330 个 Python 积木和 175 个 BeaconScript 积木，涵盖输出与输入、变量、计算、文字、列表、字典、循环、函数、时间、随机、画板、海龟、事件，以及创建新物品、怪物、矿石、建筑和窗口",
+      "点击 ▶ 运行，结果会显示在右侧。Python 首次使用时需下载 Python（约 10MB）。也支持输入框和海龟绘图",
+      "代码有错时，生成该行的积木上会显示 ⚠ 和说明。BeaconScript 修改积木后会立即检查语法，还可以用“立即应用”放进 Beaconfall 世界中试用",
+      "代码标签页中的“在 Fry Code 中打开”可把代码发送到 Fry Code 继续编辑。每种语言都附有示例（JavaScript 6 个、Python 7 个、BeaconScript 7 个）",
+      "协同编辑也会跟随语言。访客会以房主正在使用的语言打开"
+     ]
+    },
+    "pt": {
+     "title": "Blocos de JavaScript, Python e BeaconScript no Fry Blocks",
+     "items": [
+      "O botão de idioma no topo do Fry Blocks permite escolher HTML · JavaScript · Python · BeaconScript. Cada linguagem guarda seus próprios projetos, e todos abrem pela lista de arquivos",
+      "Foram adicionados cerca de 330 blocos de JavaScript, cerca de 330 de Python e 175 de BeaconScript: saída e entrada, variáveis, cálculos, texto, listas, dicionários, laços, funções, tempo, aleatório, tela de desenho, tartaruga, eventos e criação de novos itens, monstros, minérios, construções e janelas",
+      "Pressione ▶ Executar para ver o resultado à direita. O Python é baixado (cerca de 10MB) na primeira vez. Há também campo de entrada e desenho com tartaruga",
+      "Se o código estiver errado, o bloco que gerou aquela linha mostra ⚠ com uma explicação. O BeaconScript é verificado assim que você muda um bloco, e com 'Aplicar agora' dá para testá-lo num mundo de Beaconfall",
+      "'Abrir no Fry Code' na aba de código envia o código para o Fry Code para continuar editando. Cada linguagem tem exemplos (JavaScript 6, Python 7, BeaconScript 7)",
+      "Editar juntos também segue a linguagem. Convidados abrem na linguagem que o anfitrião está usando"
+     ]
+    },
+    "ru": {
+     "title": "Блоки JavaScript, Python и BeaconScript в Fry Blocks",
+     "items": [
+      "Кнопка языка вверху Fry Blocks позволяет выбрать HTML · JavaScript · Python · BeaconScript. Для каждого языка проекты хранятся отдельно, и все открываются из списка файлов",
+      "Добавлено около 330 блоков JavaScript, около 330 блоков Python и 175 блоков BeaconScript: вывод и ввод, переменные, вычисления, текст, списки, словари, циклы, функции, время, случайность, холст, черепашка, события и создание новых предметов, монстров, руд, зданий и окон",
+      "Нажмите ▶ Запустить, и результат появится справа. Python при первом запуске скачивается (около 10MB). Поддерживаются поле ввода и рисование черепашкой",
+      "Если код с ошибкой, блок, создавший эту строку, показывает ⚠ с пояснением. BeaconScript проверяется сразу при изменении блока, а кнопкой «Применить сразу» его можно попробовать в мире Beaconfall",
+      "«Открыть в Fry Code» на вкладке кода отправляет код в Fry Code для дальнейшей правки. Для каждого языка есть примеры (JavaScript 6, Python 7, BeaconScript 7)",
+      "Совместная правка тоже учитывает язык. Гость открывает проект на языке, который использует хозяин"
+     ]
+    },
+    "tr": {
+     "title": "Fry Blocks'ta JavaScript, Python ve BeaconScript blokları",
+     "items": [
+      "Fry Blocks'un üstündeki dil düğmesiyle HTML · JavaScript · Python · BeaconScript arasından seçim yapabilirsiniz. Her dilin projeleri ayrı kaydedilir ve hepsi dosya listesinden açılır",
+      "Yaklaşık 330 JavaScript, yaklaşık 330 Python ve 175 BeaconScript bloğu eklendi: çıktı ve girdi, değişkenler, hesaplama, metin, listeler, sözlükler, döngüler, fonksiyonlar, zaman, rastgele, tuval, kaplumbağa, olaylar ve yeni eşya, canavar, maden, yapı ve pencere oluşturma",
+      "▶ Çalıştır'a basınca sonuç sağda görünür. Python ilk seferde Python'u (yaklaşık 10MB) indirir. Girdi kutusu ve kaplumbağa çizimi de desteklenir",
+      "Kod hatalıysa o satırı oluşturan blokta ⚠ ve açıklama çıkar. BeaconScript blok değişir değişmez sözdizimi açısından kontrol edilir ve 'Hemen uygula' ile bir Beaconfall dünyasında denenebilir",
+      "Kod sekmesindeki 'Fry Code'da aç', kodu düzenlemeye devam etmek için Fry Code'a gönderir. Her dil için örnekler de var (JavaScript 6, Python 7, BeaconScript 7)",
+      "Birlikte düzenleme de dili takip eder. Konuklar, oda sahibinin kullandığı dilde açar"
+     ]
+    },
+    "it": {
+     "title": "Blocchi JavaScript, Python e BeaconScript in Fry Blocks",
+     "items": [
+      "Con il pulsante della lingua in alto in Fry Blocks puoi scegliere HTML · JavaScript · Python · BeaconScript. Ogni linguaggio ha i propri progetti, e tutti si aprono dall'elenco dei file",
+      "Aggiunti circa 330 blocchi JavaScript, circa 330 blocchi Python e 175 blocchi BeaconScript: output e input, variabili, calcoli, testo, liste, dizionari, cicli, funzioni, tempo, casualità, tela, tartaruga, eventi e creazione di nuovi oggetti, mostri, minerali, edifici e finestre",
+      "Premi ▶ Esegui per vedere il risultato a destra. Python si scarica (circa 10MB) la prima volta. Sono supportati anche il campo di input e il disegno con la tartaruga",
+      "Se il codice è sbagliato, il blocco che ha creato quella riga mostra ⚠ con una spiegazione. BeaconScript viene controllato appena cambi un blocco, e con «Applica subito» puoi provarlo in un mondo di Beaconfall",
+      "«Apri in Fry Code» nella scheda del codice invia il codice a Fry Code per continuare a modificarlo. Ogni linguaggio ha degli esempi (JavaScript 6, Python 7, BeaconScript 7)",
+      "Anche la modifica insieme segue il linguaggio. Gli ospiti aprono nel linguaggio usato dall'host"
+     ]
+    },
+    "pl": {
+     "title": "Bloki JavaScript, Python i BeaconScript w Fry Blocks",
+     "items": [
+      "Przyciskiem języka u góry Fry Blocks wybierzesz HTML · JavaScript · Python · BeaconScript. Każdy język ma osobne projekty, a wszystkie otwierają się z listy plików",
+      "Dodano około 330 bloków JavaScript, około 330 bloków Python i 175 bloków BeaconScript: wyjście i wejście, zmienne, obliczenia, tekst, listy, słowniki, pętle, funkcje, czas, losowość, płótno, żółw, zdarzenia oraz tworzenie nowych przedmiotów, potworów, rud, budynków i okien",
+      "Naciśnij ▶ Uruchom, a wynik pojawi się po prawej. Python pobiera się za pierwszym razem (około 10MB). Obsługiwane są też pole wejścia i rysowanie żółwiem",
+      "Gdy kod jest błędny, blok, który utworzył tę linię, pokazuje ⚠ z wyjaśnieniem. BeaconScript jest sprawdzany od razu po zmianie bloku, a przyciskiem „Zastosuj teraz” można go wypróbować w świecie Beaconfall",
+      "„Otwórz w Fry Code” na karcie kodu wysyła kod do Fry Code, by dalej go edytować. Każdy język ma przykłady (JavaScript 6, Python 7, BeaconScript 7)",
+      "Wspólna edycja też podąża za językiem. Gość otwiera projekt w języku, którego używa gospodarz"
+     ]
+    },
+    "ar": {
+     "title": "كتل JavaScript وPython وBeaconScript في Fry Blocks",
+     "items": [
+      "يتيح زر اللغة أعلى Fry Blocks الاختيار بين HTML · JavaScript · Python · BeaconScript. تُحفظ مشاريع كل لغة على حدة، وتُفتح كلها من قائمة الملفات",
+      "أُضيف نحو 330 كتلة JavaScript ونحو 330 كتلة Python و175 كتلة BeaconScript: الإخراج والإدخال، والمتغيرات، والحساب، والنصوص، والقوائم، والقواميس، والتكرار، والدوال، والوقت، والعشوائية، ولوحة الرسم، والسلحفاة، والأحداث، وإنشاء عناصر ووحوش وخامات ومبانٍ ونوافذ جديدة",
+      "اضغط ▶ تشغيل لترى النتيجة على اليمين. يُنزَّل Python (نحو 10MB) في المرة الأولى فقط. ويدعم أيضًا خانة الإدخال والرسم بالسلحفاة",
+      "عندما يكون في الكود خطأ، تظهر ⚠ وشرح على الكتلة التي أنشأت ذلك السطر. يُفحص BeaconScript فور تغيير أي كتلة، ويمكن تجربته في عالم Beaconfall عبر «تطبيق الآن»",
+      "يرسل «فتح في Fry Code» في تبويب الكود الكود إلى Fry Code لمتابعة تعديله. ولكل لغة أمثلة (JavaScript 6، Python 7، BeaconScript 7)",
+      "التحرير معًا يتبع اللغة أيضًا. يفتح الضيف باللغة التي يستخدمها المضيف"
+     ]
+    },
+    "nw": {
+     "title": "JavaScript, Python and BeaconScript blocks in Fry Blocks",
+     "items": [
+      "The language button at the top of Fry Blocks lets you choose HTML, JavaScript, Python or BeaconScript. Each language keeps its own projects, and they all open from the file list",
+      "About 330 JavaScript blocks, about 330 Python blocks and 175 BeaconScript blocks were added: output and input, variables, math, text, lists, dictionaries, loops, functions, time, random, canvas, turtle, events, and making new items, monsters, ores, buildings and windows",
+      "Press ▶ Run to see the result on the right. Python downloads itself (about 10MB) the first time. There is an input box and turtle drawing too",
+      "When the code is wrong, the block that made that line shows a ⚠ with an explanation. BeaconScript is checked as soon as you change a block, and 'Apply now' puts it into a Beaconfall world to try",
+      "'Open in Fry Code' on the code tab sends the code to Fry Code so you can keep editing it there. Each language also has examples (JavaScript 6, Python 7, BeaconScript 7)",
+      "Edit together follows the language too. A guest opens in the language the host is using"
+     ]
+    },
+    "gk": {
+     "title": "Fry Blocks에서 JavaScript·Python·BeaconScript 블록",
+     "items": [
+      "Fry Blocks 위쪽 언어 버튼으로 HTML · JavaScript · Python · BeaconScript 중에서 고를 수 있어요. 언어마다 프로젝트가 따로 저장되고, 파일 목록에서 그대로 열려요",
+      "JavaScript 블록 약 330개, Python 블록 약 330개, BeaconScript 블록 175개를 넣었어요. 출력·입력, 변수, 계산, 글자, 목록, 딕셔너리, 되풀이, 함수, 시간, 랜덤, 그림판, 거북이, 이벤트, 새 아이템·몬스터·광석·건물·창 만들기까지 있어요",
+      "▶ 실행하기를 누르면 오른쪽에 결과가 나와요. 파이썬은 처음 한 번 파이썬(약 10MB)을 받아요. 입력값 칸과 거북이 그림도 지원해요",
+      "코드가 틀리면 그 줄을 만든 블록에 ⚠ 표시와 설명이 떠요. BeaconScript는 블록을 바꾸면 바로 문법을 검사하고, 「바로 적용」으로 Beaconfall 월드에 넣어 볼 수도 있어요",
+      "코드 탭의 「Fry Code에서 열기」로 코드를 Fry Code로 보내 이어서 고칠 수 있어요. 언어마다 예제도 넣었어요 (JavaScript 6, Python 7, BeaconScript 7)",
+      "같이 고치기도 언어를 따라가요. 손님은 방장이 쓰는 언어로 열려요"
+     ]
     }
    }
   },
@@ -101,6 +585,149 @@
       "The host sends a short fingerprint of the document every few seconds, and a guest whose copy differs gets that part again and is corrected",
       "Fry Video is not included yet because video files would have to be sent between people"
      ]
+    },
+    "es": {
+     "title": "Editar juntos en todos los programas",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score y Fry Lab ahora tienen Editar juntos. Crea una sala con el botón «Editar juntos» de arriba y únete con un código de 6 caracteres o un enlace (hasta 8 personas por sala)",
+      "Fry Code combina por letra: si dos personas escriben a la vez en sitios distintos del mismo archivo, se conservan ambos cambios. Block HTML combina por script, Fry Draw por forma y Fry Score por compás",
+      "Fry Lab comparte los valores y la tabla de registros del experimento abierto (el movimiento en la pantalla del experimento va por separado para cada uno)",
+      "Mientras se edita juntos, solo queda abierto el archivo, proyecto o dibujo de la sala. Cuando otra persona edita, tu historial de deshacer empieza de nuevo",
+      "El anfitrión envía cada pocos segundos una huella del documento, y el invitado cuya copia no coincide vuelve a recibir esa parte y se corrige",
+      "Fry Video aún no está incluido porque habría que enviar archivos de vídeo entre personas"
+     ]
+    },
+    "fr": {
+     "title": "Édition à plusieurs dans tous les programmes",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score et Fry Lab ont maintenant l'édition à plusieurs. Créez une salle avec le bouton « Éditer ensemble » en haut et rejoignez-la avec un code à 6 caractères ou un lien (jusqu'à 8 personnes par salle)",
+      "Fry Code fusionne lettre par lettre : si deux personnes écrivent en même temps à des endroits différents d'un fichier, les deux modifications restent. Block HTML fusionne par script, Fry Draw par forme, Fry Score par mesure",
+      "Fry Lab partage les valeurs et le tableau de relevés de l'expérience ouverte (l'animation de l'écran d'expérience tourne séparément pour chacun)",
+      "Pendant l'édition à plusieurs, seuls le fichier, le projet ou le dessin de la salle restent ouverts. Quand quelqu'un d'autre modifie, votre historique d'annulation repart de zéro",
+      "L'hôte envoie toutes les quelques secondes une empreinte du document, et un invité dont la copie diffère reçoit à nouveau cette partie pour la corriger",
+      "Fry Video n'est pas encore inclus, car il faudrait échanger des fichiers vidéo"
+     ]
+    },
+    "de": {
+     "title": "Gemeinsam bearbeiten in allen Programmen",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score und Fry Lab haben jetzt Gemeinsam bearbeiten. Mit der Schaltfläche „Gemeinsam bearbeiten“ oben einen Raum erstellen und per 6-stelligem Code oder Link beitreten (bis zu 8 Personen pro Raum)",
+      "Fry Code führt Änderungen zeichenweise zusammen: Schreiben zwei Personen gleichzeitig an verschiedenen Stellen einer Datei, bleibt beides erhalten. Block HTML führt pro Skript, Fry Draw pro Form, Fry Score pro Takt zusammen",
+      "Fry Lab teilt die Werte und die Messtabelle des geöffneten Experiments (die Bewegung im Experimentbild läuft bei jedem separat)",
+      "Beim gemeinsamen Bearbeiten bleibt nur die Datei, das Projekt oder die Zeichnung des Raums geöffnet. Bearbeitet jemand anderes, beginnt der Rückgängig-Verlauf neu",
+      "Der Gastgeber sendet alle paar Sekunden einen Fingerabdruck des Dokuments, und ein Gast mit abweichender Kopie erhält diesen Teil neu und wird korrigiert",
+      "Fry Video ist noch nicht dabei, weil dafür Videodateien zwischen Personen übertragen werden müssten"
+     ]
+    },
+    "ja": {
+     "title": "すべてのプログラムで一緒に編集",
+     "items": [
+      "Fry Code、Block HTML、Fry Draw、Fry Score、Fry Lab にも一緒に編集を入れました。上部の「一緒に編集」ボタンでルームを作り、6 桁のコードかリンクで入ります (1 ルーム 8 人まで)",
+      "Fry Code は文字単位で合わせます。1 つのファイルに 2 人が同時に別の場所へ書いても両方残ります。Block HTML はスクリプト単位、Fry Draw は図形単位、Fry Score は小節単位で合わせます",
+      "Fry Lab は今開いている実験の値と記録表を共有します (実験画面の動きはそれぞれ別に動きます)",
+      "一緒に編集している間は、ルームのファイル・プロジェクト・絵だけが開いています。ほかの人が編集すると元に戻す履歴は新しく始まります",
+      "ホストは数秒ごとに文書の指紋を送り、ずれたゲストはその部分を受け取り直して修正します",
+      "Fry Video は動画ファイルをやり取りする必要があるため、まだ入れていません"
+     ]
+    },
+    "zh": {
+     "title": "所有程序都支持协同编辑",
+     "items": [
+      "Fry Code、Block HTML、Fry Draw、Fry Score 和 Fry Lab 也加入了协同编辑。用顶部的“协同编辑”按钮创建房间，通过 6 位代码或链接加入（每个房间最多 8 人）",
+      "Fry Code 按字符合并：两人同时在同一文件的不同位置输入，双方内容都会保留。Block HTML 按脚本合并，Fry Draw 按图形合并，Fry Score 按小节合并",
+      "Fry Lab 共享当前打开实验的数值和记录表（实验画面中的运动各自独立运行）",
+      "协同编辑期间只打开房间的文件、项目或画作。别人编辑后，撤销记录会重新开始",
+      "房主每隔几秒发送文档指纹，副本不一致的访客会重新接收该部分并修正",
+      "Fry Video 需要互传视频文件，所以暂未加入"
+     ]
+    },
+    "pt": {
+     "title": "Editar juntos em todos os programas",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score e Fry Lab agora têm Editar juntos. Crie uma sala com o botão 'Editar juntos' no topo e entre com um código de 6 caracteres ou um link (até 8 pessoas por sala)",
+      "O Fry Code junta por letra: se duas pessoas digitam ao mesmo tempo em lugares diferentes de um arquivo, as duas alterações ficam. O Block HTML junta por script, o Fry Draw por forma e o Fry Score por compasso",
+      "O Fry Lab compartilha os valores e a tabela de registros do experimento aberto (o movimento na tela do experimento roda separado para cada pessoa)",
+      "Enquanto se edita juntos, só o arquivo, projeto ou desenho da sala fica aberto. Quando outra pessoa edita, seu histórico de desfazer recomeça",
+      "O anfitrião envia a cada poucos segundos uma impressão digital do documento, e o convidado cuja cópia difere recebe essa parte de novo e é corrigido",
+      "O Fry Video ainda não foi incluído porque seria preciso trocar arquivos de vídeo entre as pessoas"
+     ]
+    },
+    "ru": {
+     "title": "Совместная правка во всех программах",
+     "items": [
+      "Совместная правка теперь есть в Fry Code, Block HTML, Fry Draw, Fry Score и Fry Lab. Создайте комнату кнопкой «Править вместе» вверху и подключайтесь по 6-значному коду или ссылке (до 8 человек в комнате)",
+      "Fry Code объединяет по символам: если двое одновременно пишут в разных местах одного файла, сохраняются оба изменения. Block HTML объединяет по скриптам, Fry Draw — по фигурам, Fry Score — по тактам",
+      "Fry Lab делит значения и таблицу записей открытого опыта (движение на экране опыта у каждого идёт отдельно)",
+      "Во время совместной правки открыт только файл, проект или рисунок комнаты. Когда правит кто-то другой, история отмены начинается заново",
+      "Хозяин каждые несколько секунд отправляет отпечаток документа, а гость с расхождением заново получает эту часть и исправляется",
+      "Fry Video пока не включён, потому что пришлось бы пересылать видеофайлы между участниками"
+     ]
+    },
+    "tr": {
+     "title": "Tüm programlarda birlikte düzenleme",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score ve Fry Lab'e de birlikte düzenleme eklendi. Üstteki 'Birlikte düzenle' düğmesiyle oda oluşturun, 6 karakterlik kod veya bağlantıyla katılın (oda başına 8 kişiye kadar)",
+      "Fry Code harf düzeyinde birleştirir: iki kişi aynı dosyanın farklı yerlerine aynı anda yazsa da ikisi de kalır. Block HTML betik, Fry Draw şekil, Fry Score ölçü düzeyinde birleştirir",
+      "Fry Lab açık deneyin değerlerini ve kayıt tablosunu paylaşır (deney ekranındaki hareket herkes için ayrı çalışır)",
+      "Birlikte düzenlerken yalnızca odanın dosyası, projesi veya çizimi açık kalır. Başkası düzenleyince geri alma geçmişiniz baştan başlar",
+      "Oda sahibi birkaç saniyede bir belgenin parmak izini gönderir; kopyası farklı olan konuk o kısmı yeniden alıp düzeltilir",
+      "Fry Video, video dosyalarının kişiler arasında gönderilmesi gerektiği için henüz eklenmedi"
+     ]
+    },
+    "it": {
+     "title": "Modifica insieme in tutti i programmi",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score e Fry Lab ora hanno Modifica insieme. Crea una stanza con il pulsante «Modifica insieme» in alto ed entra con un codice di 6 caratteri o un link (fino a 8 persone per stanza)",
+      "Fry Code unisce lettera per lettera: se due persone scrivono insieme in punti diversi dello stesso file, restano entrambe le modifiche. Block HTML unisce per script, Fry Draw per forma, Fry Score per battuta",
+      "Fry Lab condivide i valori e la tabella delle misure dell'esperimento aperto (il movimento nella schermata dell'esperimento va per conto suo per ciascuno)",
+      "Durante la modifica insieme resta aperto solo il file, progetto o disegno della stanza. Quando qualcun altro modifica, la cronologia di annullamento riparte da zero",
+      "L'host invia ogni pochi secondi un'impronta del documento, e l'ospite la cui copia è diversa riceve di nuovo quella parte e viene corretto",
+      "Fry Video non è ancora incluso perché bisognerebbe scambiarsi file video"
+     ]
+    },
+    "pl": {
+     "title": "Wspólna edycja we wszystkich programach",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score i Fry Lab mają teraz wspólną edycję. Utwórz pokój przyciskiem „Edytuj razem” u góry i dołączaj 6-znakowym kodem lub linkiem (do 8 osób w pokoju)",
+      "Fry Code scala po literach: gdy dwie osoby piszą jednocześnie w różnych miejscach jednego pliku, zostają obie zmiany. Block HTML scala po skryptach, Fry Draw po kształtach, Fry Score po taktach",
+      "Fry Lab udostępnia wartości i tabelę pomiarów otwartego doświadczenia (ruch na ekranie doświadczenia działa u każdego osobno)",
+      "Podczas wspólnej edycji otwarty jest tylko plik, projekt lub rysunek pokoju. Gdy edytuje ktoś inny, historia cofania zaczyna się od nowa",
+      "Gospodarz co kilka sekund wysyła odcisk dokumentu, a gość z niezgodną kopią dostaje tę część ponownie i zostaje poprawiony",
+      "Fry Video nie jest jeszcze objęty, bo trzeba by przesyłać pliki wideo między osobami"
+     ]
+    },
+    "ar": {
+     "title": "التحرير معًا في كل البرامج",
+     "items": [
+      "أُضيف التحرير معًا إلى Fry Code, Block HTML, Fry Draw, Fry Score وFry Lab. أنشئ غرفة بزر «التحرير معًا» في الأعلى، وادخل برمز من 6 خانات أو رابط (حتى 8 أشخاص في الغرفة)",
+      "يدمج Fry Code على مستوى الحرف: إذا كتب شخصان في الوقت نفسه في أماكن مختلفة من الملف نفسه يبقى التعديلان. ويدمج Block HTML على مستوى السكربت، وFry Draw على مستوى الشكل، وFry Score على مستوى المازورة",
+      "يشارك Fry Lab قيم التجربة المفتوحة وجدول تسجيلاتها (تجري الحركة في شاشة التجربة لدى كل شخص على حدة)",
+      "أثناء التحرير معًا يبقى ملف الغرفة أو مشروعها أو رسمها فقط مفتوحًا. وعندما يعدّل شخص آخر يبدأ سجل التراجع من جديد",
+      "يرسل المضيف بصمة للمستند كل بضع ثوانٍ، ويستلم الضيف الذي تختلف نسخته ذلك الجزء من جديد ويُصحَّح",
+      "لم يُضف Fry Video بعد لأنه يتطلب تبادل ملفات الفيديو بين الأشخاص"
+     ]
+    },
+    "nw": {
+     "title": "Edit together in every program",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score and Fry Lab now have Edit together. Make a room with the top 'Edit together' button and join with a 6-letter code or a link (up to 8 people per room)",
+      "Fry Code merges by letter: two people typing in different places of one file both keep their changes. Block HTML merges by script, Fry Draw by shape, Fry Score by measure",
+      "Fry Lab shares the open experiment's settings and records table (the motion on the experiment screen runs separately for each person)",
+      "While editing together only the room's file, project or drawing stays open. When someone else edits, your undo history starts fresh",
+      "The host sends a short fingerprint of the document every few seconds, and a guest whose copy differs gets that part again and is corrected",
+      "Fry Video is not included yet because video files would have to be sent between people"
+     ]
+    },
+    "gk": {
+     "title": "모든 프로그램에서 같이 고치기",
+     "items": [
+      "Fry Code, Block HTML, Fry Draw, Fry Score, Fry Lab에도 같이 고치기를 넣었어요. 위쪽 「같이 고치기」 버튼으로 방을 만들고, 6자리 코드나 링크로 들어가요 (한 방에 8명까지)",
+      "Fry Code는 글자 단위로 합쳐요. 한 파일을 두 사람이 동시에 다른 곳에 써도 둘 다 남아요. Block HTML은 스크립트 단위, Fry Draw는 도형 단위, Fry Score는 마디 단위로 합쳐요",
+      "Fry Lab은 지금 열린 실험의 값과 기록 표를 같이 써요 (실험 화면의 움직임은 각자 따로 돌아요)",
+      "같이 고치는 동안에는 방의 파일·프로젝트·그림만 열려 있어요. 다른 사람이 고치면 되돌리기 기록은 새로 시작돼요",
+      "방장은 몇 초마다 문서의 지문을 보내고, 어긋난 손님은 그 부분을 다시 받아서 고쳐 줘요",
+      "Fry Video는 영상 파일을 주고받아야 해서 아직 넣지 않았어요"
+     ]
     }
    }
   },
@@ -118,6 +745,97 @@
      "items": [
       "The red bar shown at the top when not connected to a server no longer covers the program's top buttons (the program now opens below that bar)",
       "When not connected to a server, Block HTML and Fry Sheet said 'storage is full'; the message now says 'Cannot connect to the server'"
+     ]
+    },
+    "es": {
+     "title": "El aviso del servidor ya no tapa los botones y se corrigió el texto",
+     "items": [
+      "La barra roja que aparece arriba cuando no hay conexión con el servidor ya no cubre los botones superiores del programa (ahora el programa se abre debajo de esa barra)",
+      "Sin conexión con el servidor, Block HTML y Fry Sheet decían «El almacenamiento está lleno»; ahora dicen «No se puede conectar con el servidor»"
+     ]
+    },
+    "fr": {
+     "title": "L'avis serveur ne cache plus les boutons, texte corrigé",
+     "items": [
+      "La barre rouge affichée en haut sans connexion au serveur ne recouvre plus les boutons du haut du programme (le programme s'ouvre désormais sous cette barre)",
+      "Sans connexion au serveur, Block HTML et Fry Sheet indiquaient « Stockage plein » ; le message dit maintenant « Impossible de se connecter au serveur »"
+     ]
+    },
+    "de": {
+     "title": "Serverhinweis verdeckt keine Schaltflächen mehr, Text korrigiert",
+     "items": [
+      "Die rote Leiste oben bei fehlender Serververbindung verdeckt nicht mehr die oberen Schaltflächen des Programms (das Programm öffnet sich jetzt unter der Leiste)",
+      "Ohne Serververbindung meldeten Block HTML und Fry Sheet „Speicher ist voll“; jetzt heißt es „Keine Verbindung zum Server möglich“"
+     ]
+    },
+    "ja": {
+     "title": "サーバー接続の案内がボタンを隠さず、文言も修正",
+     "items": [
+      "サーバーにつながらないときに上に出る赤い帯が、プログラム最上部のボタンを覆っていた問題を修正 (今はその帯の下にプログラムが開きます)",
+      "サーバーにつながらないのに Block HTML と Fry Sheet が「保存領域がいっぱいです」と表示していた文言を「サーバーに接続できません」に修正"
+     ]
+    },
+    "zh": {
+     "title": "服务器提示不再遮挡按钮，文字也已更正",
+     "items": [
+      "修复了未连接服务器时顶部出现的红色横条遮住程序最上方按钮的问题（现在程序会在横条下方打开）",
+      "未连接服务器时，Block HTML 和 Fry Sheet 会提示“存储空间已满”，现改为“无法连接到服务器”"
+     ]
+    },
+    "pt": {
+     "title": "O aviso do servidor não cobre mais os botões, e o texto foi corrigido",
+     "items": [
+      "A barra vermelha que aparece no topo quando não há conexão com o servidor não cobre mais os botões superiores do programa (agora o programa abre abaixo dessa barra)",
+      "Sem conexão com o servidor, o Block HTML e o Fry Sheet diziam 'O armazenamento está cheio'; agora dizem 'Não é possível conectar ao servidor'"
+     ]
+    },
+    "ru": {
+     "title": "Уведомление о сервере больше не закрывает кнопки, текст исправлен",
+     "items": [
+      "Красная полоса вверху при отсутствии связи с сервером больше не перекрывает верхние кнопки программы (теперь программа открывается под этой полосой)",
+      "Без связи с сервером Block HTML и Fry Sheet сообщали «Хранилище заполнено»; теперь сообщение — «Не удаётся подключиться к серверу»"
+     ]
+    },
+    "tr": {
+     "title": "Sunucu uyarısı artık düğmeleri kapatmıyor, metin düzeltildi",
+     "items": [
+      "Sunucuya bağlanılamadığında üstte çıkan kırmızı çubuk artık programın en üstteki düğmelerini kapatmıyor (program artık o çubuğun altında açılır)",
+      "Sunucuya bağlı değilken Block HTML ve Fry Sheet \"Depolama alanı dolu\" diyordu; mesaj artık \"Sunucuya bağlanılamıyor\""
+     ]
+    },
+    "it": {
+     "title": "L'avviso del server non copre più i pulsanti, testo corretto",
+     "items": [
+      "La barra rossa che compare in alto senza connessione al server non copre più i pulsanti in alto del programma (ora il programma si apre sotto la barra)",
+      "Senza connessione al server, Block HTML e Fry Sheet dicevano «Spazio di archiviazione pieno»; ora dicono «Impossibile connettersi al server»"
+     ]
+    },
+    "pl": {
+     "title": "Komunikat o serwerze nie zasłania już przycisków, poprawiono tekst",
+     "items": [
+      "Czerwony pasek u góry przy braku połączenia z serwerem nie zasłania już górnych przycisków programu (program otwiera się teraz pod paskiem)",
+      "Bez połączenia z serwerem Block HTML i Fry Sheet pokazywały „Miejsce jest pełne”; teraz komunikat brzmi „Nie można połączyć się z serwerem”"
+     ]
+    },
+    "ar": {
+     "title": "تنبيه الخادم لم يعد يغطي الأزرار، وتصحيح العبارة",
+     "items": [
+      "الشريط الأحمر الذي يظهر في الأعلى عند عدم الاتصال بالخادم لم يعد يغطي أزرار البرنامج العلوية (يُفتح البرنامج الآن أسفل ذلك الشريط)",
+      "عند عدم الاتصال بالخادم كان Block HTML وFry Sheet يعرضان «مساحة التخزين ممتلئة»، وأصبحت العبارة الآن «تعذّر الاتصال بالخادم»"
+     ]
+    },
+    "nw": {
+     "title": "The server notice no longer covers the buttons, and the wording is fixed",
+     "items": [
+      "The red bar shown at the top when not connected to a server no longer covers the program's top buttons (the program now opens below that bar)",
+      "When not connected to a server, Block HTML and Fry Sheet said 'storage is full'; the message now says 'Cannot connect to the server'"
+     ]
+    },
+    "gk": {
+     "title": "서버 연결 안내가 버튼을 가리지 않고, 문구도 바로잡음",
+     "items": [
+      "서버에 연결되지 않을 때 위에 뜨는 빨간 줄이 프로그램 맨 위 버튼을 덮던 문제 고침 (이제 그 줄 아래에 프로그램이 열려요)",
+      "서버에 연결되지 않았는데 Block HTML과 Fry Sheet가 \"저장 공간이 꽉 찼어요\"라고 알려 주던 문구를 \"서버에 연결할 수 없어요\"로 고침"
      ]
     }
    }
@@ -141,6 +859,123 @@
       "Home screen: on small phones, the search button and large title were cut off; fixed",
       "Home and patch notes: on narrow windows, the top menu and language picker were cut off; fixed"
      ]
+    },
+    "es": {
+     "title": "Arreglados los botones que se salían de la pantalla",
+     "items": [
+      "Block HTML: en pantallas de menos de 1530 de ancho, los botones de archivo, descargar HTML e idioma se cortaban a la derecha y no se podían pulsar",
+      "Fry Sheet: en teléfonos y ventanas estrechas se cortaban los botones de guardar en Excel e idioma",
+      "Pantalla de inicio: en teléfonos pequeños se cortaban el botón de búsqueda y el título grande",
+      "Inicio y notas de versión: en ventanas estrechas se cortaban el menú superior y el selector de idioma"
+     ]
+    },
+    "fr": {
+     "title": "Boutons coupés hors de l'écran corrigés",
+     "items": [
+      "Block HTML : sur les écrans de moins de 1530 de large, les boutons fichier, téléchargement HTML et langue étaient coupés à droite et inaccessibles",
+      "Fry Sheet : sur téléphone et fenêtre étroite, les boutons d'enregistrement Excel et de langue étaient coupés",
+      "Écran d'accueil : sur les petits téléphones, le bouton de recherche et le grand titre étaient coupés",
+      "Accueil et notes de version : sur fenêtre étroite, le menu du haut et le sélecteur de langue étaient coupés"
+     ]
+    },
+    "de": {
+     "title": "Aus dem Bildschirm ragende Schaltflächen behoben",
+     "items": [
+      "Block HTML: Bei weniger als 1530 Breite wurden die Schaltflächen Datei, HTML herunterladen und Sprache rechts abgeschnitten und waren nicht drückbar",
+      "Fry Sheet: Auf Handys und in schmalen Fenstern wurden die Schaltflächen Als Excel speichern und Sprache abgeschnitten",
+      "Startseite: Auf kleinen Handys wurden die Suchschaltfläche und der große Titel abgeschnitten",
+      "Startseite und Patchnotes: In schmalen Fenstern wurden das obere Menü und die Sprachauswahl abgeschnitten"
+     ]
+    },
+    "ja": {
+     "title": "画面外に切れていたボタンを修正",
+     "items": [
+      "Block HTML: 画面幅が 1530 より狭いと、ファイル・HTML ダウンロード・言語ボタンが右に切れて押せなかった問題を修正",
+      "Fry Sheet: スマホや狭いウィンドウで Excel で保存・言語ボタンが切れていた問題を修正",
+      "トップ画面: 小さいスマホで検索ボタンと大きなタイトルが切れていた問題を修正",
+      "トップ画面・パッチノート: 狭いウィンドウで上部メニューと言語選択が切れていた問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "修复超出屏幕被截断的按钮",
+     "items": [
+      "Block HTML：屏幕宽度小于 1530 时，文件、下载 HTML 和语言按钮在右侧被截断无法点击，已修复",
+      "Fry Sheet：在手机和窄窗口中，保存为 Excel 和语言按钮被截断，已修复",
+      "首页：在小屏手机上，搜索按钮和大标题被截断，已修复",
+      "首页和更新日志：在窄窗口中，顶部菜单和语言选择被截断，已修复"
+     ]
+    },
+    "pt": {
+     "title": "Corrigidos botões que saíam da tela",
+     "items": [
+      "Block HTML: em telas com menos de 1530 de largura, os botões de arquivo, baixar HTML e idioma eram cortados à direita e não dava para clicar",
+      "Fry Sheet: em celulares e janelas estreitas, os botões de salvar em Excel e idioma eram cortados",
+      "Tela inicial: em celulares pequenos, o botão de busca e o título grande eram cortados",
+      "Tela inicial e notas de atualização: em janelas estreitas, o menu superior e o seletor de idioma eram cortados"
+     ]
+    },
+    "ru": {
+     "title": "Исправлены кнопки, уходившие за край экрана",
+     "items": [
+      "Block HTML: при ширине экрана меньше 1530 кнопки файла, скачивания HTML и языка обрезались справа и не нажимались",
+      "Fry Sheet: на телефонах и в узких окнах обрезались кнопки сохранения в Excel и выбора языка",
+      "Главная: на маленьких телефонах обрезались кнопка поиска и большой заголовок",
+      "Главная и список изменений: в узких окнах обрезались верхнее меню и выбор языка"
+     ]
+    },
+    "tr": {
+     "title": "Ekran dışına taşan düğmeler düzeltildi",
+     "items": [
+      "Block HTML: Ekran genişliği 1530'dan darsa dosya, HTML indir ve dil düğmeleri sağdan kesilip basılamıyordu; düzeltildi",
+      "Fry Sheet: Telefonda ve dar pencerelerde Excel olarak kaydet ve dil düğmeleri kesiliyordu; düzeltildi",
+      "Ana ekran: Küçük telefonlarda arama düğmesi ve büyük başlık kesiliyordu; düzeltildi",
+      "Ana ekran ve sürüm notları: Dar pencerelerde üst menü ve dil seçimi kesiliyordu; düzeltildi"
+     ]
+    },
+    "it": {
+     "title": "Corretti i pulsanti tagliati fuori dallo schermo",
+     "items": [
+      "Block HTML: con schermi larghi meno di 1530, i pulsanti file, scarica HTML e lingua erano tagliati a destra e non si potevano premere",
+      "Fry Sheet: su telefoni e finestre strette, i pulsanti salva in Excel e lingua erano tagliati",
+      "Schermata iniziale: sui telefoni piccoli, il pulsante di ricerca e il titolo grande erano tagliati",
+      "Schermata iniziale e note di rilascio: nelle finestre strette, il menu in alto e il selettore della lingua erano tagliati"
+     ]
+    },
+    "pl": {
+     "title": "Poprawiono przyciski ucinane poza ekranem",
+     "items": [
+      "Block HTML: przy szerokości ekranu poniżej 1530 przyciski pliku, pobierania HTML i języka były ucinane z prawej i nie dało się ich nacisnąć",
+      "Fry Sheet: na telefonach i w wąskich oknach ucinane były przyciski zapisu do Excela i języka",
+      "Ekran główny: na małych telefonach ucinany był przycisk wyszukiwania i duży tytuł",
+      "Ekran główny i lista zmian: w wąskich oknach ucinane były górne menu i wybór języka"
+     ]
+    },
+    "ar": {
+     "title": "إصلاح الأزرار التي كانت تُقص خارج الشاشة",
+     "items": [
+      "Block HTML: عندما يكون عرض الشاشة أقل من 1530 كانت أزرار الملف وتنزيل HTML واللغة تُقص من اليمين ولا يمكن الضغط عليها، وقد أُصلح ذلك",
+      "Fry Sheet: على الهواتف والنوافذ الضيقة كان زرا الحفظ بصيغة Excel واللغة يُقصّان، وقد أُصلح ذلك",
+      "الشاشة الرئيسية: على الهواتف الصغيرة كان زر البحث والعنوان الكبير يُقصّان، وقد أُصلح ذلك",
+      "الشاشة الرئيسية وملاحظات الإصدار: في النوافذ الضيقة كانت القائمة العلوية واختيار اللغة يُقصّان، وقد أُصلح ذلك"
+     ]
+    },
+    "nw": {
+     "title": "Fixed buttons that were cut off outside the screen",
+     "items": [
+      "Block HTML: on screens narrower than 1530 px, the file, HTML download and language buttons were cut off on the right and could not be pressed; fixed",
+      "Fry Sheet: on phones and narrow windows, the save to Excel and language buttons were cut off; fixed",
+      "Home screen: on small phones, the search button and large title were cut off; fixed",
+      "Home and patch notes: on narrow windows, the top menu and language picker were cut off; fixed"
+     ]
+    },
+    "gk": {
+     "title": "화면 밖으로 잘리던 버튼 고침",
+     "items": [
+      "Block HTML: 화면 너비가 1530보다 좁으면 파일·HTML 받기·언어 버튼이 오른쪽으로 잘려 누를 수 없던 문제 고침",
+      "Fry Sheet: 휴대폰과 좁은 창에서 엑셀로 저장·언어 버튼이 잘리던 문제 고침",
+      "첫 화면: 작은 휴대폰에서 검색 버튼과 큰 제목이 잘리던 문제 고침",
+      "첫 화면·패치노트: 좁은 창에서 위쪽 메뉴와 언어 고르기가 잘리던 문제 고침"
+     ]
     }
    }
   },
@@ -152,7 +987,121 @@
     "모든 도구와 AI 체험이 설정의 라이트·다크를 따라 바뀜 (노랑·빨강·파랑은 없어짐)",
     "라이트에서는 흰 바탕에 검정 글자, 버튼과 포인트는 황금색",
     "Fry Sheet 칸 테두리는 그대로 두고 글자 색만 또렷하게 바꿈"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "New design: light and dark with gold accents",
+     "items": [
+      "All tools and the AI demo now follow the light/dark setting (yellow, red and blue are gone)",
+      "In light mode: black text on white, with gold buttons and accents",
+      "Fry Sheet cell borders stay as they were; only the text color is sharper"
+     ]
+    },
+    "es": {
+     "title": "Nuevo diseño: claro y oscuro con detalles dorados",
+     "items": [
+      "Todas las herramientas y la prueba de IA siguen el ajuste claro/oscuro (desaparecen el amarillo, el rojo y el azul)",
+      "En modo claro: texto negro sobre fondo blanco, con botones y detalles dorados",
+      "Los bordes de las celdas de Fry Sheet se mantienen; solo el color del texto es más nítido"
+     ]
+    },
+    "fr": {
+     "title": "Nouveau design : clair et sombre avec touches dorées",
+     "items": [
+      "Tous les outils et l'essai IA suivent le réglage clair/sombre (le jaune, le rouge et le bleu disparaissent)",
+      "En mode clair : texte noir sur fond blanc, boutons et accents dorés",
+      "Les bordures des cellules de Fry Sheet restent inchangées ; seule la couleur du texte est plus nette"
+     ]
+    },
+    "de": {
+     "title": "Neues Design: Hell und Dunkel mit goldenen Akzenten",
+     "items": [
+      "Alle Werkzeuge und die KI-Demo folgen der Einstellung Hell/Dunkel (Gelb, Rot und Blau entfallen)",
+      "Im hellen Modus: schwarze Schrift auf Weiß, Schaltflächen und Akzente in Gold",
+      "Die Zellrahmen in Fry Sheet bleiben gleich; nur die Schriftfarbe ist deutlicher"
+     ]
+    },
+    "ja": {
+     "title": "新デザイン: ライト・ダークと金色のアクセント",
+     "items": [
+      "すべてのツールと AI 体験が設定のライト・ダークに合わせて変わります (黄・赤・青はなくなりました)",
+      "ライトでは白い背景に黒い文字、ボタンとアクセントは金色",
+      "Fry Sheet のセルの枠線はそのままで、文字色だけくっきりさせました"
+     ]
+    },
+    "zh": {
+     "title": "新设计：浅色、深色与金色点缀",
+     "items": [
+      "所有工具和 AI 体验都会跟随设置中的浅色或深色模式（黄、红、蓝主题已移除）",
+      "浅色模式下为白底黑字，按钮和点缀为金色",
+      "Fry Sheet 的单元格边框保持不变，只让文字颜色更清晰"
+     ]
+    },
+    "pt": {
+     "title": "Novo design: claro e escuro com destaques dourados",
+     "items": [
+      "Todas as ferramentas e a demonstração de IA seguem a configuração claro/escuro (amarelo, vermelho e azul saíram)",
+      "No modo claro: texto preto sobre fundo branco, com botões e destaques dourados",
+      "As bordas das células do Fry Sheet continuam iguais; só a cor do texto ficou mais nítida"
+     ]
+    },
+    "ru": {
+     "title": "Новый дизайн: светлая и тёмная темы с золотыми акцентами",
+     "items": [
+      "Все инструменты и демо ИИ следуют настройке светлой/тёмной темы (жёлтая, красная и синяя убраны)",
+      "В светлой теме — чёрный текст на белом, кнопки и акценты золотые",
+      "Границы ячеек в Fry Sheet остались прежними, только цвет текста стал чётче"
+     ]
+    },
+    "tr": {
+     "title": "Yeni tasarım: açık ve koyu tema, altın vurgular",
+     "items": [
+      "Tüm araçlar ve yapay zekâ denemesi ayarlardaki açık/koyu temaya göre değişir (sarı, kırmızı ve mavi kaldırıldı)",
+      "Açık temada beyaz zemin üzerine siyah yazı, düğmeler ve vurgular altın rengi",
+      "Fry Sheet hücre kenarlıkları aynı kaldı; yalnızca yazı rengi daha net"
+     ]
+    },
+    "it": {
+     "title": "Nuovo design: chiaro e scuro con accenti dorati",
+     "items": [
+      "Tutti gli strumenti e la prova IA seguono l'impostazione chiaro/scuro (giallo, rosso e blu sono stati rimossi)",
+      "In modalità chiara: testo nero su sfondo bianco, pulsanti e accenti dorati",
+      "I bordi delle celle di Fry Sheet restano invariati; solo il colore del testo è più nitido"
+     ]
+    },
+    "pl": {
+     "title": "Nowy wygląd: jasny i ciemny ze złotymi akcentami",
+     "items": [
+      "Wszystkie narzędzia i wersja próbna AI dostosowują się do ustawienia jasny/ciemny (żółty, czerwony i niebieski zniknęły)",
+      "W trybie jasnym: czarny tekst na białym tle, przyciski i akcenty w kolorze złotym",
+      "Obramowania komórek w Fry Sheet zostały bez zmian; tylko kolor tekstu jest wyraźniejszy"
+     ]
+    },
+    "ar": {
+     "title": "تصميم جديد: فاتح وداكن مع لمسات ذهبية",
+     "items": [
+      "كل الأدوات وتجربة الذكاء الاصطناعي تتبع إعداد الوضع الفاتح/الداكن (أُزيلت السمات الصفراء والحمراء والزرقاء)",
+      "في الوضع الفاتح: نص أسود على خلفية بيضاء، والأزرار واللمسات ذهبية",
+      "بقيت حدود خلايا Fry Sheet كما هي، وأصبح لون النص فقط أوضح"
+     ]
+    },
+    "nw": {
+     "title": "New design: light and dark with gold accents",
+     "items": [
+      "All tools and the AI demo now follow the light/dark setting (yellow, red and blue are gone)",
+      "In light mode: black text on white, with gold buttons and accents",
+      "Fry Sheet cell borders stay as they were; only the text color is sharper"
+     ]
+    },
+    "gk": {
+     "title": "새 디자인: 라이트·다크와 황금 포인트",
+     "items": [
+      "모든 도구와 AI 체험이 설정의 라이트·다크를 따라 바뀜 (노랑·빨강·파랑은 없어짐)",
+      "라이트에서는 흰 바탕에 검정 글자, 버튼과 포인트는 황금색",
+      "Fry Sheet 칸 테두리는 그대로 두고 글자 색만 또렷하게 바꿈"
+     ]
+    }
+   }
   },
   {
    "date": "2026-11-03",
@@ -161,7 +1110,107 @@
    "items": [
     "빌드 범위로 검색 추가 (예: 60~64)",
     "검색에서 찾은 낱말을 노랗게 표시"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Better patch note search",
+     "items": [
+      "Search by build range (e.g. 60~64)",
+      "Matching words are highlighted in yellow in the results"
+     ]
+    },
+    "es": {
+     "title": "Búsqueda mejorada en las notas de versión",
+     "items": [
+      "Búsqueda por rango de builds (p. ej., 60~64)",
+      "Las palabras encontradas se resaltan en amarillo"
+     ]
+    },
+    "fr": {
+     "title": "Recherche améliorée dans les notes de version",
+     "items": [
+      "Recherche par plage de builds (ex. : 60~64)",
+      "Les mots trouvés sont surlignés en jaune"
+     ]
+    },
+    "de": {
+     "title": "Bessere Suche in den Patchnotes",
+     "items": [
+      "Suche nach Build-Bereich (z. B. 60~64)",
+      "Gefundene Wörter werden gelb hervorgehoben"
+     ]
+    },
+    "ja": {
+     "title": "パッチノート検索の改善",
+     "items": [
+      "ビルド範囲での検索を追加 (例: 60~64)",
+      "検索で見つかった語を黄色で表示"
+     ]
+    },
+    "zh": {
+     "title": "改进更新日志搜索",
+     "items": [
+      "新增按版本范围搜索（例如：60~64）",
+      "搜索到的词语以黄色高亮显示"
+     ]
+    },
+    "pt": {
+     "title": "Busca melhorada nas notas de atualização",
+     "items": [
+      "Busca por intervalo de builds (ex.: 60~64)",
+      "As palavras encontradas ficam destacadas em amarelo"
+     ]
+    },
+    "ru": {
+     "title": "Улучшен поиск по списку изменений",
+     "items": [
+      "Поиск по диапазону сборок (например, 60~64)",
+      "Найденные слова подсвечиваются жёлтым"
+     ]
+    },
+    "tr": {
+     "title": "Sürüm notu aramasında iyileştirme",
+     "items": [
+      "Derleme aralığıyla arama eklendi (örn. 60~64)",
+      "Aramada bulunan kelimeler sarıyla vurgulanır"
+     ]
+    },
+    "it": {
+     "title": "Ricerca migliorata nelle note di rilascio",
+     "items": [
+      "Ricerca per intervallo di build (es. 60~64)",
+      "Le parole trovate vengono evidenziate in giallo"
+     ]
+    },
+    "pl": {
+     "title": "Lepsze wyszukiwanie w liście zmian",
+     "items": [
+      "Wyszukiwanie według zakresu buildów (np. 60~64)",
+      "Znalezione słowa są podświetlane na żółto"
+     ]
+    },
+    "ar": {
+     "title": "تحسين البحث في ملاحظات الإصدار",
+     "items": [
+      "إضافة البحث حسب نطاق الإصدارات (مثال: 60~64)",
+      "تمييز الكلمات التي يجدها البحث باللون الأصفر"
+     ]
+    },
+    "nw": {
+     "title": "Better patch note search",
+     "items": [
+      "Search by build range (e.g. 60~64)",
+      "Matching words are highlighted in yellow in the results"
+     ]
+    },
+    "gk": {
+     "title": "패치노트 검색 개선",
+     "items": [
+      "빌드 범위로 검색 추가 (예: 60~64)",
+      "검색에서 찾은 낱말을 노랗게 표시"
+     ]
+    }
+   }
   },
   {
    "date": "2026-11-03",

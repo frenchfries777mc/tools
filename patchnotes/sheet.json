@@ -15,6 +15,84 @@
      "items": [
       "When a sheet is empty, a \"First time?\" bar appears at the bottom with Pick a template and Open a file (Excel, CSV). It disappears once a cell has data, and the X hides it for good"
      ]
+    },
+    "es": {
+     "title": "Ayuda al empezar en una hoja vacía",
+     "items": [
+      "Al abrir una hoja vacía aparece abajo un aviso «¿Es tu primera vez?» con Elegir una plantilla y Abrir un archivo (Excel, CSV). Desaparece al escribir algo en una celda, y con ✕ no vuelve a aparecer"
+     ]
+    },
+    "fr": {
+     "title": "Aide au démarrage sur une feuille vide",
+     "items": [
+      "À l'ouverture d'une feuille vide, un bandeau « Première fois ? » apparaît en bas avec Choisir un modèle et Ouvrir un fichier (Excel, CSV). Il disparaît dès qu'une cellule contient quelque chose, et ✕ le masque définitivement"
+     ]
+    },
+    "de": {
+     "title": "Starthinweis bei leerem Blatt",
+     "items": [
+      "Bei einem leeren Blatt erscheint unten der Hinweis „Zum ersten Mal hier?“ mit Vorlage wählen und Datei öffnen (Excel, CSV). Er verschwindet, sobald eine Zelle Inhalt hat, und ✕ blendet ihn dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "空の画面での始め方の案内",
+     "items": [
+      "空のシートを開くと下に「はじめてですか?」の案内が出ます。テンプレートを選ぶ、ファイルを開く (Excel・CSV) をすぐ選べ、セルに何か入力すると消えます。✕ を押すともう表示されません"
+     ]
+    },
+    "zh": {
+     "title": "空白页面的入门提示",
+     "items": [
+      "打开空白表格时，底部会出现“第一次使用？”提示，可直接选择模板或打开文件（Excel、CSV）。在单元格中输入内容后提示会消失，点 ✕ 后不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dica inicial em planilha vazia",
+     "items": [
+      "Ao abrir uma planilha vazia, aparece embaixo o aviso “Primeira vez?” com Escolher um modelo e Abrir um arquivo (Excel, CSV). Ele some quando uma célula recebe dados, e o ✕ o esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка на пустом листе",
+     "items": [
+      "При открытии пустого листа внизу появляется подсказка «Впервые здесь?» с кнопками «Выбрать шаблон» и «Открыть файл» (Excel, CSV). Она исчезает, когда в ячейке что-то появится, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Boş sayfada başlangıç ipucu",
+     "items": [
+      "Boş bir sayfa açıldığında altta \"İlk kez mi?\" çubuğu çıkar; Şablon seç ve Dosya aç (Excel, CSV) hemen seçilebilir. Bir hücreye bir şey yazınca kaybolur, ✕ ile bir daha görünmez"
+     ]
+    },
+    "it": {
+     "title": "Suggerimento iniziale su foglio vuoto",
+     "items": [
+      "Aprendo un foglio vuoto compare in basso l'avviso «Prima volta?» con Scegli un modello e Apri un file (Excel, CSV). Scompare quando una cella contiene dati, e la ✕ lo nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedź na pustym arkuszu",
+     "items": [
+      "Po otwarciu pustego arkusza na dole pojawia się pasek „Pierwszy raz?” z opcjami Wybierz szablon i Otwórz plik (Excel, CSV). Znika, gdy w komórce pojawią się dane, a ✕ ukrywa go na stałe"
+     ]
+    },
+    "ar": {
+     "title": "تلميح البداية في الصفحة الفارغة",
+     "items": [
+      "عند فتح ورقة فارغة يظهر في الأسفل تلميح «أول مرة؟» مع اختيار قالب وفتح ملف (Excel، CSV). يختفي عند كتابة شيء في خلية، ولا يظهر مجددًا عند الضغط على ✕"
+     ]
+    },
+    "nw": {
+     "title": "Start hint on empty screens",
+     "items": [
+      "When a sheet is empty, a \"First time?\" bar appears at the bottom with Pick a template and Open a file (Excel, CSV). It disappears once a cell has data, and the X hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "빈 화면 시작 안내",
+     "items": [
+      "빈 시트를 열면 아래에 \"처음이세요?\" 안내가 떠요. 템플릿 고르기, 파일 열기(엑셀·CSV)를 바로 고를 수 있고, 칸에 뭔가 적으면 사라져요. ✕를 누르면 다시 안 나와요"
+     ]
     }
    }
   },
@@ -32,6 +110,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, ahora puedes desplazarla de lado con la rueda del ratón sobre ella",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils est plus large que l'écran, la molette de la souris au-dessus la fait défiler latéralement",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad über ihr sie jetzt seitlich",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in allen Werkzeugen gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横に動かせます",
+      "言語選択欄を小さくし、上部バーの高さをツールごとにそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验优化",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可左右移动",
+      "缩小了语言选择框，并统一了各工具顶部栏的高度"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "A caixa de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçme kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre di lato",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in tutti gli strumenti"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، يمكنك الآن تمريره جانبيًا بعجلة الفأرة فوقه",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -51,6 +220,97 @@
       "Fry Sheet now has its own green accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "El color de acento de Fry Sheet ahora es verde, así cada herramienta se distingue de un vistazo",
+      "Los bordes dorados de todos los botones y campos ahora son gris claro. El color queda solo en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "La couleur d'accent de Fry Sheet est désormais le vert, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur ne reste que sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Eigene Farbe pro Werkzeug und dezentere Rahmen",
+     "items": [
+      "Fry Sheet hat jetzt die eigene Akzentfarbe Grün, so ist jedes Werkzeug auf einen Blick zu erkennen",
+      "Die goldenen Rahmen aller Schaltflächen und Felder sind jetzt hellgrau. Farbe bleibt nur beim ausgewählten Tab und wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Sheet のテーマカラーが緑になりました。ツールごとに色が違うので、どのツールかひと目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。選択中のタブや保存・実行などの重要なボタンにだけ色が残ります"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更简洁",
+     "items": [
+      "Fry Sheet 的主题色改为绿色。每个工具颜色不同，一眼就能看出是哪个工具",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页和保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "A cor de destaque do Fry Sheet agora é verde, para reconhecer cada ferramenta num relance",
+      "As bordas douradas de todos os botões e campos agora são cinza-claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Sheet теперь свой акцентный цвет — зелёный, поэтому инструменты легко различать с первого взгляда",
+      "Золотые рамки всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araç başına renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Sheet artık kendi vurgu rengine sahip: yeşil. Her aracın rengi farklı olduğundan hangi araç olduğu bir bakışta anlaşılır",
+      "Tüm düğme ve kutulardaki altın kenarlıklar açık griye döndü. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalır"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Il colore di accento di Fry Sheet ora è il verde, così ogni strumento si riconosce a colpo d'occhio",
+      "I bordi dorati di tutti i pulsanti e i campi ora sono grigio chiaro. Il colore resta solo sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Własny kolor narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Sheet ma teraz własny kolor akcentu: zielony, więc każde narzędzie rozpoznasz na pierwszy rzut oka",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح اللون المميز لـ Fry Sheet هو الأخضر، فيسهل التعرّف على كل أداة من النظرة الأولى",
+      "أصبحت الحدود الذهبية لكل الأزرار والحقول رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Sheet now has its own green accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Sheet의 대표 색이 초록으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -66,6 +326,84 @@
      "title": "Screen size check",
      "items": [
       "Fixed tab label wrapping on narrow screens and a slimmer top bar on short screens"
+     ]
+    },
+    "es": {
+     "title": "Revisión de tamaños de pantalla",
+     "items": [
+      "Se corrigió el salto de línea de las pestañas en pantallas estrechas y la barra superior en pantalla horizontal"
+     ]
+    },
+    "fr": {
+     "title": "Vérification des tailles d'écran",
+     "items": [
+      "Correction du retour à la ligne des onglets sur écran étroit et de la barre du haut en mode paysage"
+     ]
+    },
+    "de": {
+     "title": "Bildschirmgrößen geprüft",
+     "items": [
+      "Umbruch der Tab-Beschriftungen auf schmalen Bildschirmen und die obere Leiste im Querformat korrigiert"
+     ]
+    },
+    "ja": {
+     "title": "画面サイズの点検",
+     "items": [
+      "狭い画面でタブの文字が折り返す問題と、横画面の上部バーを修正しました"
+     ]
+    },
+    "zh": {
+     "title": "屏幕尺寸检查",
+     "items": [
+      "修复了窄屏上标签文字换行的问题以及横屏时的顶部栏"
+     ]
+    },
+    "pt": {
+     "title": "Verificação de tamanhos de tela",
+     "items": [
+      "Corrigida a quebra de linha das abas em telas estreitas e a barra superior na tela deitada"
+     ]
+    },
+    "ru": {
+     "title": "Проверка размеров экрана",
+     "items": [
+      "Исправлен перенос подписей вкладок на узких экранах и верхняя панель в горизонтальной ориентации"
+     ]
+    },
+    "tr": {
+     "title": "Ekran boyutu kontrolü",
+     "items": [
+      "Dar ekranlarda sekme yazılarının satır kayması ve yatay ekrandaki üst çubuk düzeltildi"
+     ]
+    },
+    "it": {
+     "title": "Controllo delle dimensioni dello schermo",
+     "items": [
+      "Corretto l'a capo delle etichette delle schede su schermi stretti e la barra superiore in orizzontale"
+     ]
+    },
+    "pl": {
+     "title": "Sprawdzenie rozmiarów ekranu",
+     "items": [
+      "Poprawiono zawijanie napisów kart na wąskich ekranach i górny pasek w orientacji poziomej"
+     ]
+    },
+    "ar": {
+     "title": "فحص أحجام الشاشة",
+     "items": [
+      "أُصلح التفاف نصوص التبويبات على الشاشات الضيقة والشريط العلوي في الوضع الأفقي"
+     ]
+    },
+    "nw": {
+     "title": "Screen size check",
+     "items": [
+      "Fixed tab label wrapping on narrow screens and a slimmer top bar on short screens"
+     ]
+    },
+    "gk": {
+     "title": "화면 크기 점검",
+     "items": [
+      "좁은 화면 탭 글자 줄바꿈과 가로 화면 위쪽 바를 고쳤어요"
      ]
     }
    }
@@ -85,6 +423,97 @@
       "While editing together, the number of people and their names are shown at the top (each person has a colour)",
       "Other people's mouse pointers appear on the sheet in their colour with a name tag. Your own pointer is not drawn"
      ]
+    },
+    "es": {
+     "title": "Ver quién está y sus punteros al editar juntos",
+     "items": [
+      "Al editar juntos, arriba se ve el número de personas y sus nombres (cada persona tiene un color)",
+      "Los punteros del ratón de los demás aparecen sobre la hoja con su color y una etiqueta con su nombre. Tu propio puntero no se dibuja"
+     ]
+    },
+    "fr": {
+     "title": "Voir qui est connecté et les pointeurs lors de l'édition à plusieurs",
+     "items": [
+      "Pendant l'édition à plusieurs, le nombre de personnes et leurs noms s'affichent en haut (chaque personne a sa couleur)",
+      "Les pointeurs de souris des autres apparaissent sur la feuille avec leur couleur et une étiquette à leur nom. Votre propre pointeur n'est pas dessiné"
+     ]
+    },
+    "de": {
+     "title": "Beim gemeinsamen Bearbeiten sehen, wer da ist, samt Mauszeigern",
+     "items": [
+      "Beim gemeinsamen Bearbeiten werden oben die Anzahl der Personen und ihre Namen angezeigt (jede Person hat eine Farbe)",
+      "Die Mauszeiger der anderen erscheinen in ihrer Farbe mit Namensschild auf dem Blatt. Der eigene Zeiger wird nicht gezeichnet"
+     ]
+    },
+    "ja": {
+     "title": "一緒に編集するとき参加者とマウスポインターを表示",
+     "items": [
+      "一緒に編集している間は、上部に参加者の人数と名前が表示されます (人ごとに色が違います)",
+      "ほかの人のマウスポインターが、その人の色と名札付きでシート上に表示されます。自分のポインターは描きません"
+     ]
+    },
+    "zh": {
+     "title": "协同编辑时显示在线成员和鼠标指针",
+     "items": [
+      "协同编辑时，顶部会显示在线人数和名字（每个人颜色不同）",
+      "其他人的鼠标指针会以各自的颜色和名字标签显示在表格上。自己的指针不会另外绘制"
+     ]
+    },
+    "pt": {
+     "title": "Ver quem está e os ponteiros ao editar juntos",
+     "items": [
+      "Ao editar juntos, o número de pessoas e seus nomes aparecem no topo (cada pessoa tem uma cor)",
+      "Os ponteiros do mouse das outras pessoas aparecem na planilha com a cor e uma etiqueta com o nome. Seu próprio ponteiro não é desenhado"
+     ]
+    },
+    "ru": {
+     "title": "Видно, кто подключён, и их указатели при совместной правке",
+     "items": [
+      "При совместной правке вверху показываются число участников и их имена (у каждого свой цвет)",
+      "Указатели мыши других людей видны на листе в их цвете с табличкой имени. Ваш собственный указатель не рисуется"
+     ]
+    },
+    "tr": {
+     "title": "Birlikte düzenlerken bağlı kişileri ve fare imleçlerini gösterme",
+     "items": [
+      "Birlikte düzenlerken üstte kişi sayısı ve adları görünür (her kişinin bir rengi vardır)",
+      "Diğer kişilerin fare imleçleri kendi renkleri ve ad etiketiyle sayfada görünür. Kendi imleciniz ayrıca çizilmez"
+     ]
+    },
+    "it": {
+     "title": "Vedere chi è connesso e i puntatori quando si modifica insieme",
+     "items": [
+      "Durante la modifica insieme, in alto compaiono il numero di persone e i loro nomi (ogni persona ha un colore)",
+      "I puntatori del mouse degli altri appaiono sul foglio con il loro colore e un'etichetta con il nome. Il tuo puntatore non viene disegnato"
+     ]
+    },
+    "pl": {
+     "title": "Widać, kto jest online, i kursory przy wspólnej edycji",
+     "items": [
+      "Podczas wspólnej edycji u góry widać liczbę osób i ich imiona (każda osoba ma swój kolor)",
+      "Kursory myszy innych osób pojawiają się na arkuszu w ich kolorze z etykietą z imieniem. Twój własny kursor nie jest rysowany"
+     ]
+    },
+    "ar": {
+     "title": "إظهار المتصلين ومؤشرات الفأرة عند التحرير معًا",
+     "items": [
+      "أثناء التحرير معًا يظهر في الأعلى عدد المتصلين وأسماؤهم (لكل شخص لون مختلف)",
+      "تظهر مؤشرات فأرة الآخرين على الورقة بلونهم مع بطاقة باسمهم. لا يُرسم مؤشرك أنت"
+     ]
+    },
+    "nw": {
+     "title": "Show who is in and their mouse pointers when editing together",
+     "items": [
+      "While editing together, the number of people and their names are shown at the top (each person has a colour)",
+      "Other people's mouse pointers appear on the sheet in their colour with a name tag. Your own pointer is not drawn"
+     ]
+    },
+    "gk": {
+     "title": "같이 고칠 때 접속자와 마우스 포인터 보이기",
+     "items": [
+      "같이 고치는 중에는 위쪽에 접속자 수와 이름이 보여요 (사람마다 색이 달라요)",
+      "다른 사람의 마우스 포인터가 그 사람 색과 이름표로 시트 위에 보여요. 내 포인터는 따로 그리지 않아요"
+     ]
     }
    }
   },
@@ -102,6 +531,97 @@
      "items": [
       "Ask, formula, table, chart and calculation in the AI window are more accurate with the cloud AI (Claude); they continue with the chosen AI when the daily limit is used up",
       "The =AI() cell function still uses the chosen AI"
+     ]
+    },
+    "es": {
+     "title": "Preguntas, fórmulas, tablas, gráficos y cálculos de IA con la IA en la nube",
+     "items": [
+      "Las preguntas, fórmulas, tablas, gráficos y cálculos de la ventana de IA son más precisos con la IA en la nube (Claude). Al agotarse el límite, siguen con la IA elegida",
+      "La función de celda =AI() sigue usando la IA elegida"
+     ]
+    },
+    "fr": {
+     "title": "Questions, formules, tableaux, graphiques et calculs IA via l'IA cloud",
+     "items": [
+      "Les questions, formules, tableaux, graphiques et calculs de la fenêtre IA sont plus précis avec l'IA cloud (Claude). Une fois la limite atteinte, ils continuent avec l'IA choisie",
+      "La fonction de cellule =AI() utilise toujours l'IA choisie"
+     ]
+    },
+    "de": {
+     "title": "KI-Fragen, Formeln, Tabellen, Diagramme und Berechnungen über die Cloud-KI",
+     "items": [
+      "Fragen, Formeln, Tabellen, Diagramme und Berechnungen im KI-Fenster sind mit der Cloud-KI (Claude) genauer. Ist das Limit erreicht, geht es mit der gewählten KI weiter",
+      "Die Zellfunktion =AI() nutzt weiterhin die gewählte KI"
+     ]
+    },
+    "ja": {
+     "title": "AI の質問・数式・表・グラフ・計算がクラウド AI に",
+     "items": [
+      "AI ウィンドウの質問、数式、表、グラフ、計算がクラウド AI (Claude) でより正確になりました。上限に達すると選んだ AI で続けます",
+      "セルに書く =AI() 関数はこれまでどおり選んだ AI を使います"
+     ]
+    },
+    "zh": {
+     "title": "AI 提问、公式、表格、图表和计算改用云端 AI",
+     "items": [
+      "AI 窗口中的提问、公式、表格、图表和计算改用云端 AI（Claude），更加准确。额度用完后会改用所选的 AI 继续",
+      "单元格中的 =AI() 函数仍使用所选的 AI"
+     ]
+    },
+    "pt": {
+     "title": "Perguntas, fórmulas, tabelas, gráficos e cálculos da IA com a IA na nuvem",
+     "items": [
+      "Perguntas, fórmulas, tabelas, gráficos e cálculos na janela de IA estão mais precisos com a IA na nuvem (Claude). Quando o limite acaba, continuam com a IA escolhida",
+      "A função de célula =AI() continua usando a IA escolhida"
+     ]
+    },
+    "ru": {
+     "title": "Вопросы, формулы, таблицы, диаграммы и расчёты ИИ — через облачный ИИ",
+     "items": [
+      "Вопросы, формулы, таблицы, диаграммы и расчёты в окне ИИ стали точнее благодаря облачному ИИ (Claude). Когда лимит исчерпан, работа продолжается с выбранным ИИ",
+      "Функция ячейки =AI() по-прежнему использует выбранный ИИ"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ soru, formül, tablo, grafik ve hesaplamaları bulut yapay zekâsıyla",
+     "items": [
+      "Yapay zekâ penceresindeki soru, formül, tablo, grafik ve hesaplamalar bulut yapay zekâsıyla (Claude) daha doğru. Sınır dolunca seçilen yapay zekâyla devam eder",
+      "Hücreye yazılan =AI() işlevi yine seçilen yapay zekâyı kullanır"
+     ]
+    },
+    "it": {
+     "title": "Domande, formule, tabelle, grafici e calcoli IA con l'IA cloud",
+     "items": [
+      "Domande, formule, tabelle, grafici e calcoli nella finestra IA sono più precisi con l'IA cloud (Claude). Esaurito il limite, continuano con l'IA scelta",
+      "La funzione di cella =AI() usa ancora l'IA scelta"
+     ]
+    },
+    "pl": {
+     "title": "Pytania, formuły, tabele, wykresy i obliczenia AI przez AI w chmurze",
+     "items": [
+      "Pytania, formuły, tabele, wykresy i obliczenia w oknie AI są dokładniejsze dzięki AI w chmurze (Claude). Po wyczerpaniu limitu działają dalej z wybraną AI",
+      "Funkcja komórki =AI() nadal używa wybranej AI"
+     ]
+    },
+    "ar": {
+     "title": "الأسئلة والصيغ والجداول والرسوم والحسابات بالذكاء الاصطناعي السحابي",
+     "items": [
+      "أصبحت الأسئلة والصيغ والجداول والرسوم البيانية والحسابات في نافذة الذكاء الاصطناعي أدق بفضل الذكاء الاصطناعي السحابي (Claude). وعند نفاد الحد تستمر بالذكاء الاصطناعي المختار",
+      "دالة الخلية =AI() لا تزال تستخدم الذكاء الاصطناعي المختار"
+     ]
+    },
+    "nw": {
+     "title": "AI ask, formula, table, chart and calc use the cloud AI",
+     "items": [
+      "Ask, formula, table, chart and calculation in the AI window are more accurate with the cloud AI (Claude); they continue with the chosen AI when the daily limit is used up",
+      "The =AI() cell function still uses the chosen AI"
+     ]
+    },
+    "gk": {
+     "title": "AI 질문·수식·표·그래프·계산이 클라우드 AI로",
+     "items": [
+      "AI 창의 질문, 수식, 표, 그래프, 계산이 클라우드 AI(Claude)로 더 정확해졌어요. 한도가 차면 고른 AI로 이어 가요",
+      "칸에 쓰는 =AI() 함수는 그대로 고른 AI를 써요"
      ]
     }
    }

@@ -155,12 +155,16 @@ $('bRate').onclick=function(){ var L=[1,1.5,2,.5], i=L.indexOf(prevRate); prevRa
 $('bBack').onclick=function(){ seek(0); };
 function meterTick(){ var el=$('meterI'); if(!el) return; var v=0; if(mAn&&playing){ if(!mBuf) mBuf=new Uint8Array(mAn.fftSize); mAn.getByteTimeDomainData(mBuf); for(var i=0;i<mBuf.length;i++){ var d=Math.abs(mBuf[i]-128)/128; if(d>v) v=d; } }
   mPk=Math.max(v,mPk*.9); el.style.width=Math.min(100,Math.sqrt(mPk)*100)+'%'; el.className=mPk>.97?'clip':mPk>.7?'hot':''; }
-function loop(){
+/* one step of playback + drawing. loop() runs it every animation frame; while exporting, a timer also runs it whenever the browser
+   stops sending animation frames (a covered window or a background tab), so later subtitles still reach the recording */
+var lastTick=0;
+function loop(){ tick(); requestAnimationFrame(loop); }
+function tick(){
+  lastTick=performance.now();
   if(playing){ t=t0+(performance.now()-wall0)/1000*(exporting?1:prevRate); var tot=exporting&&exporting.to!=null?exporting.to:total(); if(t>=tot){ if(loopOn&&!exporting&&tot>0){ t=0; t0=0; wall0=performance.now(); } else { t=tot; pause(); if(exporting) finishExport(); } } syncMedia(t,playing); }
   else if(!exporting){ /* keep stills in step while scrubbing */ }
   if(master&&(proj.fin>0||proj.fout>0)) master.gain.value=projFade(t); else if(master&&master.gain.value!==1) master.gain.value=1;
   render(t); updateHead(); meterTick();
-  requestAnimationFrame(loop);
 }
 
 /* ---------- rendering ---------- */
@@ -869,8 +873,15 @@ function startExport(){
   rec.onstop=function(){ var ex=exporting; exporting=null; sizeCanvas(); setMonitor(ex.prevMon); $('exGo').disabled=false; $('exCancel').textContent='닫기'; if(ex.canceled){ return; } var blob=new Blob(ex.chunks,{type:ex.mime}), ext=ex.ao?(/mp4/.test(ex.mime)?'m4a':'webm'):(/mp4/.test(ex.mime)?'mp4':'webm'); dl((proj.name||'video')+'.'+ext,blob); $('exMsg').textContent='완성! '+ext+' 파일을 받았어요 ('+(blob.size/1048576).toFixed(1)+'MB)'; $('exBar').style.width='100%'; $('exGo').textContent='다시 만들기'; };
   $('exGo').disabled=true; $('exCancel').textContent='중단'; $('exMsg').textContent='녹화 중…'; rec.start(500); t=RG[0]; syncMedia(t,false);
   setTimeout(function(){ play(); },300);
-  var tot=RG[1]-RG[0], iv=setInterval(function(){ if(!exporting){ clearInterval(iv); return; } $('exBar').style.width=Math.min(99,(t-RG[0])/tot*100)+'%'; $('exMsg').textContent='녹화 중… '+tcs(Math.max(0,t-RG[0]))+' / '+tcs(tot); },200);
+  var tk=setInterval(function(){ if(!exporting){ clearInterval(tk); return; } if(playing&&!exporting.held&&performance.now()-lastTick>1000/fps*1.5) tick(); },Math.max(10,Math.floor(1000/fps)));
+  var tot=RG[1]-RG[0], iv=setInterval(function(){ if(!exporting){ clearInterval(iv); return; } if(exporting.held) return; $('exBar').style.width=Math.min(99,(t-RG[0])/tot*100)+'%'; $('exMsg').textContent='녹화 중… '+tcs(Math.max(0,t-RG[0]))+' / '+tcs(tot); },200);
 }
+/* the tab was hidden while recording (another tab, an app switch, the screen turned off): browsers stop drawing then, so the video
+   would freeze on one subtitle. Hold the recording and the timeline, and carry on from the same spot when the page is back */
+document.addEventListener('visibilitychange',function(){ var ex=exporting; if(!ex||ex.ao||ex.rec.state==='inactive') return;
+  if(document.hidden){ if(!playing) return; ex.held=true; try{ ex.rec.pause(); }catch(e){} playing=false; Object.keys(elems).forEach(function(id){ try{ elems[id].pause(); }catch(e){} });
+    $('exMsg').textContent='탭이 가려져서 녹화를 잠깐 멈췄어요. 이 탭으로 돌아오면 이어서 녹화해요'; }
+  else if(ex.held){ ex.held=false; syncMedia(t,false); setTimeout(function(){ if(exporting!==ex) return; try{ ex.rec.resume(); }catch(e){} playing=true; t0=t; wall0=performance.now(); },200); } });
 function finishExport(){ var ex=exporting; if(!ex||ex.rec.state==='inactive') return; setTimeout(function(){ try{ ex.rec.stop(); }catch(e){} },400); }
 function abortExport(){ var ex=exporting; if(!ex) return; ex.canceled=true; pause(); try{ ex.rec.stop(); }catch(e){} }
 
@@ -901,4 +912,7 @@ window.addEventListener('beforeunload',function(){ if(!window.__ffSwitching) per
   restoreMedia().then(function(){ Object.keys(media).forEach(function(k){ ensurePeaks(media[k]); }); drawTl(); drawBin(); requestAnimationFrame(loop); });
   window.FVIDEO={eqs:function(){ return eqs; },audio:function(){ return {actx:actx,master:master}; },proj:proj,media:media,addFiles:addFiles,addClipFromMedia:addClipFromMedia,render:render,seek:seek,split:split,sceneCut:sceneCut,ensureStrip:ensureStrip,bbs:bbs,stabilize:stabilize,stabAt:stabAt,fxState:function(){ return fxs; },audio:function(){ return {actx:actx,master:master}; },tfAt:tfAt,silenceCut:silenceCut,selClick:selClick,getMsel:function(){ return msel; },wantAt:wantAt,lzwGif:lzwGif,volAt:volAt,zoomTo:zoomTo,pxsNow:function(){ return pxs; },duckK:duckK,parseSubFile:parseSubFile,exportSubs:exportSubs,get t(){ return t; }};
 })();
+/* start hint (empty project: no files, no clips) */
+window.addEventListener('load',function(){ if(window.FFStartHint) FFStartHint({id:'video',isEmpty:function(){ return !proj.clips.length&&!proj.media.length; },
+  buttons:[['영상·사진·소리 넣기',function(){ $('bAdd').click(); },['Add video, photos or sound','Añadir vídeo, fotos o sonido','Ajouter une vidéo, des photos ou du son','Video, Fotos oder Ton hinzufügen','動画・写真・音を入れる','添加视频、照片或声音','Adicionar vídeo, fotos ou som','Добавить видео, фото или звук','Video, fotoğraf veya ses ekle','Add video, photos or sound','영상·사진·소리 넣기','Aggiungi video, foto o audio','Dodaj wideo, zdjęcia lub dźwięk','أضف فيديو أو صورًا أو صوتًا']],['글자·제목 넣기',function(){ var b=document.querySelector('#ptabs button[data-p="ins"]'); if(b) b.click(); },['Add text or a title','Añadir texto o un título','Ajouter du texte ou un titre','Text oder Titel hinzufügen','文字・タイトルを入れる','添加文字或标题','Adicionar texto ou um título','Добавить текст или заголовок','Yazı veya başlık ekle','Add text or a title','글자·제목 넣기','Aggiungi testo o un titolo','Dodaj tekst lub tytuł','أضف نصًا أو عنوانًا']]]}); });
 })();

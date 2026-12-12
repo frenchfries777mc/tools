@@ -9,9 +9,9 @@
   if(window.FFFile) return;
   var T=function(s){ return window.FFT&&FFT.T?FFT.T(s):s; };
   if(window.FFT&&FFT.add) FFT.add({
-    "파일":["File"],"내 파일":["My files"],"＋ 새로 만들기":["＋ New"],"가져오기 · 내보내기":["Import · Export"],
-    "아직 아무것도 없어요":["Nothing here yet"],"이름 바꾸기":["Rename"],"복사해서 하나 더":["Duplicate"],"지우기":["Delete"],
-    "저장":["Save"],"취소":["Cancel"],"닫기":["Close"],"이름 없음":["Untitled"],"복사본":["copy"],"방금":["just now"]
+    "파일":["File"],"내 파일":["My files"],"＋ 새로 만들기":["＋ New"],"가져오기 · 내보내기":["Import · Export", "Importar · Exportar", "Importer · Exporter", "Importieren · Exportieren", "インポート · エクスポート", "导入 · 导出", "Importar · Exportar", "Импорт · Экспорт", "İçe aktar · Dışa aktar", "Import · Export", "가져오기 · 내보내기", "Importa · Esporta", "Importuj · Eksportuj", "استيراد · تصدير"],
+    "아직 아무것도 없어요":["Nothing here yet", "Aún no hay nada", "Rien pour l'instant", "Noch nichts hier", "まだ何もありません", "这里还什么都没有", "Nada aqui ainda", "Пока ничего нет", "Henüz hiçbir şey yok", "Nothing here yet", "아직 아무것도 없어요", "Ancora niente qui", "Na razie nic tu nie ma", "لا يوجد شيء بعد"],"이름 바꾸기":["Rename"],"복사해서 하나 더":["Duplicate", "Duplicar", "Dupliquer", "Duplizieren", "複製してもう一つ", "复制一份", "Duplicar", "Дублировать", "Çoğalt", "Duplicate", "복사해서 하나 더", "Duplica", "Duplikuj", "تكرار"],"지우기":["Delete"],
+    "저장":["Save"],"취소":["Cancel"],"닫기":["Close"],"이름 없음":["Untitled"],"복사본":["copy", "copia", "copie", "Kopie", "コピー", "副本", "cópia", "копия", "kopya", "copy", "복사본", "copia", "kopia", "نسخة"],"방금":["just now", "hace un momento", "à l'instant", "gerade eben", "たった今", "刚刚", "agora mesmo", "только что", "az önce", "just now", "방금", "proprio ora", "przed chwilą", "الآن"]
   });
   var css='.ffo{position:fixed;inset:0;z-index:9000;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(0,0,0,.62)}'+
   '.ffo.open{display:flex}.ffd{background:var(--panel,var(--bg,#0f0f0f));color:var(--text,#eee);border:1px solid var(--fry,#d4af37);border-radius:16px;width:min(560px,100%);max-height:86vh;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.55);font:14px/1.45 "Noto Sans KR",system-ui,sans-serif}'+

@@ -776,4 +776,7 @@ if(window.FFCo){
     before:function(){ saveNow(); },
     mount:function(b){ var f=$('verBtn'); f.parentNode.insertBefore(b,f); } });
 }
+/* start hint (empty workspace, or the untouched starter blocks of a new project) */
+window.addEventListener('load',function(){ if(window.FFStartHint) FFStartHint({id:'blocks',isEmpty:function(){ var n=ws.getAllBlocks(false).length; return n===0||(n<=4&&!ws.getUndoStack().length); },
+  buttons:[['예제 고르기',function(){ $('exBtn').click(); },['Pick an example','Elegir un ejemplo','Choisir un exemple','Beispiel wählen','例を選ぶ','选择示例','Escolher um exemplo','Выбрать пример','Örnek seç','Pick an example','예제 고르기','Scegli un esempio','Wybierz przykład','اختر مثالًا']],['AI 도우미에게 부탁하기',function(){ $('aiBtn').click(); },['Ask the AI helper','Pedir ayuda al asistente de IA','Demander à l’assistant IA','Den KI-Helfer bitten','AIアシスタントに頼む','请 AI 助手帮忙','Pedir ao assistente de IA','Попросить помощника ИИ','Yapay zekâ yardımcısından iste','Ask the AI helper','AI 도우미에게 부탁하기','Chiedi all’assistente IA','Poproś pomocnika AI','اطلب من مساعد الذكاء الاصطناعي']]]}); });
 })();

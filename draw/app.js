@@ -1422,5 +1422,5 @@ desk.addEventListener('scroll',drawRulers); $('rh').addEventListener('pointerdow
 })();
 /* start hint (empty drawing) */
 window.addEventListener('load',function(){ if(window.FFStartHint) FFStartHint({id:'draw',isEmpty:function(){ return doc&&doc.objs&&doc.objs.length===0; },
-  buttons:[['그림 넣기',function(){ document.getElementById('imgIn').click(); },'Add a picture'],['파일 열기',function(){ document.getElementById('fileIn').click(); },'Open a file']]}); });
+  buttons:[['그림 넣기',function(){ document.getElementById('imgIn').click(); },['Add a picture','Añadir una imagen','Ajouter une image','Bild einfügen','画像を入れる','插入图片','Adicionar uma imagem','Вставить картинку','Resim ekle','Add a picture','그림 넣기','Aggiungi un’immagine','Wstaw obraz','أضف صورة']],['파일 열기',function(){ document.getElementById('fileIn').click(); },['Open a file','Abrir un archivo','Ouvrir un fichier','Datei öffnen','ファイルを開く','打开文件','Abrir um arquivo','Открыть файл','Dosya aç','Open a file','파일 열기','Apri un file','Otwórz plik','افتح ملفًا']]]}); });
 })();
