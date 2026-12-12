@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <script src="../i18n.js"></script>
-<script src="../ffile.js?v=2"></script>
+<script src="../ffile.js?v=3"></script>
 <style>
 :root{ --bg:#0e0e0e; --panel:#171717; --panel2:#121212; --line:#2e2b25; --text:#ece6d8; --dim:#a39c8c; --fry:#ffd54a; --fry2:#b8923a; --code:#0e0e0e; --py:#4b8bbe;
   --k:#ff7ab2; --s:#a5e075; --c:#6c7a92; --n:#ffb86b; --f:#6cc6ff; --b:#c99bff; }
@@ -133,6 +133,10 @@ button,input,select,textarea{font:inherit; color:inherit;}
 #toast{position:fixed; left:50%; bottom:28px; transform:translateX(-50%); background:#1d2230; color:#eef0f5; border:1px solid var(--line); padding:9px 16px; border-radius:99px; z-index:300; opacity:0; transition:opacity .2s; pointer-events:none; max-width:92vw; text-align:center;}
 #toast.on{opacity:1;}
 /* auto-complete and dictionary */
+#ctip{position:fixed; z-index:91; max-width:min(480px,92vw); background:var(--panel); border:1px solid var(--line); border-radius:10px; box-shadow:0 14px 40px rgba(0,0,0,.5); padding:6px 9px; font-size:12.5px; pointer-events:none;}
+#ctip .cti{display:flex; gap:10px; align-items:baseline; padding:2px 0;} #ctip .cti b{font:600 12.5px 'JetBrains Mono',monospace; color:var(--f); flex:0 0 auto;} #ctip .cti span{color:var(--text);}
+#ctip .ctc{margin-top:4px;} #ctip .ctc .chips{margin:0;}
+html[data-ff-theme=light] #ctip{background:#fff; box-shadow:0 16px 44px rgba(0,0,0,.16);}
 #ac{position:fixed; z-index:90; min-width:260px; max-width:min(420px,92vw); background:var(--panel); border:1px solid var(--line); border-radius:10px; box-shadow:0 14px 40px rgba(0,0,0,.5); padding:4px; font-size:13px; max-height:min(60vh,420px); overflow-y:auto;}
 #ac[hidden]{display:none;}
 .aci{display:flex; gap:10px; align-items:baseline; padding:5px 9px; border-radius:7px; cursor:pointer;}
@@ -227,7 +231,7 @@ html[data-ff-theme] #langMenu button.on{background:var(--fry)!important;color:va
     <div id="aiPane" hidden>
       <div id="aiOut" data-notr></div>
       <div class="aibtns" id="aiApplyRow" hidden><button class="tbtn pri" id="aiApply" type="button"></button><small>AI는 틀릴 수 있어요. 적용한 다음 실행해서 확인하세요.</small></div>
-      <div class="aiin"><textarea id="aiAsk" spellcheck="false" data-notr placeholder="코드에 대해 뭐든 물어봐요. 만들어 달라고도, 고쳐 달라고도, 설명해 달라고도 할 수 있어요 (Ctrl+Enter로 보내요)"></textarea><div class="aibtns"><button class="tbtn pri" id="aiSend" type="button">보내기</button><button class="tbtn stop" id="aiStop" type="button" hidden>멈추기</button></div></div>
+      <div class="aiin"><textarea id="aiAsk" spellcheck="false" data-notr placeholder="하고 싶은 걸 적어 주세요. AI가 알아서 설명하거나 고치거나 만들어요 (Ctrl+Enter로 보내요)"></textarea><div class="aibtns"><button class="tbtn pri" id="aiSend" type="button">보내기</button><button class="tbtn stop" id="aiStop" type="button" hidden>멈추기</button></div></div>
     </div>
   </section>
 </div>
@@ -257,21 +261,21 @@ html[data-ff-theme] #langMenu button.on{background:var(--fry)!important;color:va
 <div id="toast" role="status"></div>
 <script src="../ai.js?v=ai39.l27"></script>
 <script src="../ai-prompts.js"></script>
-<script src="../ai-cloud.js?v=2"></script>
+<script src="../ai-cloud.js?v=3"></script>
 <script src="../versions.js?v=1"></script>
 <script src="../usage.js?v=5"></script>
 <script src="../undotoast.js"></script>
-<script src="strings.js?v=p7"></script>
+<script src="strings.js?v=p8"></script>
 <script src="examples.js?v=p3"></script>
 <script src="dict.js?v=p3"></script>
 <script src="bs-items.js?v=3"></script>
-<script src="langs.js?v=p77"></script>
+<script src="langs.js?v=p78"></script>
 <script src="../peer-room.js?v=1"></script>
 <script src="../ffco-strings.js?v=1"></script>
 <script src="../ffco.js?v=1"></script>
-<script src="app.js?v=p44"></script>
+<script src="app.js?v=p45"></script>
 <script src="../pwa.js" defer></script>
 <script src="../ping.js?v=20261212a" defer></script>
-<script src="../ff-polish.js?v=2" defer></script>
+<script src="../ff-polish.js?v=3" defer></script>
 </body>
 </html>

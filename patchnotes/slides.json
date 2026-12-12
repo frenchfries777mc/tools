@@ -3,6 +3,100 @@
  "name": "Fry Slides",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v42",
+   "title": "빈 화면 시작 안내",
+   "items": [
+    "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Start hint on an empty screen",
+     "items": [
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "es": {
+     "title": "Ayuda para empezar con la pantalla vacía",
+     "items": [
+      "Al abrirlo por primera vez, una ayuda «¿Primera vez?» abajo te deja elegir cómo empezar. Desaparece cuando creas algo y ✕ la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Aide au démarrage sur un écran vide",
+     "items": [
+      "À la première ouverture, une aide « Première fois ? » en bas te propose comment commencer. Elle disparaît dès que tu crées quelque chose, et ✕ la masque pour de bon"
+     ]
+    },
+    "de": {
+     "title": "Starthinweis bei leerem Bildschirm",
+     "items": [
+      "Beim ersten Öffnen zeigt unten ein Hinweis „Zum ersten Mal hier?“ Wege zum Start. Er verschwindet, sobald du etwas machst, und ✕ blendet ihn dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "空の画面のはじめ方ガイド",
+     "items": [
+      "はじめて開くと下に「初めてですか？」の案内が出て、始め方をすぐ選べます。何か作ると消え、✕ を押すともう出ません"
+     ]
+    },
+    "zh": {
+     "title": "空白画面的开始提示",
+     "items": [
+      "第一次打开时，下方会出现“第一次用？”提示，可以马上选择开始方式。做出内容后提示会消失，按 ✕ 就不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dica para começar com a tela vazia",
+     "items": [
+      "Ao abrir pela primeira vez, uma dica \"Primeira vez?\" embaixo deixa você escolher como começar. Ela some quando você cria algo, e ✕ a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка для начала на пустом экране",
+     "items": [
+      "При первом открытии внизу появляется подсказка «Впервые здесь?» с вариантами начала. Она исчезает, когда вы что-то создаёте, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Boş ekranda başlangıç ipucu",
+     "items": [
+      "İlk açtığında altta \"İlk kez mi?\" ipucu çıkar ve nasıl başlayacağını hemen seçebilirsin. Bir şey yapınca kaybolur, ✕ ile bir daha görünmez"
+     ]
+    },
+    "nw": {
+     "title": "Start hint on an empty screen",
+     "items": [
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "빈 화면 시작 안내",
+     "items": [
+      "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+     ]
+    },
+    "it": {
+     "title": "Suggerimento per iniziare a schermo vuoto",
+     "items": [
+      "Alla prima apertura, in basso compare il suggerimento «Prima volta?» per scegliere come iniziare. Sparisce quando crei qualcosa e ✕ lo nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedź na start przy pustym ekranie",
+     "items": [
+      "Przy pierwszym otwarciu na dole pojawia się podpowiedź „Pierwszy raz?”, żeby od razu wybrać sposób rozpoczęcia. Znika, gdy coś stworzysz, a ✕ ukrywa ją na stałe"
+     ]
+    },
+    "ar": {
+     "title": "تلميح البدء على شاشة فارغة",
+     "items": [
+      "عند الفتح لأول مرة يظهر في الأسفل تلميح «أول مرة؟» لتختار طريقة البدء مباشرة. يختفي عندما تصنع شيئًا، وزر ✕ يخفيه نهائيًا"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v41",
    "title": "편하게 쓰도록 다듬기",
@@ -16,6 +110,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, ahora puedes desplazarla de lado con la rueda del ratón sobre ella",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils est plus large que l'écran, la molette de la souris au-dessus la fait défiler latéralement",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad über ihr sie jetzt seitlich",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in allen Werkzeugen gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横に動かせます",
+      "言語選択欄を小さくし、上部バーの高さをツールごとにそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验优化",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可左右移动",
+      "缩小了语言选择框，并统一了各工具顶部栏的高度"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "A caixa de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçme kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre di lato",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in tutti gli strumenti"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، يمكنك الآن تمريره جانبيًا بعجلة الفأرة فوقه",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -35,6 +220,97 @@
       "Fry Slides now has its own orange accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "El color de acento de Fry Slides ahora es naranja, así cada herramienta se distingue de un vistazo",
+      "Los bordes dorados de todos los botones y campos ahora son gris claro. El color queda solo en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "La couleur d'accent de Fry Slides est désormais l'orange, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur ne reste que sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Eigene Farbe pro Werkzeug und dezentere Rahmen",
+     "items": [
+      "Fry Slides hat jetzt die eigene Akzentfarbe Orange, so ist jedes Werkzeug auf einen Blick zu erkennen",
+      "Die goldenen Rahmen aller Schaltflächen und Felder sind jetzt hellgrau. Farbe bleibt nur beim ausgewählten Tab und wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Slides のテーマカラーがオレンジになりました。ツールごとに色が違うので、どのツールかひと目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。選択中のタブや保存・実行などの重要なボタンにだけ色が残ります"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更简洁",
+     "items": [
+      "Fry Slides 的主题色改为橙色。每个工具颜色不同，一眼就能看出是哪个工具",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页和保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "A cor de destaque do Fry Slides agora é laranja, para reconhecer cada ferramenta num relance",
+      "As bordas douradas de todos os botões e campos agora são cinza-claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Slides теперь свой акцентный цвет — оранжевый, поэтому инструменты легко различать с первого взгляда",
+      "Золотые рамки всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araç başına renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Slides artık kendi vurgu rengine sahip: turuncu. Her aracın rengi farklı olduğundan hangi araç olduğu bir bakışta anlaşılır",
+      "Tüm düğme ve kutulardaki altın kenarlıklar açık griye döndü. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalır"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Il colore di accento di Fry Slides ora è l'arancione, così ogni strumento si riconosce a colpo d'occhio",
+      "I bordi dorati di tutti i pulsanti e i campi ora sono grigio chiaro. Il colore resta solo sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Własny kolor narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Slides ma teraz własny kolor akcentu: pomarańczowy, więc każde narzędzie rozpoznasz na pierwszy rzut oka",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح اللون المميز لـ Fry Slides هو البرتقالي، فيسهل التعرّف على كل أداة من النظرة الأولى",
+      "أصبحت الحدود الذهبية لكل الأزرار والحقول رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Slides now has its own orange accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Slides의 대표 색이 주황으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -50,6 +326,84 @@
      "title": "Screen size check",
      "items": [
       "Fixed tab label wrapping on narrow screens and a slimmer top bar on short screens"
+     ]
+    },
+    "es": {
+     "title": "Revisión de tamaños de pantalla",
+     "items": [
+      "Se corrigió el salto de línea de las pestañas en pantallas estrechas y la barra superior en pantalla horizontal"
+     ]
+    },
+    "fr": {
+     "title": "Vérification des tailles d'écran",
+     "items": [
+      "Correction du retour à la ligne des onglets sur écran étroit et de la barre du haut en mode paysage"
+     ]
+    },
+    "de": {
+     "title": "Bildschirmgrößen geprüft",
+     "items": [
+      "Umbruch der Tab-Beschriftungen auf schmalen Bildschirmen und die obere Leiste im Querformat korrigiert"
+     ]
+    },
+    "ja": {
+     "title": "画面サイズの点検",
+     "items": [
+      "狭い画面でタブの文字が折り返す問題と、横画面の上部バーを修正しました"
+     ]
+    },
+    "zh": {
+     "title": "屏幕尺寸检查",
+     "items": [
+      "修复了窄屏上标签文字换行的问题以及横屏时的顶部栏"
+     ]
+    },
+    "pt": {
+     "title": "Verificação de tamanhos de tela",
+     "items": [
+      "Corrigida a quebra de linha das abas em telas estreitas e a barra superior na tela deitada"
+     ]
+    },
+    "ru": {
+     "title": "Проверка размеров экрана",
+     "items": [
+      "Исправлен перенос подписей вкладок на узких экранах и верхняя панель в горизонтальной ориентации"
+     ]
+    },
+    "tr": {
+     "title": "Ekran boyutu kontrolü",
+     "items": [
+      "Dar ekranlarda sekme yazılarının satır kayması ve yatay ekrandaki üst çubuk düzeltildi"
+     ]
+    },
+    "it": {
+     "title": "Controllo delle dimensioni dello schermo",
+     "items": [
+      "Corretto l'a capo delle etichette delle schede su schermi stretti e la barra superiore in orizzontale"
+     ]
+    },
+    "pl": {
+     "title": "Sprawdzenie rozmiarów ekranu",
+     "items": [
+      "Poprawiono zawijanie napisów kart na wąskich ekranach i górny pasek w orientacji poziomej"
+     ]
+    },
+    "ar": {
+     "title": "فحص أحجام الشاشة",
+     "items": [
+      "أُصلح التفاف نصوص التبويبات على الشاشات الضيقة والشريط العلوي في الوضع الأفقي"
+     ]
+    },
+    "nw": {
+     "title": "Screen size check",
+     "items": [
+      "Fixed tab label wrapping on narrow screens and a slimmer top bar on short screens"
+     ]
+    },
+    "gk": {
+     "title": "화면 크기 점검",
+     "items": [
+      "좁은 화면 탭 글자 줄바꿈과 가로 화면 위쪽 바를 고쳤어요"
      ]
     }
    }
@@ -70,6 +424,110 @@
       "While co-editing live, the number of people and their names are shown at the top (each person has a colour)",
       "The mouse pointers of other people looking at the same slide appear in their colour with a name tag. Your own pointer is not drawn",
       "The top row wraps onto a second line when it is narrow"
+     ]
+    },
+    "es": {
+     "title": "Ver quién está y sus punteros en la coedición en vivo",
+     "items": [
+      "Durante la coedición en vivo, arriba se ve el número de personas y sus nombres (cada persona tiene un color)",
+      "Los punteros del ratón de quienes miran la misma diapositiva aparecen con su color y una etiqueta con su nombre. Tu propio puntero no se dibuja",
+      "Si la fila superior es estrecha, pasa a dos líneas"
+     ]
+    },
+    "fr": {
+     "title": "Voir qui est connecté et les pointeurs en coédition en direct",
+     "items": [
+      "Pendant la coédition en direct, le nombre de personnes et leurs noms s'affichent en haut (chaque personne a sa couleur)",
+      "Les pointeurs de souris des personnes qui regardent la même diapositive apparaissent avec leur couleur et une étiquette à leur nom. Votre propre pointeur n'est pas dessiné",
+      "La rangée du haut passe sur deux lignes quand elle est étroite"
+     ]
+    },
+    "de": {
+     "title": "Bei der Live-Bearbeitung sehen, wer da ist, samt Mauszeigern",
+     "items": [
+      "Bei der gemeinsamen Live-Bearbeitung werden oben die Anzahl der Personen und ihre Namen angezeigt (jede Person hat eine Farbe)",
+      "Die Mauszeiger anderer, die dieselbe Folie ansehen, erscheinen in ihrer Farbe mit Namensschild. Der eigene Zeiger wird nicht gezeichnet",
+      "Ist die obere Zeile zu schmal, bricht sie in zwei Zeilen um"
+     ]
+    },
+    "ja": {
+     "title": "リアルタイム共同編集で参加者とマウスポインターを表示",
+     "items": [
+      "リアルタイム共同編集中は、上部に参加者の人数と名前が表示されます (人ごとに色が違います)",
+      "同じスライドを見ているほかの人のマウスポインターが、その人の色と名札付きで表示されます。自分のポインターは描きません",
+      "上部の行が狭いときは 2 行に折り返します"
+     ]
+    },
+    "zh": {
+     "title": "实时协同编辑时显示在线成员和鼠标指针",
+     "items": [
+      "实时协同编辑时，顶部会显示在线人数和名字（每个人颜色不同）",
+      "正在看同一张幻灯片的其他人的鼠标指针会以各自的颜色和名字标签显示。自己的指针不会另外绘制",
+      "顶部一行空间不够时会换成两行"
+     ]
+    },
+    "pt": {
+     "title": "Ver quem está e os ponteiros na coedição ao vivo",
+     "items": [
+      "Durante a coedição ao vivo, o número de pessoas e seus nomes aparecem no topo (cada pessoa tem uma cor)",
+      "Os ponteiros do mouse de quem está vendo o mesmo slide aparecem com a cor e uma etiqueta com o nome. Seu próprio ponteiro não é desenhado",
+      "A fileira superior passa para duas linhas quando fica estreita"
+     ]
+    },
+    "ru": {
+     "title": "Видно, кто подключён, и их указатели при совместной правке в реальном времени",
+     "items": [
+      "При совместной правке в реальном времени вверху показываются число участников и их имена (у каждого свой цвет)",
+      "Указатели мыши других людей, смотрящих тот же слайд, видны в их цвете с табличкой имени. Ваш собственный указатель не рисуется",
+      "Если верхний ряд узкий, он переносится на вторую строку"
+     ]
+    },
+    "tr": {
+     "title": "Canlı ortak düzenlemede bağlı kişileri ve fare imleçlerini gösterme",
+     "items": [
+      "Canlı ortak düzenleme sırasında üstte kişi sayısı ve adları görünür (her kişinin bir rengi vardır)",
+      "Aynı slayta bakan diğer kişilerin fare imleçleri kendi renkleri ve ad etiketiyle görünür. Kendi imleciniz ayrıca çizilmez",
+      "Üst satır dar olduğunda iki satıra iner"
+     ]
+    },
+    "it": {
+     "title": "Vedere chi è connesso e i puntatori nella modifica condivisa in tempo reale",
+     "items": [
+      "Durante la modifica condivisa in tempo reale, in alto compaiono il numero di persone e i loro nomi (ogni persona ha un colore)",
+      "I puntatori del mouse di chi guarda la stessa diapositiva appaiono con il loro colore e un'etichetta con il nome. Il tuo puntatore non viene disegnato",
+      "La riga in alto va su due righe quando è stretta"
+     ]
+    },
+    "pl": {
+     "title": "Widać, kto jest online, i kursory przy współedycji na żywo",
+     "items": [
+      "Podczas współedycji na żywo u góry widać liczbę osób i ich imiona (każda osoba ma swój kolor)",
+      "Kursory myszy innych osób oglądających ten sam slajd pojawiają się w ich kolorze z etykietą z imieniem. Twój własny kursor nie jest rysowany",
+      "Gdy górny rząd jest wąski, zawija się do dwóch linii"
+     ]
+    },
+    "ar": {
+     "title": "إظهار المتصلين ومؤشرات الفأرة في التحرير المشترك المباشر",
+     "items": [
+      "أثناء التحرير المشترك المباشر يظهر في الأعلى عدد المتصلين وأسماؤهم (لكل شخص لون مختلف)",
+      "تظهر مؤشرات فأرة الآخرين الذين يشاهدون الشريحة نفسها بلونهم مع بطاقة باسمهم. لا يُرسم مؤشرك أنت",
+      "ينزل الصف العلوي إلى سطرين عندما يضيق"
+     ]
+    },
+    "nw": {
+     "title": "Show who is in and their mouse pointers in live co-editing",
+     "items": [
+      "While co-editing live, the number of people and their names are shown at the top (each person has a colour)",
+      "The mouse pointers of other people looking at the same slide appear in their colour with a name tag. Your own pointer is not drawn",
+      "The top row wraps onto a second line when it is narrow"
+     ]
+    },
+    "gk": {
+     "title": "실시간 함께 편집에서 접속자와 마우스 포인터 보이기",
+     "items": [
+      "실시간 함께 편집 중에는 위쪽에 접속자 수와 이름이 보여요 (사람마다 색이 달라요)",
+      "같은 슬라이드를 보고 있는 다른 사람의 마우스 포인터가 그 사람 색과 이름표로 보여요. 내 포인터는 따로 그리지 않아요",
+      "위쪽 줄이 좁으면 두 줄로 내려와요"
      ]
     }
    }

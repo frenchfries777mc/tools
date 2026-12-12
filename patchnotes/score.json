@@ -3,6 +3,100 @@
  "name": "Fry Score",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v42",
+   "title": "빈 화면 시작 안내",
+   "items": [
+    "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Start hint on an empty screen",
+     "items": [
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "es": {
+     "title": "Ayuda para empezar con la pantalla vacía",
+     "items": [
+      "Al abrirlo por primera vez, una ayuda «¿Primera vez?» abajo te deja elegir cómo empezar. Desaparece cuando creas algo y ✕ la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Aide au démarrage sur un écran vide",
+     "items": [
+      "À la première ouverture, une aide « Première fois ? » en bas te propose comment commencer. Elle disparaît dès que tu crées quelque chose, et ✕ la masque pour de bon"
+     ]
+    },
+    "de": {
+     "title": "Starthinweis bei leerem Bildschirm",
+     "items": [
+      "Beim ersten Öffnen zeigt unten ein Hinweis „Zum ersten Mal hier?“ Wege zum Start. Er verschwindet, sobald du etwas machst, und ✕ blendet ihn dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "空の画面のはじめ方ガイド",
+     "items": [
+      "はじめて開くと下に「初めてですか？」の案内が出て、始め方をすぐ選べます。何か作ると消え、✕ を押すともう出ません"
+     ]
+    },
+    "zh": {
+     "title": "空白画面的开始提示",
+     "items": [
+      "第一次打开时，下方会出现“第一次用？”提示，可以马上选择开始方式。做出内容后提示会消失，按 ✕ 就不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dica para começar com a tela vazia",
+     "items": [
+      "Ao abrir pela primeira vez, uma dica \"Primeira vez?\" embaixo deixa você escolher como começar. Ela some quando você cria algo, e ✕ a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка для начала на пустом экране",
+     "items": [
+      "При первом открытии внизу появляется подсказка «Впервые здесь?» с вариантами начала. Она исчезает, когда вы что-то создаёте, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Boş ekranda başlangıç ipucu",
+     "items": [
+      "İlk açtığında altta \"İlk kez mi?\" ipucu çıkar ve nasıl başlayacağını hemen seçebilirsin. Bir şey yapınca kaybolur, ✕ ile bir daha görünmez"
+     ]
+    },
+    "nw": {
+     "title": "Start hint on an empty screen",
+     "items": [
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "빈 화면 시작 안내",
+     "items": [
+      "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+     ]
+    },
+    "it": {
+     "title": "Suggerimento per iniziare a schermo vuoto",
+     "items": [
+      "Alla prima apertura, in basso compare il suggerimento «Prima volta?» per scegliere come iniziare. Sparisce quando crei qualcosa e ✕ lo nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedź na start przy pustym ekranie",
+     "items": [
+      "Przy pierwszym otwarciu na dole pojawia się podpowiedź „Pierwszy raz?”, żeby od razu wybrać sposób rozpoczęcia. Znika, gdy coś stworzysz, a ✕ ukrywa ją na stałe"
+     ]
+    },
+    "ar": {
+     "title": "تلميح البدء على شاشة فارغة",
+     "items": [
+      "عند الفتح لأول مرة يظهر في الأسفل تلميح «أول مرة؟» لتختار طريقة البدء مباشرة. يختفي عندما تصنع شيئًا، وزر ✕ يخفيه نهائيًا"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v41",
    "title": "편하게 쓰도록 다듬기",
@@ -16,6 +110,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, ahora puedes desplazarla de lado con la rueda del ratón sobre ella",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils est plus large que l'écran, la molette de la souris au-dessus la fait défiler latéralement",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad über ihr sie jetzt seitlich",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in allen Werkzeugen gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横に動かせます",
+      "言語選択欄を小さくし、上部バーの高さをツールごとにそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验优化",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可左右移动",
+      "缩小了语言选择框，并统一了各工具顶部栏的高度"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "A caixa de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçme kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre di lato",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in tutti gli strumenti"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، يمكنك الآن تمريره جانبيًا بعجلة الفأرة فوقه",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -35,6 +220,97 @@
       "Fry Score now has its own violet accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "El color de acento de Fry Score ahora es violeta, así cada herramienta se distingue de un vistazo",
+      "Los bordes dorados de todos los botones y campos ahora son gris claro. El color queda solo en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "La couleur d'accent de Fry Score est désormais le violet, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur ne reste que sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Eigene Farbe pro Werkzeug und dezentere Rahmen",
+     "items": [
+      "Fry Score hat jetzt die eigene Akzentfarbe Violett, so ist jedes Werkzeug auf einen Blick zu erkennen",
+      "Die goldenen Rahmen aller Schaltflächen und Felder sind jetzt hellgrau. Farbe bleibt nur beim ausgewählten Tab und wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Score のテーマカラーが紫になりました。ツールごとに色が違うので、どのツールかひと目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。選択中のタブや保存・実行などの重要なボタンにだけ色が残ります"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更简洁",
+     "items": [
+      "Fry Score 的主题色改为紫色。每个工具颜色不同，一眼就能看出是哪个工具",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页和保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "A cor de destaque do Fry Score agora é violeta, para reconhecer cada ferramenta num relance",
+      "As bordas douradas de todos os botões e campos agora são cinza-claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Score теперь свой акцентный цвет — фиолетовый, поэтому инструменты легко различать с первого взгляда",
+      "Золотые рамки всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araç başına renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Score artık kendi vurgu rengine sahip: mor. Her aracın rengi farklı olduğundan hangi araç olduğu bir bakışta anlaşılır",
+      "Tüm düğme ve kutulardaki altın kenarlıklar açık griye döndü. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalır"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Il colore di accento di Fry Score ora è il viola, così ogni strumento si riconosce a colpo d'occhio",
+      "I bordi dorati di tutti i pulsanti e i campi ora sono grigio chiaro. Il colore resta solo sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Własny kolor narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Score ma teraz własny kolor akcentu: fioletowy, więc każde narzędzie rozpoznasz na pierwszy rzut oka",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح اللون المميز لـ Fry Score هو البنفسجي، فيسهل التعرّف على كل أداة من النظرة الأولى",
+      "أصبحت الحدود الذهبية لكل الأزرار والحقول رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Score now has its own violet accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Score의 대표 색이 보라으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -50,6 +326,84 @@
      "title": "Sideways phone layout",
      "items": [
       "On a phone held sideways the score area is bigger (the panel moves to the right) and the top bar is slimmer"
+     ]
+    },
+    "es": {
+     "title": "Diseño en pantalla horizontal",
+     "items": [
+      "Con el teléfono en horizontal, el área de la partitura ya no queda demasiado pequeña (el panel de propiedades pasa a la derecha). La barra superior también es más delgada"
+     ]
+    },
+    "fr": {
+     "title": "Disposition en mode paysage",
+     "items": [
+      "Avec le téléphone à l'horizontale, la zone de partition n'est plus trop petite (le panneau des propriétés passe à droite). La barre du haut est aussi plus fine"
+     ]
+    },
+    "de": {
+     "title": "Layout im Querformat",
+     "items": [
+      "Bei quer gehaltenem Handy ist der Notenbereich nicht mehr zu klein (das Eigenschaftenfeld wandert nach rechts). Auch die obere Leiste ist schmaler"
+     ]
+    },
+    "ja": {
+     "title": "横画面の配置",
+     "items": [
+      "スマホを横向きにすると楽譜エリアが小さすぎた問題を修正しました (プロパティ欄が右側に移ります)。上部バーも薄くなりました"
+     ]
+    },
+    "zh": {
+     "title": "横屏布局",
+     "items": [
+      "修复了手机横屏时乐谱区域太小的问题（属性面板移到右侧）。顶部栏也更窄了"
+     ]
+    },
+    "pt": {
+     "title": "Layout com a tela deitada",
+     "items": [
+      "Com o celular na horizontal, a área da partitura não fica mais pequena demais (o painel de propriedades vai para a direita). A barra superior também ficou mais fina"
+     ]
+    },
+    "ru": {
+     "title": "Горизонтальная раскладка",
+     "items": [
+      "Если повернуть телефон горизонтально, область нот больше не слишком маленькая (панель свойств переходит вправо). Верхняя панель тоже стала тоньше"
+     ]
+    },
+    "tr": {
+     "title": "Yatay ekran düzeni",
+     "items": [
+      "Telefon yatay tutulduğunda nota alanının çok küçük kalması düzeltildi (özellik paneli sağa geçer). Üst çubuk da daha ince"
+     ]
+    },
+    "it": {
+     "title": "Layout in orizzontale",
+     "items": [
+      "Con il telefono in orizzontale l'area della partitura non è più troppo piccola (il pannello delle proprietà va a destra). Anche la barra superiore è più sottile"
+     ]
+    },
+    "pl": {
+     "title": "Układ w poziomie",
+     "items": [
+      "Po obróceniu telefonu poziomo obszar nut nie jest już za mały (panel właściwości przechodzi na prawo). Górny pasek jest też cieńszy"
+     ]
+    },
+    "ar": {
+     "title": "تخطيط الشاشة الأفقية",
+     "items": [
+      "أُصلحت مشكلة صِغر مساحة النوتة عند تدوير الهاتف أفقيًا (تنتقل لوحة الخصائص إلى اليمين). وأصبح الشريط العلوي أنحف أيضًا"
+     ]
+    },
+    "nw": {
+     "title": "Sideways phone layout",
+     "items": [
+      "On a phone held sideways the score area is bigger (the panel moves to the right) and the top bar is slimmer"
+     ]
+    },
+    "gk": {
+     "title": "가로 화면 배치",
+     "items": [
+      "휴대폰을 가로로 눕히면 악보 영역이 너무 작던 것을 고쳤어요 (속성 칸이 오른쪽으로 가요). 위쪽 바도 더 얇아요"
      ]
     }
    }
@@ -69,6 +423,97 @@
       "The help text, item names, numbers and check-box labels in the right panel are bigger and clearer",
       "On narrow screens, button labels such as 'Add a bar at the end', 'Band (melody, bass, drums)' and 'Keep this score now' that broke into two lines, and the 'Listen to this part only' label, now stay on one line"
      ]
+    },
+    "es": {
+     "title": "Texto más legible y líneas que se partían en pantallas estrechas",
+     "items": [
+      "El texto de ayuda, los nombres de elementos, los números y las etiquetas de casillas del panel derecho son más grandes y nítidos",
+      "En pantallas estrechas, botones como 'Añadir un compás al final', 'Banda (melodía, bajo, batería)' y 'Guardar esta partitura ahora', y la etiqueta 'Escuchar solo esta parte', que se partían en dos líneas, ahora caben en una"
+     ]
+    },
+    "fr": {
+     "title": "Texte plus lisible, lignes coupées corrigées sur écran étroit",
+     "items": [
+      "Le texte d'aide, les noms des éléments, les nombres et les libellés des cases du panneau de droite sont plus grands et plus nets",
+      "Sur écran étroit, les boutons « Ajouter une mesure à la fin », « Groupe (mélodie, basse, batterie) » et « Conserver cette partition », ainsi que « Écouter cette partie seule », qui passaient sur deux lignes, tiennent désormais sur une seule"
+     ]
+    },
+    "de": {
+     "title": "Besser lesbarer Text, Umbrüche auf schmalen Bildschirmen behoben",
+     "items": [
+      "Hilfetexte, Elementnamen, Zahlen und Kontrollkästchen-Beschriftungen im rechten Feld sind größer und deutlicher",
+      "Auf schmalen Bildschirmen brachen Beschriftungen wie 'Takt am Ende hinzufügen', 'Band (Melodie, Bass, Schlagzeug)', 'Diese Partitur jetzt sichern' und 'Nur diese Stimme anhören' in zwei Zeilen um; jetzt bleiben sie einzeilig"
+     ]
+    },
+    "ja": {
+     "title": "文字を読みやすく、狭い画面で改行されていた箇所を修正",
+     "items": [
+      "右側の欄の説明文、項目名、数字、チェックボックスの文字を大きく、くっきりさせました",
+      "狭い画面で「最後に小節を追加」「バンド (メロディ・ベース・ドラム)」「今の楽譜を保管」などのボタンや「このパートだけ聴く」が 2 行に折り返していたのを 1 行に直しました"
+     ]
+    },
+    "zh": {
+     "title": "文字更易读，修复窄屏换行问题",
+     "items": [
+      "右侧面板的说明文字、项目名称、数字和复选框文字更大更清晰",
+      "在窄屏上，“在末尾添加小节”“乐队（旋律、贝斯、鼓）”“立即保存当前乐谱”等按钮文字以及“只听这个声部”会折成两行，现已改为一行"
+     ]
+    },
+    "pt": {
+     "title": "Texto mais legível e linhas que quebravam em telas estreitas",
+     "items": [
+      "O texto de ajuda, os nomes dos itens, os números e os rótulos das caixas de seleção no painel direito estão maiores e mais nítidos",
+      "Em telas estreitas, botões como 'Adicionar compasso no final', 'Banda (melodia, baixo, bateria)' e 'Guardar esta partitura agora', e o rótulo 'Ouvir só esta parte', que quebravam em duas linhas, agora ficam em uma"
+     ]
+    },
+    "ru": {
+     "title": "Текст читается легче, исправлены переносы на узких экранах",
+     "items": [
+      "Пояснения, названия пунктов, числа и подписи флажков в правой панели стали крупнее и чётче",
+      "На узких экранах надписи кнопок «Добавить такт в конец», «Группа (мелодия, бас, ударные)», «Сохранить эту партитуру» и «Слушать только эту партию» переносились на две строки; теперь они в одну строку"
+     ]
+    },
+    "tr": {
+     "title": "Daha okunaklı yazılar, dar ekranda kırılan satırlar düzeltildi",
+     "items": [
+      "Sağ paneldeki açıklama yazıları, öğe adları, sayılar ve onay kutusu yazıları daha büyük ve net",
+      "Dar ekranlarda 'Sona ölçü ekle', 'Grup (melodi, bas, davul)', 'Bu notayı şimdi sakla' gibi düğme yazıları ve 'Yalnızca bu partiyi dinle' iki satıra kırılıyordu; artık tek satırda"
+     ]
+    },
+    "it": {
+     "title": "Testo più leggibile, righe spezzate corrette su schermi stretti",
+     "items": [
+      "Il testo di aiuto, i nomi delle voci, i numeri e le etichette delle caselle nel pannello destro sono più grandi e nitidi",
+      "Su schermi stretti le etichette di pulsanti come 'Aggiungi una battuta alla fine', 'Band (melodia, basso, batteria)' e 'Conserva ora questa partitura', e 'Ascolta solo questa parte', andavano su due righe; ora restano su una"
+     ]
+    },
+    "pl": {
+     "title": "Czytelniejszy tekst, poprawione łamanie na wąskich ekranach",
+     "items": [
+      "Teksty pomocy, nazwy pozycji, liczby i opisy pól wyboru w prawym panelu są większe i wyraźniejsze",
+      "Na wąskich ekranach napisy przycisków „Dodaj takt na końcu”, „Zespół (melodia, bas, perkusja)”, „Zachowaj teraz ten zapis” oraz „Słuchaj tylko tej partii” łamały się na dwie linie; teraz mieszczą się w jednej"
+     ]
+    },
+    "ar": {
+     "title": "نصوص أسهل قراءة، وإصلاح الأسطر المنكسرة على الشاشات الضيقة",
+     "items": [
+      "أصبحت نصوص الشرح وأسماء العناصر والأرقام ونصوص مربعات الاختيار في اللوحة اليمنى أكبر وأوضح",
+      "على الشاشات الضيقة كانت نصوص أزرار مثل «إضافة مازورة في النهاية» و«فرقة (لحن، باص، طبول)» و«حفظ هذه النوتة الآن»، ونص «الاستماع إلى هذا الجزء فقط»، تنكسر إلى سطرين، وأصبحت الآن في سطر واحد"
+     ]
+    },
+    "nw": {
+     "title": "Easier-to-read text, fixed lines that broke on narrow screens",
+     "items": [
+      "The help text, item names, numbers and check-box labels in the right panel are bigger and clearer",
+      "On narrow screens, button labels such as 'Add a bar at the end', 'Band (melody, bass, drums)' and 'Keep this score now' that broke into two lines, and the 'Listen to this part only' label, now stay on one line"
+     ]
+    },
+    "gk": {
+     "title": "글자 더 읽기 쉽게, 좁은 화면에서 줄이 꺾이던 곳 고침",
+     "items": [
+      "오른쪽 칸의 설명 글, 항목 이름, 숫자, 체크 상자 글자를 더 크고 또렷하게 했어요",
+      "좁은 화면에서 '맨 뒤에 마디 더하기', '밴드 (멜로디·베이스·드럼)', '지금 악보 보관하기' 같은 단추 글자가 두 줄로 꺾이던 것과, '이 파트만 듣기'가 두 줄로 꺾이던 것을 한 줄로 고쳤어요"
+     ]
     }
    }
   },
@@ -84,6 +529,84 @@
      "title": "AI melody: chord progression",
      "items": [
       "AI melodies sound more musical and come with a suggested chord progression"
+     ]
+    },
+    "es": {
+     "title": "Pedir una melodía a la IA: sugerencia de acordes",
+     "items": [
+      "Las melodías de la IA suenan más musicales y vienen con una progresión de acordes que encaja"
+     ]
+    },
+    "fr": {
+     "title": "Mélodie par IA : suggestion d'accords",
+     "items": [
+      "Les mélodies de l'IA sont plus musicales et s'accompagnent d'une grille d'accords adaptée"
+     ]
+    },
+    "de": {
+     "title": "KI-Melodie: Akkordfolge-Vorschlag",
+     "items": [
+      "KI-Melodien klingen musikalischer und kommen mit einer passenden Akkordfolge"
+     ]
+    },
+    "ja": {
+     "title": "AI にメロディを頼む: コード進行の提案",
+     "items": [
+      "AI のメロディがより音楽的になり、合うコード進行も教えてくれます"
+     ]
+    },
+    "zh": {
+     "title": "请 AI 写旋律：推荐和弦进行",
+     "items": [
+      "AI 写出的旋律更有音乐感，还会推荐相配的和弦进行"
+     ]
+    },
+    "pt": {
+     "title": "Pedir melodia à IA: sugestão de acordes",
+     "items": [
+      "As melodias da IA soam mais musicais e vêm com uma progressão de acordes que combina"
+     ]
+    },
+    "ru": {
+     "title": "Мелодия от ИИ: подбор аккордов",
+     "items": [
+      "Мелодии ИИ звучат музыкальнее и приходят с подходящей последовательностью аккордов"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâdan melodi: akor dizisi önerisi",
+     "items": [
+      "Yapay zekâ melodileri daha müzikal ve uygun bir akor dizisi önerisiyle gelir"
+     ]
+    },
+    "it": {
+     "title": "Melodia dall'IA: suggerimento di accordi",
+     "items": [
+      "Le melodie dell'IA suonano più musicali e arrivano con una progressione di accordi adatta"
+     ]
+    },
+    "pl": {
+     "title": "Melodia od AI: propozycja akordów",
+     "items": [
+      "Melodie AI brzmią bardziej muzycznie i mają dopasowany ciąg akordów"
+     ]
+    },
+    "ar": {
+     "title": "طلب لحن من الذكاء الاصطناعي: اقتراح تسلسل الكوردات",
+     "items": [
+      "أصبحت ألحان الذكاء الاصطناعي أكثر موسيقية، وتأتي مع تسلسل كوردات مناسب"
+     ]
+    },
+    "nw": {
+     "title": "AI melody: chord progression",
+     "items": [
+      "AI melodies sound more musical and come with a suggested chord progression"
+     ]
+    },
+    "gk": {
+     "title": "AI 멜로디 부탁하기: 코드 진행 추천",
+     "items": [
+      "AI 멜로디가 더 음악적으로 나오고, 어울리는 코드 진행도 알려 줘요"
      ]
     }
    }
@@ -2476,7 +2999,148 @@
    "date": "2026-11-05",
    "build": "v2",
    "title": "MuseScore처럼: 셈여림·기호·슬러·가사·도돌이표",
-   "tr": {"en": {"title": "MuseScore-style: dynamics, markings, slurs, lyrics, repeats", "items": ["Add dynamics (pp to ff) and they show on the score and change playback loudness", "Staccato, accent, tenuto, fermata, slurs (up to the next note) and chord name display. Staccato plays short, fermata long, slurs play connected", "Lyrics per note, and paste lyrics all at once", "Repeat start and end per bar, 1st and 2nd endings, tempo change mid-piece. Applied to playback and MIDI (repeats apply to playback only)", "Up to 8 parts, wider spacing between lines, lyrics added to the sample piece 'Twinkle Twinkle Little Star'"]}},
+   "tr": {
+    "en": {
+     "title": "MuseScore-style: dynamics, markings, slurs, lyrics, repeats",
+     "items": [
+      "Add dynamics (pp to ff) and they show on the score and change playback loudness",
+      "Staccato, accent, tenuto, fermata, slurs (up to the next note) and chord name display. Staccato plays short, fermata long, slurs play connected",
+      "Lyrics per note, and paste lyrics all at once",
+      "Repeat start and end per bar, 1st and 2nd endings, tempo change mid-piece. Applied to playback and MIDI (repeats apply to playback only)",
+      "Up to 8 parts, wider spacing between lines, lyrics added to the sample piece 'Twinkle Twinkle Little Star'"
+     ]
+    },
+    "es": {
+     "title": "Como MuseScore: dinámicas, articulaciones, ligaduras, letra y repeticiones",
+     "items": [
+      "Al añadir dinámicas (pp a ff) se muestran en la partitura y cambian el volumen de reproducción",
+      "Staccato, acento, tenuto, calderón, ligaduras de expresión (hasta la nota siguiente) y nombres de acordes. El staccato suena corto, el calderón largo y las ligaduras unidas",
+      "Letra por nota y pegar toda la letra de una vez",
+      "Inicio y fin de repetición por compás, casillas de 1.ª y 2.ª vez y cambio de tempo a mitad. Se aplica a la reproducción y al MIDI (las repeticiones solo a la reproducción)",
+      "Hasta 8 partes, más espacio entre sistemas y letra añadida a la pieza de ejemplo 'Estrellita, ¿dónde estás?'"
+     ]
+    },
+    "fr": {
+     "title": "Comme MuseScore : nuances, articulations, liaisons, paroles, reprises",
+     "items": [
+      "Les nuances (pp à ff) s'affichent sur la partition et changent le volume de lecture",
+      "Staccato, accent, tenuto, point d'orgue, liaisons (jusqu'à la note suivante) et noms d'accords. Le staccato est joué court, le point d'orgue long, les liaisons liées",
+      "Paroles par note, et collage de toutes les paroles d'un coup",
+      "Début et fin de reprise par mesure, 1re et 2e fins, changement de tempo en cours de morceau. Appliqué à la lecture et au MIDI (reprises en lecture seulement)",
+      "Jusqu'à 8 parties, plus d'espace entre les portées, paroles ajoutées au morceau d'exemple « Ah ! vous dirai-je, maman »"
+     ]
+    },
+    "de": {
+     "title": "Wie MuseScore: Dynamik, Artikulation, Bögen, Liedtext, Wiederholungen",
+     "items": [
+      "Dynamik (pp bis ff) erscheint in den Noten und ändert die Wiedergabelautstärke",
+      "Staccato, Akzent, Tenuto, Fermate, Bögen (bis zur nächsten Note) und Akkordnamen. Staccato klingt kurz, Fermate lang, Bögen gebunden",
+      "Liedtext pro Note und den ganzen Text auf einmal einfügen",
+      "Wiederholungsanfang und -ende pro Takt, 1. und 2. Klammer, Tempowechsel mitten im Stück. Gilt für Wiedergabe und MIDI (Wiederholungen nur für die Wiedergabe)",
+      "Bis zu 8 Stimmen, mehr Abstand zwischen den Systemen, Liedtext im Beispielstück 'Twinkle Twinkle Little Star' ergänzt"
+     ]
+    },
+    "ja": {
+     "title": "MuseScore のように: 強弱・記号・スラー・歌詞・反復記号",
+     "items": [
+      "強弱記号 (pp〜ff) を付けると楽譜に表示され、再生の音量も変わります",
+      "スタッカート・アクセント・テヌート・フェルマータ、スラー (次の音まで)、コードネーム表示。スタッカートは短く、フェルマータは長く、スラーはつなげて再生",
+      "音符ごとの歌詞入力と、歌詞のまとめ貼り付け",
+      "小節ごとの反復記号の始まり・終わり、1 番・2 番かっこ、途中のテンポ変更。再生と MIDI に反映 (反復記号は再生のみ)",
+      "パートを 8 つまで、段の間隔を広げ、例の曲「きらきら星」に歌詞を追加"
+     ]
+    },
+    "zh": {
+     "title": "像 MuseScore 一样：力度、记号、连线、歌词、反复记号",
+     "items": [
+      "添加力度（pp~ff）后会显示在乐谱上，并改变播放音量",
+      "断音、重音、保持音、延长记号、连线（到下一个音）和和弦名称显示。断音播放短促，延长记号拉长，连线连贯播放",
+      "为每个音符写歌词，也可一次性粘贴歌词",
+      "每小节的反复开始与结束、第 1/第 2 结尾、中途变速。会反映到播放和 MIDI（反复记号仅用于播放）",
+      "最多 8 个声部，加宽谱行间距，示例曲《小星星》加上了歌词"
+     ]
+    },
+    "pt": {
+     "title": "Como o MuseScore: dinâmicas, articulações, ligaduras, letras e repetições",
+     "items": [
+      "Dinâmicas (pp a ff) aparecem na partitura e mudam o volume da reprodução",
+      "Staccato, acento, tenuto, fermata, ligaduras (até a nota seguinte) e nomes de acordes. O staccato toca curto, a fermata longa e as ligaduras ligadas",
+      "Letra por nota e colar a letra inteira de uma vez",
+      "Início e fim de repetição por compasso, 1ª e 2ª casas, mudança de andamento no meio. Aplicado à reprodução e ao MIDI (repetições só na reprodução)",
+      "Até 8 partes, mais espaço entre as linhas e letra adicionada à música de exemplo 'Brilha, brilha, estrelinha'"
+     ]
+    },
+    "ru": {
+     "title": "Как в MuseScore: динамика, штрихи, лиги, текст песни, повторы",
+     "items": [
+      "Динамика (от pp до ff) отображается в нотах и меняет громкость воспроизведения",
+      "Стаккато, акцент, тенуто, фермата, лиги (до следующей ноты) и названия аккордов. Стаккато звучит коротко, фермата — долго, лиги — связно",
+      "Текст под каждой нотой и вставка всего текста сразу",
+      "Начало и конец повтора в такте, 1-я и 2-я вольты, смена темпа посередине. Учитывается при воспроизведении и в MIDI (повторы — только при воспроизведении)",
+      "До 8 партий, больше расстояние между строками, текст добавлен в пример «Мерцай, мерцай, звёздочка»"
+     ]
+    },
+    "tr": {
+     "title": "MuseScore gibi: nüanslar, işaretler, bağlar, şarkı sözü, tekrarlar",
+     "items": [
+      "Nüans (pp-ff) eklenince notada görünür ve çalma ses düzeyi değişir",
+      "Staccato, aksan, tenuto, fermata, bağ (sonraki notaya kadar) ve akor adı gösterimi. Staccato kısa, fermata uzun, bağ bağlı çalınır",
+      "Her notaya şarkı sözü yazma ve sözleri tek seferde yapıştırma",
+      "Ölçü başına tekrar başı ve sonu, 1. ve 2. dönüş, eser ortasında tempo değişikliği. Çalmaya ve MIDI'ye yansır (tekrarlar yalnızca çalmaya)",
+      "8 partiye kadar, satırlar arası daha geniş, örnek parça 'Twinkle Twinkle Little Star'a şarkı sözü eklendi"
+     ]
+    },
+    "it": {
+     "title": "Come MuseScore: dinamiche, articolazioni, legature, testo, ritornelli",
+     "items": [
+      "Le dinamiche (da pp a ff) compaiono sulla partitura e cambiano il volume di riproduzione",
+      "Staccato, accento, tenuto, corona, legature (fino alla nota successiva) e nomi degli accordi. Lo staccato suona breve, la corona lunga, le legature legate",
+      "Testo per ogni nota e incolla di tutto il testo in una volta",
+      "Inizio e fine ritornello per battuta, 1ª e 2ª volta, cambio di tempo a metà brano. Applicato a riproduzione e MIDI (i ritornelli solo alla riproduzione)",
+      "Fino a 8 parti, più spazio tra i righi, testo aggiunto al brano di esempio 'Brilla brilla la stellina'"
+     ]
+    },
+    "pl": {
+     "title": "Jak w MuseScore: dynamika, artykulacja, łuki, tekst, powtórki",
+     "items": [
+      "Dodana dynamika (od pp do ff) pojawia się w nutach i zmienia głośność odtwarzania",
+      "Staccato, akcent, tenuto, fermata, łuki (do następnej nuty) i nazwy akordów. Staccato gra krótko, fermata długo, łuki legato",
+      "Tekst pod każdą nutą i wklejanie całego tekstu naraz",
+      "Początek i koniec powtórki w takcie, 1. i 2. zakończenie, zmiana tempa w trakcie utworu. Uwzględniane w odtwarzaniu i MIDI (powtórki tylko w odtwarzaniu)",
+      "Do 8 partii, większe odstępy między systemami, tekst dodany do przykładowego utworu „Twinkle Twinkle Little Star”"
+     ]
+    },
+    "ar": {
+     "title": "مثل MuseScore: الديناميكيات والرموز والأقواس والكلمات وعلامات التكرار",
+     "items": [
+      "عند إضافة الديناميكيات (من pp إلى ff) تظهر على النوتة ويتغيّر مستوى صوت التشغيل",
+      "ستاكاتو ونبر وتينوتو وعلامة إطالة وأقواس الربط (حتى النغمة التالية) وعرض أسماء الكوردات. تُعزف الستاكاتو قصيرة والإطالة طويلة والأقواس متصلة",
+      "كتابة كلمات لكل نغمة ولصق الكلمات كلها دفعة واحدة",
+      "بداية ونهاية التكرار لكل مازورة، وخاتمتان أولى وثانية، وتغيير السرعة في منتصف المقطوعة. يُطبَّق على التشغيل وMIDI (التكرار على التشغيل فقط)",
+      "حتى 8 أجزاء، ومسافات أوسع بين الأسطر، وإضافة كلمات إلى مقطوعة المثال «Twinkle Twinkle Little Star»"
+     ]
+    },
+    "nw": {
+     "title": "MuseScore-style: dynamics, markings, slurs, lyrics, repeats",
+     "items": [
+      "Add dynamics (pp to ff) and they show on the score and change playback loudness",
+      "Staccato, accent, tenuto, fermata, slurs (up to the next note) and chord name display. Staccato plays short, fermata long, slurs play connected",
+      "Lyrics per note, and paste lyrics all at once",
+      "Repeat start and end per bar, 1st and 2nd endings, tempo change mid-piece. Applied to playback and MIDI (repeats apply to playback only)",
+      "Up to 8 parts, wider spacing between lines, lyrics added to the sample piece 'Twinkle Twinkle Little Star'"
+     ]
+    },
+    "gk": {
+     "title": "MuseScore처럼: 셈여림·기호·슬러·가사·도돌이표",
+     "items": [
+      "셈여림(pp~ff)을 붙이면 악보에 표시되고 재생 소리 크기도 바뀜",
+      "스타카토·악센트·테누토·늘임표, 슬러(다음 음까지), 코드 이름 표시. 스타카토는 짧게, 늘임표는 길게, 슬러는 이어서 재생",
+      "음표마다 가사 쓰기와 가사 한꺼번에 붙이기",
+      "마디마다 도돌이표 시작·끝, 1번·2번 괄호, 중간에 빠르기 바꾸기. 재생과 MIDI에 반영(도돌이표는 재생만)",
+      "파트를 8개까지, 여러 줄 간격 넓힘, 예시 곡 '반짝반짝 작은 별'에 가사 추가"
+     ]
+    }
+   },
    "items": [
     "셈여림(pp~ff)을 붙이면 악보에 표시되고 재생 소리 크기도 바뀜",
     "스타카토·악센트·테누토·늘임표, 슬러(다음 음까지), 코드 이름 표시. 스타카토는 짧게, 늘임표는 길게, 슬러는 이어서 재생",
@@ -2489,7 +3153,162 @@
    "date": "2026-11-05",
    "build": "v1",
    "title": "Fry Score 첫 공개",
-   "tr": {"en": {"title": "Fry Score first release", "items": ["Click on the staff to place notes and rests; chords, dotted notes, ties, sharps, flats and naturals", "Type A to G on the keyboard to write in sequence, 1 to 5 for note length, up and down arrows to change pitch", "Up to 4 staves (treble or bass), choose time signature and key (up to 6 sharps or flats); bars and beams for eighth and sixteenth notes are automatic", "Play with piano, flute, strings, organ, guitar, music box, 8-bit or bass, with playback position shown; per-part volume and mute", "Write music as text (C4/4 E4 G4/2); AI (test feature) drafts a melody", "Open and export MIDI, save PNG, SVG or print (PDF), project files, auto save, 3 sample pieces"]}},
+   "tr": {
+    "en": {
+     "title": "Fry Score first release",
+     "items": [
+      "Click on the staff to place notes and rests; chords, dotted notes, ties, sharps, flats and naturals",
+      "Type A to G on the keyboard to write in sequence, 1 to 5 for note length, up and down arrows to change pitch",
+      "Up to 4 staves (treble or bass), choose time signature and key (up to 6 sharps or flats); bars and beams for eighth and sixteenth notes are automatic",
+      "Play with piano, flute, strings, organ, guitar, music box, 8-bit or bass, with playback position shown; per-part volume and mute",
+      "Write music as text (C4/4 E4 G4/2); AI (test feature) drafts a melody",
+      "Open and export MIDI, save PNG, SVG or print (PDF), project files, auto save, 3 sample pieces"
+     ]
+    },
+    "es": {
+     "title": "Primera versión de Fry Score",
+     "items": [
+      "Haz clic en el pentagrama para poner notas y silencios; acordes, puntillos, ligaduras de prolongación, sostenidos, bemoles y becuadros",
+      "Escribe seguido con A a G en el teclado, 1 a 5 para la duración y las flechas arriba/abajo para cambiar la altura",
+      "Hasta 4 partes en clave de sol o fa, elige compás y tonalidad (hasta 6 ♯ o ♭); compases y barras de corcheas y semicorcheas automáticos",
+      "Reproduce con piano, flauta, cuerdas, órgano, guitarra, caja de música, 8 bits o bajo, mostrando la posición; volumen y silencio por parte",
+      "Escribe música como texto (C4/4 E4 G4/2); la IA (función de prueba) escribe un borrador de melodía",
+      "Abrir y exportar MIDI, guardar PNG, SVG o imprimir (PDF), archivos de proyecto, guardado automático y 3 piezas de ejemplo"
+     ]
+    },
+    "fr": {
+     "title": "Première version de Fry Score",
+     "items": [
+      "Cliquez sur la portée pour placer notes et silences ; accords, notes pointées, liaisons de prolongation, dièses, bémols et bécarres",
+      "Tapez A à G au clavier pour écrire à la suite, 1 à 5 pour la durée, flèches haut/bas pour changer la hauteur",
+      "Jusqu'à 4 portées (clé de sol ou de fa), choix de la mesure et de la tonalité (jusqu'à 6 ♯ ou ♭) ; mesures et ligatures des croches et doubles croches automatiques",
+      "Lecture au piano, flûte, cordes, orgue, guitare, boîte à musique, 8 bits ou basse, avec position affichée ; volume et sourdine par partie",
+      "Écrire la musique en texte (C4/4 E4 G4/2) ; l'IA (fonction d'essai) rédige un brouillon de mélodie",
+      "Ouvrir et exporter du MIDI, enregistrer en PNG, SVG ou imprimer (PDF), fichiers de projet, enregistrement automatique, 3 morceaux d'exemple"
+     ]
+    },
+    "de": {
+     "title": "Erste Version von Fry Score",
+     "items": [
+      "Auf das Notensystem klicken, um Noten und Pausen zu setzen; Akkorde, punktierte Noten, Haltebögen, Kreuze, Bs und Auflösungszeichen",
+      "Mit A bis G auf der Tastatur fortlaufend schreiben, 1 bis 5 für die Notenlänge, Pfeil hoch/runter für die Tonhöhe",
+      "Bis zu 4 Systeme (Violin- oder Bassschlüssel), Taktart und Tonart wählen (bis 6 ♯ oder ♭); Takte und Balken für Achtel und Sechzehntel automatisch",
+      "Wiedergabe mit Klavier, Flöte, Streichern, Orgel, Gitarre, Spieluhr, 8-Bit oder Bass, mit angezeigter Position; Lautstärke und Stummschalten pro Stimme",
+      "Musik als Text schreiben (C4/4 E4 G4/2); KI (Testfunktion) entwirft eine Melodie",
+      "MIDI öffnen und exportieren, als PNG, SVG speichern oder drucken (PDF), Projektdateien, automatisches Speichern, 3 Beispielstücke"
+     ]
+    },
+    "ja": {
+     "title": "Fry Score 初公開",
+     "items": [
+      "五線をクリックして音符・休符を置き、和音と付点音符、タイ、シャープ・フラット・ナチュラル",
+      "キーボードの A〜G で続けて入力、1〜5 で長さ、上下矢印で音の高さを変更",
+      "ト音記号・ヘ音記号のパートを 4 つまで、拍子と調 (♯♭ 6 つまで) を選択、小節と 8 分・16 分音符の連桁は自動",
+      "ピアノ・フルート・弦楽器・オルガン・ギター・オルゴール・8 ビット・ベースで再生し再生位置を表示、パートごとの音量とミュート",
+      "文字で楽譜を書く (C4/4 E4 G4/2)、AI (試験機能) がメロディの下書きを作成",
+      "MIDI の読み込み・書き出し、PNG・SVG・印刷 (PDF) で保存、プロジェクトファイル、自動保存、例の曲 3 つ"
+     ]
+    },
+    "zh": {
+     "title": "Fry Score 首次发布",
+     "items": [
+      "点击五线谱放置音符和休止符；和弦、附点音符、延音线、升号、降号和还原号",
+      "用键盘 A~G 连续输入，1~5 设置时值，上下方向键改变音高",
+      "最多 4 个高音谱号或低音谱号声部，选择拍号和调号（最多 6 个 ♯♭），小节和八分、十六分音符的符杠自动生成",
+      "可用钢琴、长笛、弦乐、风琴、吉他、八音盒、8 位音色或贝斯播放并显示播放位置，可按声部调节音量和静音",
+      "用文字写乐谱（C4/4 E4 G4/2），AI（测试功能）可起草旋律",
+      "打开和导出 MIDI，保存为 PNG、SVG 或打印（PDF），项目文件，自动保存，3 首示例曲"
+     ]
+    },
+    "pt": {
+     "title": "Primeira versão do Fry Score",
+     "items": [
+      "Clique na pauta para colocar notas e pausas; acordes, notas pontuadas, ligaduras de prolongamento, sustenidos, bemóis e bequadros",
+      "Digite A a G no teclado para escrever em sequência, 1 a 5 para a duração e setas para cima/baixo para mudar a altura",
+      "Até 4 pautas (clave de sol ou fá), escolha de fórmula de compasso e tonalidade (até 6 ♯ ou ♭); compassos e barras de colcheias e semicolcheias automáticos",
+      "Toque com piano, flauta, cordas, órgão, violão, caixinha de música, 8 bits ou baixo, com a posição mostrada; volume e mudo por parte",
+      "Escreva música como texto (C4/4 E4 G4/2); a IA (recurso de teste) cria um rascunho de melodia",
+      "Abrir e exportar MIDI, salvar PNG, SVG ou imprimir (PDF), arquivos de projeto, salvamento automático, 3 músicas de exemplo"
+     ]
+    },
+    "ru": {
+     "title": "Первый выпуск Fry Score",
+     "items": [
+      "Щёлкайте по нотному стану, чтобы ставить ноты и паузы; аккорды, ноты с точкой, залиги, диезы, бемоли и бекары",
+      "Набирайте A–G на клавиатуре подряд, 1–5 — длительность, стрелки вверх/вниз — высота",
+      "До 4 партий в скрипичном или басовом ключе, выбор размера и тональности (до 6 ♯ или ♭); такты и вязки восьмых и шестнадцатых — автоматически",
+      "Воспроизведение фортепиано, флейтой, струнными, органом, гитарой, музыкальной шкатулкой, 8-бит или басом с показом позиции; громкость и выключение звука для каждой партии",
+      "Запись нот текстом (C4/4 E4 G4/2); ИИ (тестовая функция) пишет черновик мелодии",
+      "Открытие и экспорт MIDI, сохранение в PNG, SVG или печать (PDF), файлы проекта, автосохранение, 3 примера"
+     ]
+    },
+    "tr": {
+     "title": "Fry Score ilk sürüm",
+     "items": [
+      "Nota ve sus koymak için porteye tıklayın; akorlar, noktalı notalar, uzatma bağları, diyez, bemol ve natürel",
+      "Klavyede A-G ile art arda yazın, 1-5 ile süreyi, yukarı/aşağı oklarla perdeyi değiştirin",
+      "Sol veya fa anahtarlı 4 partiye kadar, ölçü ve ton seçimi (6 ♯ veya ♭'ye kadar); ölçüler ile sekizlik ve onaltılık nota kirişleri otomatik",
+      "Piyano, flüt, yaylılar, org, gitar, müzik kutusu, 8-bit veya basla çalma ve çalma konumunu gösterme; parti başına ses düzeyi ve sessize alma",
+      "Notayı yazıyla yazma (C4/4 E4 G4/2); yapay zekâ (deneme özelliği) melodi taslağı yazar",
+      "MIDI açma ve dışa aktarma, PNG, SVG kaydetme veya yazdırma (PDF), proje dosyaları, otomatik kayıt, 3 örnek parça"
+     ]
+    },
+    "it": {
+     "title": "Prima versione di Fry Score",
+     "items": [
+      "Clicca sul pentagramma per inserire note e pause; accordi, note puntate, legature di valore, diesis, bemolle e bequadri",
+      "Digita da A a G sulla tastiera per scrivere di seguito, da 1 a 5 per la durata, frecce su/giù per cambiare altezza",
+      "Fino a 4 righi (chiave di violino o di basso), scelta di tempo e tonalità (fino a 6 ♯ o ♭); battute e travature di crome e semicrome automatiche",
+      "Riproduzione con pianoforte, flauto, archi, organo, chitarra, carillon, 8 bit o basso, con posizione mostrata; volume e muto per parte",
+      "Scrivi musica come testo (C4/4 E4 G4/2); l'IA (funzione di prova) abbozza una melodia",
+      "Apri ed esporta MIDI, salva in PNG, SVG o stampa (PDF), file di progetto, salvataggio automatico, 3 brani di esempio"
+     ]
+    },
+    "pl": {
+     "title": "Pierwsze wydanie Fry Score",
+     "items": [
+      "Klikaj pięciolinię, aby stawiać nuty i pauzy; akordy, nuty z kropką, łuki przedłużające, krzyżyki, bemole i kasowniki",
+      "Pisz kolejno klawiszami A-G, 1-5 ustawia długość, strzałki w górę/w dół zmieniają wysokość",
+      "Do 4 pięciolinii (klucz wiolinowy lub basowy), wybór metrum i tonacji (do 6 ♯ lub ♭); takty i belki ósemek i szesnastek automatycznie",
+      "Odtwarzanie na fortepianie, flecie, smyczkach, organach, gitarze, pozytywce, 8-bit lub basie z widoczną pozycją; głośność i wyciszanie każdej partii",
+      "Zapis nut tekstem (C4/4 E4 G4/2); AI (funkcja testowa) szkicuje melodię",
+      "Otwieranie i eksport MIDI, zapis do PNG, SVG lub druk (PDF), pliki projektu, autozapis, 3 przykładowe utwory"
+     ]
+    },
+    "ar": {
+     "title": "الإصدار الأول من Fry Score",
+     "items": [
+      "انقر على المدرج لوضع النغمات والسكتات؛ الكوردات والنغمات المنقوطة وأقواس الإطالة والدييز والبيمول والبيكار",
+      "اكتب بالتتابع بالمفاتيح A إلى G، و1 إلى 5 للمدة، والسهمين لأعلى ولأسفل لتغيير طبقة الصوت",
+      "حتى 4 أجزاء بمفتاح صول أو فا، واختيار الميزان والمقام (حتى 6 ♯ أو ♭)؛ المازورات وربط الكروشات والدوبل كروش تلقائيًا",
+      "التشغيل بالبيانو أو الفلوت أو الوتريات أو الأرغن أو الغيتار أو صندوق الموسيقى أو 8-بت أو الباص مع إظهار موضع التشغيل؛ مستوى صوت وكتم لكل جزء",
+      "كتابة النوتة كنص (C4/4 E4 G4/2)؛ والذكاء الاصطناعي (ميزة تجريبية) يكتب مسودة لحن",
+      "فتح وتصدير MIDI، والحفظ بصيغة PNG وSVG أو الطباعة (PDF)، وملفات المشروع، والحفظ التلقائي، و3 مقطوعات أمثلة"
+     ]
+    },
+    "nw": {
+     "title": "Fry Score first release",
+     "items": [
+      "Click on the staff to place notes and rests; chords, dotted notes, ties, sharps, flats and naturals",
+      "Type A to G on the keyboard to write in sequence, 1 to 5 for note length, up and down arrows to change pitch",
+      "Up to 4 staves (treble or bass), choose time signature and key (up to 6 sharps or flats); bars and beams for eighth and sixteenth notes are automatic",
+      "Play with piano, flute, strings, organ, guitar, music box, 8-bit or bass, with playback position shown; per-part volume and mute",
+      "Write music as text (C4/4 E4 G4/2); AI (test feature) drafts a melody",
+      "Open and export MIDI, save PNG, SVG or print (PDF), project files, auto save, 3 sample pieces"
+     ]
+    },
+    "gk": {
+     "title": "Fry Score 첫 공개",
+     "items": [
+      "오선을 눌러 음표·쉼표를 찍고, 화음과 점음표, 붙임줄, 올림·내림·제자리표",
+      "키보드로 A~G를 눌러 이어 쓰기, 1~5로 길이, 위아래 화살표로 음 높이 바꾸기",
+      "높은음자리·낮은음자리 파트를 4개까지, 박자와 조(♯♭ 6개까지) 고르기, 마디와 8분·16분음표 묶음 자동",
+      "피아노·플루트·현악기·오르간·기타·오르골·8비트·베이스로 재생하고 재생 위치 표시, 파트별 소리 크기와 끄기",
+      "글자로 악보 쓰기(C4/4 E4 G4/2), AI(시험 기능)가 멜로디 초안 쓰기",
+      "MIDI 열기·내보내기, PNG·SVG·인쇄(PDF) 저장, 프로젝트 파일, 자동 저장, 예시 곡 3개"
+     ]
+    }
+   },
    "items": [
     "오선을 눌러 음표·쉼표를 찍고, 화음과 점음표, 붙임줄, 올림·내림·제자리표",
     "키보드로 A~G를 눌러 이어 쓰기, 1~5로 길이, 위아래 화살표로 음 높이 바꾸기",

@@ -3,6 +3,100 @@
  "name": "Fry Lab",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v33",
+   "title": "빈 화면 시작 안내",
+   "items": [
+    "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Start hint on an empty screen",
+     "items": [
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "es": {
+     "title": "Ayuda para empezar con la pantalla vacía",
+     "items": [
+      "Al abrirlo por primera vez, una ayuda «¿Primera vez?» abajo te deja elegir cómo empezar. Desaparece cuando creas algo y ✕ la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Aide au démarrage sur un écran vide",
+     "items": [
+      "À la première ouverture, une aide « Première fois ? » en bas te propose comment commencer. Elle disparaît dès que tu crées quelque chose, et ✕ la masque pour de bon"
+     ]
+    },
+    "de": {
+     "title": "Starthinweis bei leerem Bildschirm",
+     "items": [
+      "Beim ersten Öffnen zeigt unten ein Hinweis „Zum ersten Mal hier?“ Wege zum Start. Er verschwindet, sobald du etwas machst, und ✕ blendet ihn dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "空の画面のはじめ方ガイド",
+     "items": [
+      "はじめて開くと下に「初めてですか？」の案内が出て、始め方をすぐ選べます。何か作ると消え、✕ を押すともう出ません"
+     ]
+    },
+    "zh": {
+     "title": "空白画面的开始提示",
+     "items": [
+      "第一次打开时，下方会出现“第一次用？”提示，可以马上选择开始方式。做出内容后提示会消失，按 ✕ 就不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dica para começar com a tela vazia",
+     "items": [
+      "Ao abrir pela primeira vez, uma dica \"Primeira vez?\" embaixo deixa você escolher como começar. Ela some quando você cria algo, e ✕ a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка для начала на пустом экране",
+     "items": [
+      "При первом открытии внизу появляется подсказка «Впервые здесь?» с вариантами начала. Она исчезает, когда вы что-то создаёте, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Boş ekranda başlangıç ipucu",
+     "items": [
+      "İlk açtığında altta \"İlk kez mi?\" ipucu çıkar ve nasıl başlayacağını hemen seçebilirsin. Bir şey yapınca kaybolur, ✕ ile bir daha görünmez"
+     ]
+    },
+    "nw": {
+     "title": "Start hint on an empty screen",
+     "items": [
+      "When you first open it, a \"First time?\" hint at the bottom lets you pick a way to start. It goes away once you make something, and ✕ hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "빈 화면 시작 안내",
+     "items": [
+      "처음 열면 아래에 \"처음이세요?\" 안내가 떠서 시작할 방법을 바로 고를 수 있어요. 뭔가 만들면 사라지고, ✕를 누르면 다시 안 나와요"
+     ]
+    },
+    "it": {
+     "title": "Suggerimento per iniziare a schermo vuoto",
+     "items": [
+      "Alla prima apertura, in basso compare il suggerimento «Prima volta?» per scegliere come iniziare. Sparisce quando crei qualcosa e ✕ lo nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedź na start przy pustym ekranie",
+     "items": [
+      "Przy pierwszym otwarciu na dole pojawia się podpowiedź „Pierwszy raz?”, żeby od razu wybrać sposób rozpoczęcia. Znika, gdy coś stworzysz, a ✕ ukrywa ją na stałe"
+     ]
+    },
+    "ar": {
+     "title": "تلميح البدء على شاشة فارغة",
+     "items": [
+      "عند الفتح لأول مرة يظهر في الأسفل تلميح «أول مرة؟» لتختار طريقة البدء مباشرة. يختفي عندما تصنع شيئًا، وزر ✕ يخفيه نهائيًا"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v32",
    "title": "편하게 쓰도록 다듬기",
@@ -16,6 +110,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, la rueda del ratón sobre ella ahora la desplaza hacia los lados",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils dépasse la largeur de l'écran, la molette de la souris la fait maintenant défiler sur le côté",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad sie jetzt seitwärts",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in jedem Tool gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横にスクロールできます",
+      "言語選択欄を小さくし、上部バーの高さをすべてのツールでそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验改进",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可横向移动",
+      "语言选择框变小了，顶部栏在每个工具中高度一致"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "O seletor de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçim kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre lateralmente",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in ogni strumento"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، تمرّره عجلة الفأرة فوقه الآن إلى الجانبين",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -35,6 +220,97 @@
       "Fry Lab now has its own teal accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "Fry Lab ahora tiene su propio color de acento verde azulado, así que cada herramienta se distingue fácilmente",
+      "Los contornos dorados de todos los botones y cuadros ahora son gris suave. El color se mantiene en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "Fry Lab a maintenant sa propre couleur d'accent bleu canard, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur reste sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Farbe pro Tool und dezentere Rahmen",
+     "items": [
+      "Fry Lab hat jetzt eine eigene Akzentfarbe (Petrol), so lässt sich jedes Tool leicht unterscheiden",
+      "Goldene Rahmen an allen Schaltflächen und Feldern sind jetzt hellgrau. Farbe bleibt nur am ausgewählten Tab und an wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Labのテーマカラーが青緑になりました。ツールごとに色が違うので、どのツールか一目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。色が残るのは選択中のタブと、保存・実行などの重要なボタンだけです"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更低调",
+     "items": [
+      "Fry Lab 的主题色改为青绿色。每个工具颜色不同，一眼就能分辨",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页以及保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "O Fry Lab agora tem sua própria cor de destaque verde-azulado, então cada ferramenta é fácil de identificar",
+      "Os contornos dourados de todos os botões e campos agora são cinza claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Lab теперь свой акцентный цвет — бирюзовый, поэтому инструменты легко различать",
+      "Золотые рамки у всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araca özel renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Lab artık kendine ait camgöbeği vurgu rengine sahip; böylece her araç kolayca ayırt edilir",
+      "Tüm düğme ve kutulardaki altın rengi çerçeveler artık açık gri. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalıyor"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Fry Lab ora ha il suo colore di accento verde acqua, così ogni strumento si riconosce subito",
+      "I contorni dorati di tutti i pulsanti e campi ora sono grigio chiaro. Il colore resta sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Kolor dla każdego narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Lab ma teraz własny kolor akcentu (morski), dzięki czemu łatwo odróżnić każde narzędzie",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح لـ Fry Lab لون مميز خاص به (أزرق مخضر)، فيسهل التمييز بين الأدوات",
+      "أصبحت الحدود الذهبية لكل الأزرار والمربعات رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Lab now has its own teal accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Lab의 대표 색이 청록으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -50,6 +326,84 @@
      "title": "Screen size check",
      "items": [
       "Fixed tab label wrapping on narrow screens and a slimmer top bar on short screens"
+     ]
+    },
+    "es": {
+     "title": "Revisión de tamaños de pantalla",
+     "items": [
+      "Se corrigió el salto de línea de las pestañas en pantallas estrechas y la barra superior es más delgada en pantalla horizontal"
+     ]
+    },
+    "fr": {
+     "title": "Vérification des tailles d'écran",
+     "items": [
+      "Correction du retour à la ligne des onglets sur écran étroit, et barre du haut plus fine en mode paysage"
+     ]
+    },
+    "de": {
+     "title": "Bildschirmgrößen geprüft",
+     "items": [
+      "Umbruch der Tab-Beschriftungen auf schmalen Bildschirmen behoben und schmalere obere Leiste im Querformat"
+     ]
+    },
+    "ja": {
+     "title": "画面サイズの点検",
+     "items": [
+      "狭い画面でのタブの文字の折り返しと、横向き画面の上部バーを直しました"
+     ]
+    },
+    "zh": {
+     "title": "屏幕尺寸检查",
+     "items": [
+      "修复了窄屏上标签页文字换行的问题，横屏时顶部栏更窄"
+     ]
+    },
+    "pt": {
+     "title": "Revisão de tamanhos de tela",
+     "items": [
+      "Corrigida a quebra de linha das abas em telas estreitas e a barra superior ficou mais fina com a tela deitada"
+     ]
+    },
+    "ru": {
+     "title": "Проверка размеров экрана",
+     "items": [
+      "Исправлен перенос подписей вкладок на узких экранах, верхняя панель тоньше в горизонтальной ориентации"
+     ]
+    },
+    "tr": {
+     "title": "Ekran boyutu kontrolü",
+     "items": [
+      "Dar ekranlarda sekme etiketlerinin alt satıra kayması düzeltildi, yatay ekranda üst çubuk daha ince"
+     ]
+    },
+    "it": {
+     "title": "Controllo delle dimensioni dello schermo",
+     "items": [
+      "Corretto l'a capo delle etichette delle schede sugli schermi stretti e barra superiore più sottile in orizzontale"
+     ]
+    },
+    "pl": {
+     "title": "Sprawdzenie rozmiarów ekranu",
+     "items": [
+      "Poprawiono zawijanie etykiet kart na wąskich ekranach, a górny pasek jest cieńszy w poziomie"
+     ]
+    },
+    "ar": {
+     "title": "مراجعة مقاسات الشاشة",
+     "items": [
+      "إصلاح انقسام عناوين التبويبات على الشاشات الضيقة، وصار الشريط العلوي أنحف في الوضع الأفقي"
+     ]
+    },
+    "nw": {
+     "title": "Screen size check",
+     "items": [
+      "Fixed tab label wrapping on narrow screens and a slimmer top bar on short screens"
+     ]
+    },
+    "gk": {
+     "title": "화면 크기 점검",
+     "items": [
+      "좁은 화면 탭 글자 줄바꿈과 가로 화면 위쪽 바를 고쳤어요"
      ]
     }
    }
@@ -69,6 +423,97 @@
       "Added experiments missing from the table of contents of the Vivasam (Chunjae Education) Middle School Science 3 textbook (2022 curriculum): gas volume ratios in reactions, exothermic and endothermic reactions, seawater temperature and salinity by latitude and depth, global atmospheric circulation, reaction time, finding the blind spot, work and the work principle",
       "Added the units 'The hydrosphere and ocean circulation' and 'Stimulus and response'"
      ]
+    },
+    "es": {
+     "title": "7 experimentos nuevos de un libro de texto de 3.º de secundaria",
+     "items": [
+      "Se añadieron experimentos que faltaban según el índice del libro «Ciencias de secundaria 3» de Chunjae Education (currículo 2022): proporción de volúmenes de gases en reacciones, reacciones exotérmicas y endotérmicas, temperatura y salinidad del mar según latitud y profundidad, circulación general de la atmósfera, tiempo de reacción ante un estímulo, encontrar el punto ciego, trabajo y principio del trabajo",
+      "Se añadieron las unidades «La hidrosfera y la circulación oceánica» y «Estímulo y respuesta»"
+     ]
+    },
+    "fr": {
+     "title": "7 nouvelles expériences d'un manuel de 3e année de collège",
+     "items": [
+      "Ajout des expériences manquantes d'après la table des matières du manuel « Sciences au collège 3 » de Chunjae Education (programme 2022) : rapports de volumes des gaz dans les réactions, réactions exothermiques et endothermiques, température et salinité de l'eau de mer selon la latitude et la profondeur, circulation atmosphérique générale, temps de réaction à un stimulus, trouver la tache aveugle, travail et principe du travail",
+      "Ajout des chapitres « L'hydrosphère et la circulation océanique » et « Stimulus et réponse »"
+     ]
+    },
+    "de": {
+     "title": "7 neue Experimente aus einem Lehrbuch der 9. Klasse",
+     "items": [
+      "Fehlende Experimente laut Inhaltsverzeichnis des Lehrbuchs „Naturwissenschaften Mittelschule 3“ von Chunjae Education (Lehrplan 2022) ergänzt: Volumenverhältnisse von Gasen bei Reaktionen, exotherme und endotherme Reaktionen, Temperatur und Salzgehalt des Meerwassers nach Breite und Tiefe, allgemeine atmosphärische Zirkulation, Reaktionszeit auf einen Reiz, den blinden Fleck finden, Arbeit und das Prinzip der Arbeit",
+      "Die Einheiten „Hydrosphäre und Meereszirkulation“ und „Reiz und Reaktion“ hinzugefügt"
+     ]
+    },
+    "ja": {
+     "title": "中学3年の教科書の実験を7つ追加",
+     "items": [
+      "天才教育『中学校科学3』（2022年改訂）の目次を見て、抜けていた実験を追加しました：気体の反応における体積比、熱エネルギーが出入りする反応（発熱・吸熱）、緯度と深さによる海水の水温と塩分、大気の大循環、刺激から反応までの時間、盲点を探す、仕事と仕事の原理",
+      "単元一覧に「水圏と海水の循環」「刺激と反応」を追加"
+     ]
+    },
+    "zh": {
+     "title": "新增初三教科书实验 7 个",
+     "items": [
+      "对照天才教育《初中科学 3》（2022 修订版）目录，补充了缺少的实验：气体反应中的体积比、吸放热反应、不同纬度和深度的海水温度与盐度、大气环流、从刺激到反应所需时间、寻找盲点、功与功的原理",
+      "单元列表新增“水圈与海水循环”和“刺激与反应”"
+     ]
+    },
+    "pt": {
+     "title": "7 novos experimentos de um livro do 9.º ano",
+     "items": [
+      "Adicionados experimentos que faltavam conforme o sumário do livro “Ciências do Ensino Fundamental 3” da Chunjae Education (currículo de 2022): proporção de volumes de gases em reações, reações exotérmicas e endotérmicas, temperatura e salinidade da água do mar por latitude e profundidade, circulação geral da atmosfera, tempo de reação a um estímulo, encontrar o ponto cego, trabalho e princípio do trabalho",
+      "Adicionadas as unidades “A hidrosfera e a circulação oceânica” e “Estímulo e resposta”"
+     ]
+    },
+    "ru": {
+     "title": "7 новых опытов из учебника 9 класса",
+     "items": [
+      "По оглавлению учебника «Естествознание для средней школы 3» издательства Chunjae Education (программа 2022 года) добавлены недостающие опыты: объёмные отношения газов в реакциях, экзо- и эндотермические реакции, температура и солёность морской воды в зависимости от широты и глубины, общая циркуляция атмосферы, время реакции на раздражитель, поиск слепого пятна, работа и принцип работы",
+      "В список разделов добавлены «Гидросфера и циркуляция океана» и «Раздражение и реакция»"
+     ]
+    },
+    "tr": {
+     "title": "9. sınıf ders kitabından 7 yeni deney",
+     "items": [
+      "Chunjae Education'ın “Ortaokul Fen Bilimleri 3” (2022 müfredatı) ders kitabının içindekiler tablosuna göre eksik deneyler eklendi: tepkimelerde gazların hacim oranı, ekzotermik ve endotermik tepkimeler, enlem ve derinliğe göre deniz suyu sıcaklığı ve tuzluluğu, genel atmosfer dolaşımı, uyarandan tepkiye geçen süre, kör noktayı bulma, iş ve iş ilkesi",
+      "Ünite listesine “Hidrosfer ve okyanus dolaşımı” ile “Uyaran ve tepki” eklendi"
+     ]
+    },
+    "it": {
+     "title": "7 nuovi esperimenti da un libro di terza media",
+     "items": [
+      "Aggiunti gli esperimenti mancanti in base all'indice del libro “Scienze per la scuola media 3” di Chunjae Education (programma 2022): rapporti di volume dei gas nelle reazioni, reazioni esotermiche ed endotermiche, temperatura e salinità dell'acqua di mare per latitudine e profondità, circolazione generale dell'atmosfera, tempo di reazione a uno stimolo, trovare il punto cieco, lavoro e principio del lavoro",
+      "Aggiunte le unità “L'idrosfera e la circolazione oceanica” e “Stimolo e risposta”"
+     ]
+    },
+    "pl": {
+     "title": "7 nowych doświadczeń z podręcznika do 9. klasy",
+     "items": [
+      "Na podstawie spisu treści podręcznika „Przyroda dla szkoły średniej 3” wydawnictwa Chunjae Education (program 2022) dodano brakujące doświadczenia: stosunek objętości gazów w reakcjach, reakcje egzo- i endotermiczne, temperatura i zasolenie wody morskiej w zależności od szerokości geograficznej i głębokości, ogólna cyrkulacja atmosfery, czas reakcji na bodziec, szukanie plamki ślepej, praca i zasada pracy",
+      "Do listy działów dodano „Hydrosfera i cyrkulacja oceaniczna” oraz „Bodziec i reakcja”"
+     ]
+    },
+    "ar": {
+     "title": "7 تجارب جديدة من كتاب الصف التاسع",
+     "items": [
+      "أُضيفت تجارب كانت ناقصة بحسب فهرس كتاب «العلوم للمرحلة المتوسطة 3» من Chunjae Education (منهج 2022): نسب حجوم الغازات في التفاعلات، والتفاعلات الطاردة والماصة للحرارة، وحرارة مياه البحر وملوحتها حسب خط العرض والعمق، والدورة العامة للغلاف الجوي، وزمن الاستجابة للمنبه، والبحث عن البقعة العمياء، والشغل ومبدأ الشغل",
+      "أُضيفت وحدتا «الغلاف المائي ودوران مياه المحيطات» و«المنبه والاستجابة»"
+     ]
+    },
+    "nw": {
+     "title": "7 new experiments from a Grade 9 textbook",
+     "items": [
+      "Added experiments missing from the table of contents of the Vivasam (Chunjae Education) Middle School Science 3 textbook (2022 curriculum): gas volume ratios in reactions, exothermic and endothermic reactions, seawater temperature and salinity by latitude and depth, global atmospheric circulation, reaction time, finding the blind spot, work and the work principle",
+      "Added the units 'The hydrosphere and ocean circulation' and 'Stimulus and response'"
+     ]
+    },
+    "gk": {
+     "title": "중3 교과서 실험 7개 추가",
+     "items": [
+      "천재교육 「중학교 과학 3」 (2022 개정) 차례를 보고 빠져 있던 실험을 추가했어요: 기체 반응에서 기체의 부피비, 열에너지가 출입하는 반응(발열·흡열), 위도와 깊이에 따른 해수의 수온과 염분, 대기 대순환, 자극에서 반응까지 걸리는 시간, 맹점 찾기, 일과 일의 원리",
+      "단원 목록에 「수권과 해수의 순환」, 「자극과 반응」 추가"
+     ]
     }
    }
   },
@@ -84,6 +529,84 @@
      "title": "Better AI explanations and report feedback",
      "items": [
       "AI helper explanations are better, and the report window has \"✨ AI 첨삭\" (what went well, what to improve, a next question)"
+     ]
+    },
+    "es": {
+     "title": "Mejores explicaciones de la IA y comentarios sobre el informe",
+     "items": [
+      "Las explicaciones del asistente de IA son más precisas, y la ventana del informe tiene «✨ AI 첨삭» (qué salió bien, qué mejorar, una pregunta para la próxima vez)"
+     ]
+    },
+    "fr": {
+     "title": "Meilleures explications de l'IA et correction du rapport",
+     "items": [
+      "Les explications de l'assistant IA sont plus précises, et la fenêtre du rapport propose « ✨ AI 첨삭 » (points forts, points à améliorer, une question pour la suite)"
+     ]
+    },
+    "de": {
+     "title": "Bessere KI-Erklärungen und Feedback zum Bericht",
+     "items": [
+      "Die Erklärungen des KI-Assistenten sind genauer, und das Berichtsfenster hat jetzt „✨ AI 첨삭“ (was gut lief, was man verbessern kann, eine Frage für das nächste Mal)"
+     ]
+    },
+    "ja": {
+     "title": "AI解説とレポート添削",
+     "items": [
+      "AIアシスタントの解説がより正確になり、レポート画面に「✨ AI 첨삭」ができました（よかった点、直す点、次に試したい質問）"
+     ]
+    },
+    "zh": {
+     "title": "AI 讲解与报告批改",
+     "items": [
+      "AI 助手的讲解更准确了，报告窗口新增“✨ AI 첨삭”（做得好的地方、需要改进的地方、下次可以探究的问题）"
+     ]
+    },
+    "pt": {
+     "title": "Explicações de IA melhores e correção do relatório",
+     "items": [
+      "As explicações do assistente de IA estão mais precisas, e a janela do relatório ganhou “✨ AI 첨삭” (o que foi bem, o que melhorar, uma pergunta para a próxima vez)"
+     ]
+    },
+    "ru": {
+     "title": "Более точные объяснения ИИ и отзыв на отчёт",
+     "items": [
+      "Объяснения ИИ-помощника стали точнее, а в окне отчёта появилась кнопка «✨ AI 첨삭» (что получилось, что улучшить, вопрос на следующий раз)"
+     ]
+    },
+    "tr": {
+     "title": "Daha iyi yapay zekâ açıklamaları ve rapor geri bildirimi",
+     "items": [
+      "Yapay zekâ yardımcısının açıklamaları daha doğru, rapor penceresinde de “✨ AI 첨삭” var (iyi olanlar, düzeltilecekler, bir sonraki soru)"
+     ]
+    },
+    "it": {
+     "title": "Spiegazioni IA migliori e correzione della relazione",
+     "items": [
+      "Le spiegazioni dell'assistente IA sono più precise, e la finestra della relazione ha “✨ AI 첨삭” (cosa è andato bene, cosa migliorare, una domanda per la prossima volta)"
+     ]
+    },
+    "pl": {
+     "title": "Lepsze wyjaśnienia AI i uwagi do sprawozdania",
+     "items": [
+      "Wyjaśnienia asystenta AI są dokładniejsze, a w oknie sprawozdania pojawiło się „✨ AI 첨삭” (co wyszło dobrze, co poprawić, pytanie na następny raz)"
+     ]
+    },
+    "ar": {
+     "title": "شروح أفضل من الذكاء الاصطناعي وتصحيح للتقرير",
+     "items": [
+      "أصبحت شروح مساعد الذكاء الاصطناعي أدق، وظهر في نافذة التقرير «✨ AI 첨삭» (ما أُحسن فيه، وما يحتاج تحسينًا، وسؤال للمرة القادمة)"
+     ]
+    },
+    "nw": {
+     "title": "Better AI explanations and report feedback",
+     "items": [
+      "AI helper explanations are better, and the report window has \"✨ AI 첨삭\" (what went well, what to improve, a next question)"
+     ]
+    },
+    "gk": {
+     "title": "AI 해설과 보고서 첨삭",
+     "items": [
+      "AI 도우미 해설이 더 정확해지고, 보고서 창에 '✨ AI 첨삭'이 생겼어요 (잘한 점, 고칠 점, 다음에 해 볼 질문)"
      ]
     }
    }

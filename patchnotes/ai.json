@@ -21,6 +21,123 @@
       "tarius, lectus and premus are still available in the AI settings",
       "The AI arena was removed"
      ]
+    },
+    "es": {
+     "title": "La experiencia de IA ahora es una guía del sitio con Claude",
+     "items": [
+      "La experiencia de IA ahora es solo Claude. Busca por ti las funciones del sitio y cómo usarlas",
+      "Solo responde preguntas sobre este sitio. Las preguntas se envían a un servidor y cada persona tiene un límite diario",
+      "tarius, lectus y premus siguen disponibles en los ajustes de IA",
+      "Se eliminó la arena de IA"
+     ]
+    },
+    "fr": {
+     "title": "L'expérience IA devient un guide du site avec Claude",
+     "items": [
+      "L'expérience IA, c'est désormais Claude uniquement. Il trouve pour vous les fonctions du site et comment les utiliser",
+      "Il ne répond qu'aux questions sur ce site. Les questions sont envoyées à un serveur et chaque personne a une limite quotidienne",
+      "tarius, lectus et premus restent disponibles dans les réglages IA",
+      "L'arène IA a été supprimée"
+     ]
+    },
+    "de": {
+     "title": "KI-Erlebnis ist jetzt ein Claude-Seitenguide",
+     "items": [
+      "Das KI-Erlebnis ist jetzt nur noch Claude. Es findet die Funktionen der Seite und erklärt, wie man sie nutzt",
+      "Es beantwortet nur Fragen zu dieser Seite. Fragen werden an einen Server gesendet, und jede Person hat ein Tageslimit",
+      "tarius, lectus und premus sind weiterhin in den KI-Einstellungen verfügbar",
+      "Die KI-Arena wurde entfernt"
+     ]
+    },
+    "ja": {
+     "title": "AI体験をClaudeのサイト案内に",
+     "items": [
+      "AI体験がClaudeだけになりました。サイトの機能や使い方を探して教えてくれます",
+      "サイトに関する質問にだけ答えます。質問はサーバーに送られ、1人あたり1日に質問できる回数が決まっています",
+      "tarius、lectus、premusはAI設定でそのまま使えます",
+      "AI対戦場はなくしました"
+     ]
+    },
+    "zh": {
+     "title": "AI 体验改为 Claude 网站向导",
+     "items": [
+      "AI 体验现在只有 Claude。它会帮你查找网站的功能和用法",
+      "只回答与本网站相关的问题。问题会发送到服务器，每人每天有提问次数限制",
+      "tarius、lectus、premus 仍可在 AI 设置中使用",
+      "已移除 AI 对战场"
+     ]
+    },
+    "pt": {
+     "title": "A experiência de IA agora é um guia do site com Claude",
+     "items": [
+      "A experiência de IA agora é só o Claude. Ele encontra para você os recursos do site e como usá-los",
+      "Só responde perguntas sobre este site. As perguntas são enviadas a um servidor e cada pessoa tem um limite diário",
+      "tarius, lectus e premus continuam disponíveis nas configurações de IA",
+      "A arena de IA foi removida"
+     ]
+    },
+    "ru": {
+     "title": "ИИ-режим теперь — гид по сайту на Claude",
+     "items": [
+      "ИИ-режим теперь только Claude. Он находит функции сайта и объясняет, как ими пользоваться",
+      "Отвечает только на вопросы об этом сайте. Вопросы отправляются на сервер, у каждого есть дневной лимит",
+      "tarius, lectus и premus по-прежнему доступны в настройках ИИ",
+      "ИИ-арена удалена"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ deneyimi artık Claude site rehberi",
+     "items": [
+      "Yapay zekâ deneyimi artık yalnızca Claude. Sitenin özelliklerini ve nasıl kullanılacağını sizin için bulur",
+      "Yalnızca bu siteyle ilgili soruları yanıtlar. Sorular bir sunucuya gönderilir ve herkesin günlük bir sınırı vardır",
+      "tarius, lectus ve premus yapay zekâ ayarlarında kullanılmaya devam ediyor",
+      "Yapay zekâ arenası kaldırıldı"
+     ]
+    },
+    "it": {
+     "title": "L'esperienza IA ora è una guida al sito con Claude",
+     "items": [
+      "L'esperienza IA ora è solo Claude. Trova per te le funzioni del sito e come usarle",
+      "Risponde solo a domande su questo sito. Le domande vengono inviate a un server e ogni persona ha un limite giornaliero",
+      "tarius, lectus e premus sono ancora disponibili nelle impostazioni IA",
+      "L'arena IA è stata rimossa"
+     ]
+    },
+    "pl": {
+     "title": "Tryb AI to teraz przewodnik po stronie z Claude",
+     "items": [
+      "Tryb AI to teraz tylko Claude. Wyszukuje funkcje strony i podpowiada, jak z nich korzystać",
+      "Odpowiada tylko na pytania o tę stronę. Pytania trafiają na serwer, a każda osoba ma dzienny limit",
+      "tarius, lectus i premus nadal są dostępne w ustawieniach AI",
+      "Arena AI została usunięta"
+     ]
+    },
+    "ar": {
+     "title": "تجربة الذكاء الاصطناعي أصبحت دليلًا للموقع مع Claude",
+     "items": [
+      "أصبحت تجربة الذكاء الاصطناعي تعتمد على Claude فقط. يبحث لك عن ميزات الموقع وطريقة استخدامها",
+      "يجيب فقط عن الأسئلة المتعلقة بهذا الموقع. تُرسل الأسئلة إلى خادم، ولكل شخص حد يومي",
+      "ما زالت tarius وlectus وpremus متاحة في إعدادات الذكاء الاصطناعي",
+      "أُزيلت ساحة منافسة الذكاء الاصطناعي"
+     ]
+    },
+    "nw": {
+     "title": "AI experience is now a Claude site guide",
+     "items": [
+      "The AI experience is now Claude only. It finds the site's features and how to use them for you",
+      "It only answers questions about this site. Questions are sent to a server, and each person has a daily limit",
+      "tarius, lectus and premus are still available in the AI settings",
+      "The AI arena was removed"
+     ]
+    },
+    "gk": {
+     "title": "AI 체험을 Claude 사이트 안내로",
+     "items": [
+      "AI 체험이 Claude 하나로 바뀌었어요. 사이트의 기능과 사용법을 찾아서 알려줘요",
+      "사이트에 관한 질문에만 답해요. 질문은 서버로 보내지고, 사람마다 하루에 물을 수 있는 횟수가 정해져 있어요",
+      "tarius, lectus, premus는 AI 설정에서 그대로 쓸 수 있어요",
+      "AI 대결장은 없앴어요"
+     ]
     }
    }
   },
@@ -43,6 +160,123 @@
       "Each person now has a daily limit (both number of requests and cost), refilled every day at 9 AM Korea time",
       "The link to get an API key is now written at the bottom of the window"
      ]
+    },
+    "es": {
+     "title": "Los ajustes de IA ahora son Claude / FF777 / Gemini",
+     "items": [
+      "La ventana de ajustes de IA ahora tiene Claude, FF777 (tarius, lectus, premus) y Gemini (se quitó OpenAI)",
+      "Claude se puede probar gratis sin clave, y la ventana muestra el uso gratuito restante del mes y lo que aún puedes usar hoy",
+      "Cada persona tiene ahora un límite diario (de solicitudes y de coste), que se renueva cada día a las 9:00, hora de Corea",
+      "El enlace para obtener una clave API ahora aparece al pie de la ventana"
+     ]
+    },
+    "fr": {
+     "title": "Les réglages IA deviennent Claude / FF777 / Gemini",
+     "items": [
+      "La fenêtre des réglages IA propose désormais Claude, FF777 (tarius, lectus, premus) et Gemini (OpenAI a été retiré)",
+      "Claude peut être essayé gratuitement sans clé, et la fenêtre affiche l'usage gratuit restant ce mois-ci et ce que vous pouvez encore utiliser aujourd'hui",
+      "Chaque personne a maintenant une limite quotidienne (nombre de requêtes et coût), réinitialisée chaque jour à 9 h, heure de Corée",
+      "Le lien pour obtenir une clé API figure maintenant en bas de la fenêtre"
+     ]
+    },
+    "de": {
+     "title": "KI-Einstellungen jetzt Claude / FF777 / Gemini",
+     "items": [
+      "Das Fenster der KI-Einstellungen bietet jetzt Claude, FF777 (tarius, lectus, premus) und Gemini (OpenAI wurde entfernt)",
+      "Claude lässt sich ohne Schlüssel kostenlos ausprobieren; das Fenster zeigt das verbleibende Gratiskontingent des Monats und was du heute noch nutzen kannst",
+      "Jede Person hat jetzt ein Tageslimit (Anzahl der Anfragen und Kosten), das täglich um 9 Uhr koreanischer Zeit zurückgesetzt wird",
+      "Der Link zum Holen eines API-Schlüssels steht jetzt unten im Fenster"
+     ]
+    },
+    "ja": {
+     "title": "AI設定をClaude / FF777 / Geminiに整理",
+     "items": [
+      "AI設定ウィンドウがClaude、FF777（tarius・lectus・premus）、Geminiの3つになりました（OpenAIは外しました）",
+      "Claudeはキーなしで「無料で試す」から使えます。今月の残り無料枠と、今日自分が使える量が表示されます",
+      "1人あたりの1日の使用量が決まりました（回数と費用の両方。毎日午前9時（韓国時間）にリセット）",
+      "APIキーを取得できるページへのリンクをウィンドウ下部に載せました"
+     ]
+    },
+    "zh": {
+     "title": "AI 设置整理为 Claude / FF777 / Gemini",
+     "items": [
+      "AI 设置窗口现在只有 Claude、FF777（tarius、lectus、premus）和 Gemini 三项（已移除 OpenAI）",
+      "Claude 无需密钥即可“免费试用”，窗口会显示本月剩余免费额度和你今天还能用多少",
+      "每人每天都有使用上限（次数和费用都有限制），每天韩国时间上午 9 点重置",
+      "获取 API 密钥的链接现在写在窗口底部"
+     ]
+    },
+    "pt": {
+     "title": "Configurações de IA agora são Claude / FF777 / Gemini",
+     "items": [
+      "A janela de configurações de IA agora tem Claude, FF777 (tarius, lectus, premus) e Gemini (o OpenAI foi removido)",
+      "O Claude pode ser testado de graça sem chave, e a janela mostra o uso gratuito restante no mês e quanto você ainda pode usar hoje",
+      "Cada pessoa agora tem um limite diário (de pedidos e de custo), renovado todos os dias às 9h, horário da Coreia",
+      "O link para obter uma chave de API agora aparece no rodapé da janela"
+     ]
+    },
+    "ru": {
+     "title": "Настройки ИИ: теперь Claude / FF777 / Gemini",
+     "items": [
+      "В окне настроек ИИ теперь три варианта: Claude, FF777 (tarius, lectus, premus) и Gemini (OpenAI убран)",
+      "Claude можно попробовать бесплатно без ключа; в окне видно, сколько бесплатного лимита осталось в этом месяце и сколько можно использовать сегодня",
+      "У каждого теперь дневной лимит (по числу запросов и по стоимости), он обновляется каждый день в 9:00 по корейскому времени",
+      "Ссылка для получения API-ключа теперь внизу окна"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ ayarları artık Claude / FF777 / Gemini",
+     "items": [
+      "Yapay zekâ ayarları penceresinde artık Claude, FF777 (tarius, lectus, premus) ve Gemini var (OpenAI kaldırıldı)",
+      "Claude anahtar olmadan ücretsiz denenebilir; pencere bu ay kalan ücretsiz kullanımı ve bugün daha ne kadar kullanabileceğinizi gösterir",
+      "Herkesin artık günlük bir sınırı var (istek sayısı ve maliyet), her gün Kore saatiyle 09.00'da yenilenir",
+      "API anahtarı alma bağlantısı artık pencerenin altında yazıyor"
+     ]
+    },
+    "it": {
+     "title": "Impostazioni IA ora Claude / FF777 / Gemini",
+     "items": [
+      "La finestra delle impostazioni IA ora ha Claude, FF777 (tarius, lectus, premus) e Gemini (OpenAI è stato rimosso)",
+      "Claude si può provare gratis senza chiave, e la finestra mostra l'uso gratuito rimasto questo mese e quanto puoi ancora usare oggi",
+      "Ogni persona ha ora un limite giornaliero (numero di richieste e costo), ripristinato ogni giorno alle 9:00 ora coreana",
+      "Il link per ottenere una chiave API ora è scritto in fondo alla finestra"
+     ]
+    },
+    "pl": {
+     "title": "Ustawienia AI to teraz Claude / FF777 / Gemini",
+     "items": [
+      "Okno ustawień AI ma teraz Claude, FF777 (tarius, lectus, premus) i Gemini (OpenAI usunięto)",
+      "Claude można wypróbować za darmo bez klucza, a okno pokazuje pozostały darmowy limit w tym miesiącu i ile możesz jeszcze użyć dziś",
+      "Każda osoba ma teraz dzienny limit (liczba zapytań i koszt), odnawiany codziennie o 9:00 czasu koreańskiego",
+      "Link do uzyskania klucza API jest teraz na dole okna"
+     ]
+    },
+    "ar": {
+     "title": "إعدادات الذكاء الاصطناعي أصبحت Claude / FF777 / Gemini",
+     "items": [
+      "أصبحت نافذة إعدادات الذكاء الاصطناعي تضم Claude وFF777 (tarius وlectus وpremus) وGemini (أُزيل OpenAI)",
+      "يمكن تجربة Claude مجانًا دون مفتاح، وتعرض النافذة الاستخدام المجاني المتبقي هذا الشهر وما يمكنك استخدامه اليوم",
+      "أصبح لكل شخص حد يومي (لعدد الطلبات والتكلفة معًا)، يتجدد كل يوم الساعة 9 صباحًا بتوقيت كوريا",
+      "رابط الحصول على مفتاح API مكتوب الآن أسفل النافذة"
+     ]
+    },
+    "nw": {
+     "title": "AI settings are now Claude / FF777 / Gemini",
+     "items": [
+      "The AI settings window now has Claude, FF777 (tarius, lectus, premus) and Gemini (OpenAI was removed)",
+      "Claude can be tried for free without a key, and the window shows the free usage left this month and what you can still use today",
+      "Each person now has a daily limit (both number of requests and cost), refilled every day at 9 AM Korea time",
+      "The link to get an API key is now written at the bottom of the window"
+     ]
+    },
+    "gk": {
+     "title": "AI 설정을 Claude / FF777 / Gemini로 정리",
+     "items": [
+      "AI 설정 창이 Claude, FF777(tarius·lectus·premus), Gemini 세 가지로 바뀌었어요 (OpenAI는 뺐어요)",
+      "Claude는 키 없이 '무료로 써보기'로 쓸 수 있어요. 이번 달 남은 무료 사용량과 오늘 내가 쓸 수 있는 양이 보여요",
+      "사람마다 하루 사용량이 정해졌어요 (횟수와 비용 둘 다, 매일 오전 9시에 다시 채워져요)",
+      "API 키 받는 곳 링크를 창 아래쪽에 적었어요"
+     ]
     }
    }
   },
@@ -58,6 +292,84 @@
      "title": "Cloud AI in Docs and Sheet too",
      "items": [
       "The AI features of Fry Docs and Fry Sheet also use the cloud AI (Claude) first"
+     ]
+    },
+    "es": {
+     "title": "IA en la nube también en Docs y Sheet",
+     "items": [
+      "Las funciones de IA de Fry Docs y Fry Sheet también usan primero la IA en la nube (Claude)"
+     ]
+    },
+    "fr": {
+     "title": "L'IA cloud aussi dans Docs et Sheet",
+     "items": [
+      "Les fonctions IA de Fry Docs et Fry Sheet utilisent aussi d'abord l'IA cloud (Claude)"
+     ]
+    },
+    "de": {
+     "title": "Cloud-KI auch in Docs und Sheet",
+     "items": [
+      "Die KI-Funktionen von Fry Docs und Fry Sheet nutzen jetzt ebenfalls zuerst die Cloud-KI (Claude)"
+     ]
+    },
+    "ja": {
+     "title": "クラウドAIをDocs・Sheetにも",
+     "items": [
+      "Fry DocsとFry SheetのAIウィンドウも、クラウドAI（Claude）を優先して使います"
+     ]
+    },
+    "zh": {
+     "title": "Docs 和 Sheet 也用上云端 AI",
+     "items": [
+      "Fry Docs 和 Fry Sheet 的 AI 功能也会优先使用云端 AI（Claude）"
+     ]
+    },
+    "pt": {
+     "title": "IA na nuvem também no Docs e no Sheet",
+     "items": [
+      "Os recursos de IA do Fry Docs e do Fry Sheet também usam primeiro a IA na nuvem (Claude)"
+     ]
+    },
+    "ru": {
+     "title": "Облачный ИИ теперь и в Docs и Sheet",
+     "items": [
+      "Функции ИИ в Fry Docs и Fry Sheet тоже сначала используют облачный ИИ (Claude)"
+     ]
+    },
+    "tr": {
+     "title": "Bulut yapay zekâ artık Docs ve Sheet'te de",
+     "items": [
+      "Fry Docs ve Fry Sheet'in yapay zekâ özellikleri de önce bulut yapay zekâyı (Claude) kullanıyor"
+     ]
+    },
+    "it": {
+     "title": "IA cloud anche in Docs e Sheet",
+     "items": [
+      "Anche le funzioni IA di Fry Docs e Fry Sheet usano prima l'IA cloud (Claude)"
+     ]
+    },
+    "pl": {
+     "title": "AI w chmurze także w Docs i Sheet",
+     "items": [
+      "Funkcje AI w Fry Docs i Fry Sheet też najpierw korzystają z AI w chmurze (Claude)"
+     ]
+    },
+    "ar": {
+     "title": "الذكاء الاصطناعي السحابي في Docs وSheet أيضًا",
+     "items": [
+      "تستخدم ميزات الذكاء الاصطناعي في Fry Docs وFry Sheet أيضًا الذكاء الاصطناعي السحابي (Claude) أولًا"
+     ]
+    },
+    "nw": {
+     "title": "Cloud AI in Docs and Sheet too",
+     "items": [
+      "The AI features of Fry Docs and Fry Sheet also use the cloud AI (Claude) first"
+     ]
+    },
+    "gk": {
+     "title": "클라우드 AI를 Docs·Sheet에도",
+     "items": [
+      "Fry Docs와 Fry Sheet의 AI 창도 클라우드 AI(Claude)를 먼저 써요"
      ]
     }
    }
@@ -78,6 +390,110 @@
       "Fry Code, Score, Video and Lab use the cloud AI (Claude) first, and continue with the chosen AI when the daily limit is used up or there is no connection",
       "In the AI arena, a Claude judge opinion appears after you vote",
       "The developer page (teach) sorts \"wrong\" reports with AI"
+     ]
+    },
+    "es": {
+     "title": "Se añadió la IA en la nube (Claude)",
+     "items": [
+      "Fry Code, Score, Video y Lab usan primero la IA en la nube (Claude) y siguen con la IA elegida cuando se agota el límite diario o no hay conexión",
+      "En la arena de IA, aparece la opinión de un juez Claude después de votar",
+      "La página de desarrolladores (teach) clasifica con IA los avisos de «incorrecto»"
+     ]
+    },
+    "fr": {
+     "title": "Ajout de l'IA cloud (Claude)",
+     "items": [
+      "Fry Code, Score, Video et Lab utilisent d'abord l'IA cloud (Claude), puis passent à l'IA choisie quand la limite quotidienne est atteinte ou sans connexion",
+      "Dans l'arène IA, l'avis d'un juge Claude apparaît après le vote",
+      "La page développeurs (teach) trie les signalements « incorrect » avec l'IA"
+     ]
+    },
+    "de": {
+     "title": "Cloud-KI (Claude) hinzugefügt",
+     "items": [
+      "Fry Code, Score, Video und Lab nutzen zuerst die Cloud-KI (Claude) und wechseln zur gewählten KI, wenn das Tageslimit erreicht ist oder keine Verbindung besteht",
+      "In der KI-Arena erscheint nach der Abstimmung die Einschätzung eines Claude-Schiedsrichters",
+      "Die Entwicklerseite (teach) sortiert „Falsch“-Meldungen mit KI"
+     ]
+    },
+    "ja": {
+     "title": "クラウドAI（Claude）を追加",
+     "items": [
+      "Fry Code・Score・Video・LabでクラウドAI（Claude）を優先して使い、1日の上限に達したり接続できなかったりすると選んだAIに切り替えます",
+      "AI対戦場で投票が終わると、Claude審判の意見が付きます",
+      "開発者ページ（teach）で「間違っています」の報告をAIで分類します"
+     ]
+    },
+    "zh": {
+     "title": "新增云端 AI（Claude）",
+     "items": [
+      "Fry Code、Score、Video 和 Lab 优先使用云端 AI（Claude），当日额度用完或无法连接时改用你选择的 AI",
+      "在 AI 对战场投票结束后，会附上 Claude 裁判的意见",
+      "开发者页面（teach）用 AI 对“有误”反馈进行分类"
+     ]
+    },
+    "pt": {
+     "title": "IA na nuvem (Claude) adicionada",
+     "items": [
+      "Fry Code, Score, Video e Lab usam primeiro a IA na nuvem (Claude) e continuam com a IA escolhida quando o limite diário acaba ou não há conexão",
+      "Na arena de IA, a opinião de um juiz Claude aparece depois do voto",
+      "A página de desenvolvedores (teach) classifica com IA os avisos de “errado”"
+     ]
+    },
+    "ru": {
+     "title": "Добавлен облачный ИИ (Claude)",
+     "items": [
+      "Fry Code, Score, Video и Lab сначала используют облачный ИИ (Claude), а когда дневной лимит исчерпан или нет связи, переходят на выбранный ИИ",
+      "На ИИ-арене после голосования появляется мнение судьи Claude",
+      "Страница разработчика (teach) сортирует жалобы «неверно» с помощью ИИ"
+     ]
+    },
+    "tr": {
+     "title": "Bulut yapay zekâ (Claude) eklendi",
+     "items": [
+      "Fry Code, Score, Video ve Lab önce bulut yapay zekâyı (Claude) kullanır; günlük sınır dolunca veya bağlantı yoksa seçilen yapay zekâ ile devam eder",
+      "Yapay zekâ arenasında oy verdikten sonra bir Claude hakem görüşü çıkar",
+      "Geliştirici sayfası (teach), “yanlış” bildirimlerini yapay zekâ ile sınıflandırır"
+     ]
+    },
+    "it": {
+     "title": "Aggiunta l'IA cloud (Claude)",
+     "items": [
+      "Fry Code, Score, Video e Lab usano prima l'IA cloud (Claude) e proseguono con l'IA scelta quando il limite giornaliero è esaurito o non c'è connessione",
+      "Nell'arena IA, dopo il voto compare il parere di un giudice Claude",
+      "La pagina sviluppatori (teach) classifica con l'IA le segnalazioni “sbagliato”"
+     ]
+    },
+    "pl": {
+     "title": "Dodano AI w chmurze (Claude)",
+     "items": [
+      "Fry Code, Score, Video i Lab najpierw korzystają z AI w chmurze (Claude), a gdy dzienny limit się wyczerpie lub brak połączenia, przechodzą na wybrane AI",
+      "Na arenie AI po głosowaniu pojawia się opinia sędziego Claude",
+      "Strona dla deweloperów (teach) sortuje zgłoszenia „błędne” za pomocą AI"
+     ]
+    },
+    "ar": {
+     "title": "إضافة الذكاء الاصطناعي السحابي (Claude)",
+     "items": [
+      "تستخدم Fry Code وScore وVideo وLab الذكاء الاصطناعي السحابي (Claude) أولًا، وتنتقل إلى الذكاء الاصطناعي المختار عند نفاد الحد اليومي أو انقطاع الاتصال",
+      "في ساحة منافسة الذكاء الاصطناعي، يظهر رأي حَكَم Claude بعد التصويت",
+      "صفحة المطورين (teach) تصنّف بلاغات «خطأ» باستخدام الذكاء الاصطناعي"
+     ]
+    },
+    "nw": {
+     "title": "Cloud AI (Claude) added",
+     "items": [
+      "Fry Code, Score, Video and Lab use the cloud AI (Claude) first, and continue with the chosen AI when the daily limit is used up or there is no connection",
+      "In the AI arena, a Claude judge opinion appears after you vote",
+      "The developer page (teach) sorts \"wrong\" reports with AI"
+     ]
+    },
+    "gk": {
+     "title": "클라우드 AI (Claude) 추가",
+     "items": [
+      "Fry Code·Score·Video·Lab에서 클라우드 AI(Claude)를 먼저 쓰고, 하루 한도가 차거나 연결이 안 되면 고른 AI로 이어 가요",
+      "AI 대결장에서 투표가 끝나면 Claude 심판 의견이 붙어요",
+      "개발자 페이지(teach)에서 틀렸어요를 AI로 분류해요"
      ]
     }
    }

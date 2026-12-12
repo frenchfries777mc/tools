@@ -15,6 +15,84 @@
      "items": [
       "When a document is empty, a \"First time?\" bar appears at the bottom with Open a file and Write with the AI helper. It disappears once you start typing, and the X hides it for good"
      ]
+    },
+    "es": {
+     "title": "Ayuda de inicio en pantallas vacías",
+     "items": [
+      "Cuando un documento está vacío, abajo aparece una barra «¿Primera vez?» con Abrir un archivo y Escribir con el asistente de IA. Desaparece al empezar a escribir, y la X la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Aide au démarrage sur les écrans vides",
+     "items": [
+      "Quand un document est vide, une barre « Première fois ? » apparaît en bas avec Ouvrir un fichier et Écrire avec l'assistant IA. Elle disparaît dès que vous tapez, et le X la masque définitivement"
+     ]
+    },
+    "de": {
+     "title": "Starthinweis bei leerem Bildschirm",
+     "items": [
+      "Bei einem leeren Dokument erscheint unten eine Leiste „Zum ersten Mal hier?“ mit Datei öffnen und Mit dem KI-Assistenten schreiben. Sie verschwindet, sobald du tippst, und das X blendet sie dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "空の画面にスタート案内",
+     "items": [
+      "空の文書を開くと、下に「はじめてですか？」の案内が出ます。ファイルを開く、AIアシスタントで書くをすぐに選べ、文字を書き始めると消えます。✕を押すと次から出ません"
+     ]
+    },
+    "zh": {
+     "title": "空白页面的入门提示",
+     "items": [
+      "打开空白文档时，底部会出现“第一次使用？”提示，可直接选择打开文件或用 AI 助手写作。开始输入后提示消失，点 ✕ 后不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dica de início em telas vazias",
+     "items": [
+      "Quando um documento está vazio, aparece embaixo uma barra “Primeira vez?” com Abrir um arquivo e Escrever com o assistente de IA. Ela some quando você começa a digitar, e o X a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка для начала на пустом экране",
+     "items": [
+      "Когда документ пуст, внизу появляется панель «Впервые здесь?» с кнопками «Открыть файл» и «Писать с ИИ-помощником». Она исчезает, когда вы начинаете печатать, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Boş ekranlarda başlangıç ipucu",
+     "items": [
+      "Belge boşken altta Dosya aç ve Yapay zekâ yardımcısıyla yaz seçenekleriyle bir “İlk kez mi?” çubuğu çıkar. Yazmaya başlayınca kaybolur, X ise onu kalıcı olarak gizler"
+     ]
+    },
+    "it": {
+     "title": "Suggerimento iniziale sulle schermate vuote",
+     "items": [
+      "Quando un documento è vuoto, in basso compare una barra “Prima volta?” con Apri un file e Scrivi con l'assistente IA. Sparisce quando inizi a scrivere, e la X la nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedź na start przy pustym ekranie",
+     "items": [
+      "Gdy dokument jest pusty, na dole pojawia się pasek „Pierwszy raz?” z opcjami Otwórz plik i Pisz z asystentem AI. Znika, gdy zaczniesz pisać, a X ukrywa go na stałe"
+     ]
+    },
+    "ar": {
+     "title": "تلميح للبدء على الشاشات الفارغة",
+     "items": [
+      "عندما يكون المستند فارغًا، يظهر في الأسفل شريط «أول مرة؟» مع خيارَي فتح ملف والكتابة بمساعد الذكاء الاصطناعي. يختفي بمجرد بدء الكتابة، ويخفيه زر ✕ نهائيًا"
+     ]
+    },
+    "nw": {
+     "title": "Start hint on empty screens",
+     "items": [
+      "When a document is empty, a \"First time?\" bar appears at the bottom with Open a file and Write with the AI helper. It disappears once you start typing, and the X hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "빈 화면 시작 안내",
+     "items": [
+      "빈 문서를 열면 아래에 \"처음이세요?\" 안내가 떠요. 파일 열기, AI 도우미로 쓰기를 바로 고를 수 있고, 글을 쓰기 시작하면 사라져요. ✕를 누르면 다시 안 나와요"
+     ]
     }
    }
   },
@@ -32,6 +110,97 @@
      "items": [
       "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
       "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, la rueda del ratón sobre ella ahora la desplaza hacia los lados",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils dépasse la largeur de l'écran, la molette de la souris la fait maintenant défiler sur le côté",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad sie jetzt seitwärts",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in jedem Tool gleich hoch"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横にスクロールできます",
+      "言語選択欄を小さくし、上部バーの高さをすべてのツールでそろえました"
+     ]
+    },
+    "zh": {
+     "title": "使用体验改进",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可横向移动",
+      "语言选择框变小了，顶部栏在每个工具中高度一致"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "O seletor de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçim kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre lateralmente",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in ogni strumento"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، تمرّره عجلة الفأرة فوقه الآن إلى الجانبين",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요"
      ]
     }
    }
@@ -51,6 +220,97 @@
       "Fry Docs now has its own blue accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "Fry Docs ahora tiene su propio color de acento azul, así que cada herramienta se distingue fácilmente",
+      "Los contornos dorados de todos los botones y cuadros ahora son gris suave. El color se mantiene en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "Fry Docs a maintenant sa propre couleur d'accent bleue, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur reste sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Farbe pro Tool und dezentere Rahmen",
+     "items": [
+      "Fry Docs hat jetzt eine eigene Akzentfarbe (Blau), so lässt sich jedes Tool leicht unterscheiden",
+      "Goldene Rahmen an allen Schaltflächen und Feldern sind jetzt hellgrau. Farbe bleibt nur am ausgewählten Tab und an wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Docsのテーマカラーが青になりました。ツールごとに色が違うので、どのツールか一目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。色が残るのは選択中のタブと、保存・実行などの重要なボタンだけです"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更低调",
+     "items": [
+      "Fry Docs 的主题色改为蓝色。每个工具颜色不同，一眼就能分辨",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页以及保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "O Fry Docs agora tem sua própria cor de destaque azul, então cada ferramenta é fácil de identificar",
+      "Os contornos dourados de todos os botões e campos agora são cinza claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Docs теперь свой акцентный цвет — синий, поэтому инструменты легко различать",
+      "Золотые рамки у всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araca özel renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Docs artık kendine ait mavi vurgu rengine sahip; böylece her araç kolayca ayırt edilir",
+      "Tüm düğme ve kutulardaki altın rengi çerçeveler artık açık gri. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalıyor"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Fry Docs ora ha il suo colore di accento blu, così ogni strumento si riconosce subito",
+      "I contorni dorati di tutti i pulsanti e campi ora sono grigio chiaro. Il colore resta sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Kolor dla każdego narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Docs ma teraz własny kolor akcentu (niebieski), dzięki czemu łatwo odróżnić każde narzędzie",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح لـ Fry Docs لون مميز خاص به (أزرق)، فيسهل التمييز بين الأدوات",
+      "أصبحت الحدود الذهبية لكل الأزرار والمربعات رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Docs now has its own blue accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Docs의 대표 색이 파랑으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -66,6 +326,84 @@
      "title": "Tab labels no longer wrap",
      "items": [
       "Ribbon tab labels no longer wrap on narrow screens, and the top bar is slimmer on short screens"
+     ]
+    },
+    "es": {
+     "title": "Las etiquetas de pestañas ya no se parten",
+     "items": [
+      "En pantallas estrechas, las pestañas como Insertar o Diseño ya no se parten en dos líneas. En pantalla horizontal la barra superior es más delgada"
+     ]
+    },
+    "fr": {
+     "title": "Les libellés d'onglets ne passent plus à la ligne",
+     "items": [
+      "Sur les écrans étroits, les onglets comme Insertion ou Mise en page ne passent plus sur deux lignes. En mode paysage, la barre du haut est plus fine"
+     ]
+    },
+    "de": {
+     "title": "Tab-Beschriftungen brechen nicht mehr um",
+     "items": [
+      "Auf schmalen Bildschirmen brechen Tabs wie Einfügen oder Layout nicht mehr in zwei Zeilen um. Im Querformat ist die obere Leiste schmaler"
+     ]
+    },
+    "ja": {
+     "title": "タブの文字の折り返しを修正",
+     "items": [
+      "狭い画面で「挿入」「レイアウト」などのタブの文字が2行に折り返していたのを直しました。横向きの画面では上部バーがより細くなります"
+     ]
+    },
+    "zh": {
+     "title": "修复标签页文字换行",
+     "items": [
+      "修复了窄屏上“插入”“布局”等标签页文字折成两行的问题。横屏时顶部栏更窄"
+     ]
+    },
+    "pt": {
+     "title": "Rótulos das abas não quebram mais de linha",
+     "items": [
+      "Em telas estreitas, abas como Inserir e Layout não quebram mais em duas linhas. Na tela deitada, a barra superior é mais fina"
+     ]
+    },
+    "ru": {
+     "title": "Подписи вкладок больше не переносятся",
+     "items": [
+      "На узких экранах вкладки вроде «Вставка» и «Макет» больше не переносятся на две строки. В горизонтальной ориентации верхняя панель тоньше"
+     ]
+    },
+    "tr": {
+     "title": "Sekme etiketleri artık alt satıra kaymıyor",
+     "items": [
+      "Dar ekranlarda Ekle ve Düzen gibi sekme etiketlerinin iki satıra bölünmesi düzeltildi. Yatay ekranda üst çubuk daha ince"
+     ]
+    },
+    "it": {
+     "title": "Le etichette delle schede non vanno più a capo",
+     "items": [
+      "Sugli schermi stretti, schede come Inserisci e Layout non vanno più su due righe. In orizzontale la barra superiore è più sottile"
+     ]
+    },
+    "pl": {
+     "title": "Etykiety kart nie zawijają się już",
+     "items": [
+      "Na wąskich ekranach karty takie jak Wstawianie czy Układ nie zawijają się już do dwóch linii. W poziomie górny pasek jest cieńszy"
+     ]
+    },
+    "ar": {
+     "title": "لم تعد عناوين التبويبات تنقسم إلى سطرين",
+     "items": [
+      "على الشاشات الضيقة لم تعد تبويبات مثل إدراج وتخطيط تنقسم إلى سطرين. وفي الوضع الأفقي صار الشريط العلوي أنحف"
+     ]
+    },
+    "nw": {
+     "title": "Tab labels no longer wrap",
+     "items": [
+      "Ribbon tab labels no longer wrap on narrow screens, and the top bar is slimmer on short screens"
+     ]
+    },
+    "gk": {
+     "title": "탭 글자 줄바꿈 고침",
+     "items": [
+      "좁은 화면에서 「삽입」, 「레이아웃」 같은 탭 글자가 두 줄로 꺾이던 것을 고쳤어요. 가로 화면에서 위쪽 바가 더 얇아요"
      ]
     }
    }
@@ -85,6 +423,97 @@
       "While editing together, the number of people and their names are shown at the top (each person has a colour)",
       "Other people's mouse pointers appear on the document in their colour with a name tag. Your own pointer is not drawn"
      ]
+    },
+    "es": {
+     "title": "Ver quién está y sus punteros al editar juntos",
+     "items": [
+      "Al editar juntos, arriba se muestran el número de personas y sus nombres (cada persona tiene un color)",
+      "Los punteros de las demás personas aparecen sobre el documento con su color y una etiqueta con su nombre. Tu propio puntero no se dibuja"
+     ]
+    },
+    "fr": {
+     "title": "Voir qui est là et leurs pointeurs pendant l'édition à plusieurs",
+     "items": [
+      "Pendant l'édition à plusieurs, le nombre de personnes et leurs noms s'affichent en haut (chaque personne a sa couleur)",
+      "Les pointeurs des autres personnes apparaissent sur le document avec leur couleur et une étiquette à leur nom. Votre propre pointeur n'est pas dessiné"
+     ]
+    },
+    "de": {
+     "title": "Beim gemeinsamen Bearbeiten sehen, wer da ist, und ihre Mauszeiger",
+     "items": [
+      "Beim gemeinsamen Bearbeiten werden oben die Anzahl der Personen und ihre Namen angezeigt (jede Person hat eine Farbe)",
+      "Die Mauszeiger der anderen erscheinen im Dokument in ihrer Farbe mit Namensschild. Dein eigener Zeiger wird nicht gezeichnet"
+     ]
+    },
+    "ja": {
+     "title": "共同編集中の参加者とマウスポインターを表示",
+     "items": [
+      "共同編集中は、上部に参加人数と名前が表示されます（人ごとに色が違います）",
+      "ほかの人のマウスポインターが、その人の色と名札付きで文書の上に表示されます。自分のポインターは描きません"
+     ]
+    },
+    "zh": {
+     "title": "协同编辑时显示在线成员和鼠标指针",
+     "items": [
+      "协同编辑时，顶部会显示在线人数和名字（每人颜色不同）",
+      "其他人的鼠标指针会以各自的颜色和名字标签显示在文档上。不会另外绘制你自己的指针"
+     ]
+    },
+    "pt": {
+     "title": "Veja quem está presente e seus ponteiros ao editar juntos",
+     "items": [
+      "Ao editar juntos, o número de pessoas e seus nomes aparecem no topo (cada pessoa tem uma cor)",
+      "Os ponteiros das outras pessoas aparecem no documento com a cor delas e uma etiqueta com o nome. Seu próprio ponteiro não é desenhado"
+     ]
+    },
+    "ru": {
+     "title": "Видно, кто в документе, и их указатели при совместном редактировании",
+     "items": [
+      "При совместном редактировании вверху показаны число участников и их имена (у каждого свой цвет)",
+      "Указатели других людей видны в документе — их цветом и с табличкой с именем. Ваш собственный указатель не рисуется"
+     ]
+    },
+    "tr": {
+     "title": "Birlikte düzenlerken kimlerin olduğu ve fare imleçleri görünür",
+     "items": [
+      "Birlikte düzenlerken üstte kişi sayısı ve isimler görünür (her kişinin bir rengi var)",
+      "Diğer kişilerin fare imleçleri belgede kendi renkleri ve isim etiketleriyle görünür. Kendi imleciniz ayrıca çizilmez"
+     ]
+    },
+    "it": {
+     "title": "Vedi chi è presente e i loro puntatori quando modificate insieme",
+     "items": [
+      "Durante la modifica condivisa, in alto compaiono il numero di persone e i loro nomi (ognuno ha un colore)",
+      "I puntatori delle altre persone compaiono sul documento con il loro colore e un'etichetta col nome. Il tuo puntatore non viene disegnato"
+     ]
+    },
+    "pl": {
+     "title": "Widać, kto jest obecny, i ich kursory podczas wspólnej edycji",
+     "items": [
+      "Podczas wspólnej edycji u góry widać liczbę osób i ich imiona (każda osoba ma swój kolor)",
+      "Kursory innych osób są widoczne w dokumencie w ich kolorze, z etykietą z imieniem. Twój własny kursor nie jest rysowany"
+     ]
+    },
+    "ar": {
+     "title": "عرض الموجودين ومؤشرات الفأرة الخاصة بهم أثناء التحرير المشترك",
+     "items": [
+      "أثناء التحرير المشترك يظهر في الأعلى عدد الموجودين وأسماؤهم (لكل شخص لون)",
+      "تظهر مؤشرات فأرة الآخرين على المستند بلونهم مع بطاقة باسمهم. لا يُرسم مؤشرك أنت"
+     ]
+    },
+    "nw": {
+     "title": "Show who is in and their mouse pointers when editing together",
+     "items": [
+      "While editing together, the number of people and their names are shown at the top (each person has a colour)",
+      "Other people's mouse pointers appear on the document in their colour with a name tag. Your own pointer is not drawn"
+     ]
+    },
+    "gk": {
+     "title": "같이 고칠 때 접속자와 마우스 포인터 보이기",
+     "items": [
+      "같이 고치는 중에는 위쪽에 접속자 수와 이름이 보여요 (사람마다 색이 달라요)",
+      "다른 사람의 마우스 포인터가 그 사람 색과 이름표로 문서 위에 보여요. 내 포인터는 따로 그리지 않아요"
+     ]
     }
    }
   },
@@ -100,6 +529,84 @@
      "title": "AI writing uses the cloud AI",
      "items": [
       "AI features such as summarize, continue and rewrite are more accurate with the cloud AI (Claude); they continue with the chosen AI when the daily limit is used up"
+     ]
+    },
+    "es": {
+     "title": "La escritura con IA usa la IA en la nube",
+     "items": [
+      "Funciones de IA como resumir, continuar y reescribir son más precisas con la IA en la nube (Claude); al agotarse el límite siguen con la IA elegida"
+     ]
+    },
+    "fr": {
+     "title": "L'écriture IA passe par l'IA cloud",
+     "items": [
+      "Les fonctions IA comme résumer, continuer et réécrire sont plus précises avec l'IA cloud (Claude) ; une fois la limite atteinte, elles passent à l'IA choisie"
+     ]
+    },
+    "de": {
+     "title": "KI-Schreiben nutzt die Cloud-KI",
+     "items": [
+      "KI-Funktionen wie Zusammenfassen, Weiterschreiben und Umschreiben sind mit der Cloud-KI (Claude) genauer; ist das Limit erreicht, geht es mit der gewählten KI weiter"
+     ]
+    },
+    "ja": {
+     "title": "AIライティングがクラウドAIに",
+     "items": [
+      "要約・続きを書く・書き直しなどのAI機能が、クラウドAI（Claude）でより正確になりました。上限に達すると選んだAIに切り替えます"
+     ]
+    },
+    "zh": {
+     "title": "AI 写作改用云端 AI",
+     "items": [
+      "摘要、续写、改写等 AI 功能使用云端 AI（Claude）后更加准确。额度用完后改用你选择的 AI"
+     ]
+    },
+    "pt": {
+     "title": "A escrita com IA usa a IA na nuvem",
+     "items": [
+      "Recursos de IA como resumir, continuar e reescrever ficaram mais precisos com a IA na nuvem (Claude); quando o limite acaba, continuam com a IA escolhida"
+     ]
+    },
+    "ru": {
+     "title": "ИИ-письмо работает на облачном ИИ",
+     "items": [
+      "Функции ИИ — пересказ, продолжение, переписывание — стали точнее с облачным ИИ (Claude); когда лимит исчерпан, работа продолжается на выбранном ИИ"
+     ]
+    },
+    "tr": {
+     "title": "Yapay zekâ ile yazma artık bulut yapay zekâyı kullanıyor",
+     "items": [
+      "Özetleme, devam ettirme ve yeniden yazma gibi yapay zekâ özellikleri bulut yapay zekâ (Claude) ile daha doğru; sınır dolunca seçilen yapay zekâ ile devam eder"
+     ]
+    },
+    "it": {
+     "title": "La scrittura IA usa l'IA cloud",
+     "items": [
+      "Funzioni IA come riassumi, continua e riscrivi sono più precise con l'IA cloud (Claude); esaurito il limite, proseguono con l'IA scelta"
+     ]
+    },
+    "pl": {
+     "title": "Pisanie z AI korzysta z AI w chmurze",
+     "items": [
+      "Funkcje AI, takie jak streszczanie, kontynuowanie i przepisywanie, są dokładniejsze dzięki AI w chmurze (Claude); po wyczerpaniu limitu działają dalej na wybranym AI"
+     ]
+    },
+    "ar": {
+     "title": "الكتابة بالذكاء الاصطناعي تستخدم الذكاء الاصطناعي السحابي",
+     "items": [
+      "أصبحت ميزات مثل التلخيص والمتابعة وإعادة الصياغة أدق مع الذكاء الاصطناعي السحابي (Claude)، وعند نفاد الحد تنتقل إلى الذكاء الاصطناعي المختار"
+     ]
+    },
+    "nw": {
+     "title": "AI writing uses the cloud AI",
+     "items": [
+      "AI features such as summarize, continue and rewrite are more accurate with the cloud AI (Claude); they continue with the chosen AI when the daily limit is used up"
+     ]
+    },
+    "gk": {
+     "title": "AI 글쓰기가 클라우드 AI로",
+     "items": [
+      "요약·이어 쓰기·고쳐 쓰기 같은 AI 기능이 클라우드 AI(Claude)로 더 정확해졌어요. 한도가 차면 고른 AI로 이어 가요"
      ]
     }
    }

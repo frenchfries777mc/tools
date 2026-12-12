@@ -15,6 +15,84 @@
      "items": [
       "When a drawing is empty, a \"First time?\" bar appears at the bottom with Add a picture and Open a file. It disappears once you draw something, and the X hides it for good"
      ]
+    },
+    "es": {
+     "title": "Ayuda de inicio en pantallas vacías",
+     "items": [
+      "Cuando un dibujo está vacío, abajo aparece una barra «¿Primera vez?» con Añadir una imagen y Abrir un archivo. Desaparece al dibujar algo, y la X la oculta para siempre"
+     ]
+    },
+    "fr": {
+     "title": "Aide au démarrage sur les écrans vides",
+     "items": [
+      "Quand un dessin est vide, une barre « Première fois ? » apparaît en bas avec Ajouter une image et Ouvrir un fichier. Elle disparaît dès que vous dessinez, et le X la masque définitivement"
+     ]
+    },
+    "de": {
+     "title": "Starthinweis bei leerem Bildschirm",
+     "items": [
+      "Bei einer leeren Zeichnung erscheint unten eine Leiste „Zum ersten Mal hier?“ mit Bild hinzufügen und Datei öffnen. Sie verschwindet, sobald du etwas zeichnest, und das X blendet sie dauerhaft aus"
+     ]
+    },
+    "ja": {
+     "title": "空の画面にスタート案内",
+     "items": [
+      "空の絵を開くと、下に「はじめてですか？」の案内が出ます。画像を入れる、ファイルを開くをすぐに選べ、何か描くと消えます。✕を押すと次から出ません"
+     ]
+    },
+    "zh": {
+     "title": "空白页面的入门提示",
+     "items": [
+      "打开空白画布时，底部会出现“第一次使用？”提示，可直接选择插入图片或打开文件。画下任何东西后提示消失，点 ✕ 后不再显示"
+     ]
+    },
+    "pt": {
+     "title": "Dica de início em telas vazias",
+     "items": [
+      "Quando um desenho está vazio, aparece embaixo uma barra “Primeira vez?” com Adicionar uma imagem e Abrir um arquivo. Ela some quando você desenha algo, e o X a esconde de vez"
+     ]
+    },
+    "ru": {
+     "title": "Подсказка для начала на пустом экране",
+     "items": [
+      "Когда рисунок пуст, внизу появляется панель «Впервые здесь?» с кнопками «Добавить картинку» и «Открыть файл». Она исчезает, как только вы что-то нарисуете, а ✕ скрывает её навсегда"
+     ]
+    },
+    "tr": {
+     "title": "Boş ekranlarda başlangıç ipucu",
+     "items": [
+      "Çizim boşken altta Resim ekle ve Dosya aç seçenekleriyle bir “İlk kez mi?” çubuğu çıkar. Bir şey çizince kaybolur, X ise onu kalıcı olarak gizler"
+     ]
+    },
+    "it": {
+     "title": "Suggerimento iniziale sulle schermate vuote",
+     "items": [
+      "Quando un disegno è vuoto, in basso compare una barra “Prima volta?” con Aggiungi un'immagine e Apri un file. Sparisce quando disegni qualcosa, e la X la nasconde per sempre"
+     ]
+    },
+    "pl": {
+     "title": "Podpowiedź na start przy pustym ekranie",
+     "items": [
+      "Gdy rysunek jest pusty, na dole pojawia się pasek „Pierwszy raz?” z opcjami Dodaj obraz i Otwórz plik. Znika, gdy coś narysujesz, a X ukrywa go na stałe"
+     ]
+    },
+    "ar": {
+     "title": "تلميح للبدء على الشاشات الفارغة",
+     "items": [
+      "عندما يكون الرسم فارغًا، يظهر في الأسفل شريط «أول مرة؟» مع خيارَي إضافة صورة وفتح ملف. يختفي بمجرد رسم أي شيء، ويخفيه زر ✕ نهائيًا"
+     ]
+    },
+    "nw": {
+     "title": "Start hint on empty screens",
+     "items": [
+      "When a drawing is empty, a \"First time?\" bar appears at the bottom with Add a picture and Open a file. It disappears once you draw something, and the X hides it for good"
+     ]
+    },
+    "gk": {
+     "title": "빈 화면 시작 안내",
+     "items": [
+      "빈 그림을 열면 아래에 \"처음이세요?\" 안내가 떠요. 그림 넣기, 파일 열기를 바로 고를 수 있고, 뭔가 그리면 사라져요. ✕를 누르면 다시 안 나와요"
+     ]
     }
    }
   },
@@ -35,6 +113,110 @@
       "The language box is smaller, and the top bar has the same height in every tool",
       "You can fold and unfold each section of the right panel (new shape, color palette, line style, and so on) by pressing its title. The choice is remembered"
      ]
+    },
+    "es": {
+     "title": "Mejoras de comodidad",
+     "items": [
+      "Si una barra de herramientas es más ancha que la pantalla, la rueda del ratón sobre ella ahora la desplaza hacia los lados",
+      "El selector de idioma es más pequeño y la barra superior tiene la misma altura en todas las herramientas",
+      "Cada sección del panel derecho (forma nueva, paleta de colores, estilo de línea, etc.) se pliega y despliega pulsando su título. Se recuerda la elección"
+     ]
+    },
+    "fr": {
+     "title": "Améliorations de confort",
+     "items": [
+      "Quand une barre d'outils dépasse la largeur de l'écran, la molette de la souris la fait maintenant défiler sur le côté",
+      "Le sélecteur de langue est plus petit et la barre du haut a la même hauteur dans tous les outils",
+      "Chaque section du panneau de droite (nouvelle forme, palette de couleurs, style de trait, etc.) se replie et se déplie en cliquant sur son titre. Le choix est mémorisé"
+     ]
+    },
+    "de": {
+     "title": "Komfortverbesserungen",
+     "items": [
+      "Ist eine Werkzeugleiste breiter als der Bildschirm, scrollt das Mausrad sie jetzt seitwärts",
+      "Die Sprachauswahl ist kleiner, und die obere Leiste ist in jedem Tool gleich hoch",
+      "Jeder Abschnitt im rechten Bereich (neue Form, Farbpalette, Linienstil usw.) lässt sich per Klick auf den Titel ein- und ausklappen. Die Auswahl wird gespeichert"
+     ]
+    },
+    "ja": {
+     "title": "使いやすさの改善",
+     "items": [
+      "ツールバーが画面より長いときは、その上でマウスホイールを回すと横にスクロールできます",
+      "言語選択欄を小さくし、上部バーの高さをすべてのツールでそろえました",
+      "右パネルの各項目（新しく描く図形、カラーパレット、線のスタイルなど）は、タイトルを押すと折りたたみ・展開できます。折りたたんだ状態は記憶されます"
+     ]
+    },
+    "zh": {
+     "title": "使用体验改进",
+     "items": [
+      "工具栏比屏幕宽时，在上面滚动鼠标滚轮即可横向移动",
+      "语言选择框变小了，顶部栏在每个工具中高度一致",
+      "右侧面板的每个分区（新图形、调色板、线条样式等）点击标题即可折叠或展开。折叠状态会被记住"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de conforto",
+     "items": [
+      "Quando uma barra de ferramentas é mais larga que a tela, a roda do mouse sobre ela agora a rola para os lados",
+      "O seletor de idioma ficou menor e a barra superior tem a mesma altura em todas as ferramentas",
+      "Cada seção do painel direito (nova forma, paleta de cores, estilo de linha etc.) pode ser recolhida e expandida clicando no título. A escolha fica salva"
+     ]
+    },
+    "ru": {
+     "title": "Улучшения удобства",
+     "items": [
+      "Если панель инструментов шире экрана, колесо мыши над ней теперь прокручивает её вбок",
+      "Поле выбора языка стало меньше, а верхняя панель теперь одной высоты во всех инструментах",
+      "Каждый раздел правой панели (новая фигура, палитра, стиль линии и т. д.) сворачивается и разворачивается нажатием на заголовок. Выбор запоминается"
+     ]
+    },
+    "tr": {
+     "title": "Kullanım kolaylığı iyileştirmeleri",
+     "items": [
+      "Araç çubuğu ekrandan genişse, üzerinde fare tekerleğini çevirerek yana kaydırabilirsiniz",
+      "Dil seçim kutusu küçüldü ve üst çubuk her araçta aynı yükseklikte",
+      "Sağ paneldeki her bölüm (yeni şekil, renk paleti, çizgi stili vb.) başlığına basarak katlanıp açılabilir. Seçim hatırlanır"
+     ]
+    },
+    "it": {
+     "title": "Miglioramenti di comodità",
+     "items": [
+      "Se una barra degli strumenti è più larga dello schermo, la rotella del mouse sopra di essa ora la scorre lateralmente",
+      "Il selettore della lingua è più piccolo e la barra superiore ha la stessa altezza in ogni strumento",
+      "Ogni sezione del pannello destro (nuova forma, tavolozza colori, stile linea, ecc.) si comprime ed espande premendo il titolo. La scelta viene ricordata"
+     ]
+    },
+    "pl": {
+     "title": "Usprawnienia wygody",
+     "items": [
+      "Gdy pasek narzędzi jest szerszy niż ekran, kółko myszy nad nim przewija go teraz w bok",
+      "Pole wyboru języka jest mniejsze, a górny pasek ma tę samą wysokość we wszystkich narzędziach",
+      "Każdą sekcję prawego panelu (nowy kształt, paleta kolorów, styl linii itd.) można zwinąć i rozwinąć, klikając jej tytuł. Wybór jest zapamiętywany"
+     ]
+    },
+    "ar": {
+     "title": "تحسينات لسهولة الاستخدام",
+     "items": [
+      "عندما يكون شريط الأدوات أعرض من الشاشة، تمرّره عجلة الفأرة فوقه الآن إلى الجانبين",
+      "أصبح مربع اختيار اللغة أصغر، وصار للشريط العلوي الارتفاع نفسه في كل الأدوات",
+      "يمكن طي كل قسم في اللوحة اليمنى (شكل جديد، لوحة الألوان، نمط الخط، وغيرها) وفتحه بالضغط على عنوانه. ويُحفظ الاختيار"
+     ]
+    },
+    "nw": {
+     "title": "Comfort improvements",
+     "items": [
+      "When a toolbar is wider than the screen, the mouse wheel over it now scrolls it sideways",
+      "The language box is smaller, and the top bar has the same height in every tool",
+      "You can fold and unfold each section of the right panel (new shape, color palette, line style, and so on) by pressing its title. The choice is remembered"
+     ]
+    },
+    "gk": {
+     "title": "편하게 쓰도록 다듬기",
+     "items": [
+      "도구 줄이 화면보다 길면 그 위에서 마우스 휠을 굴려 옆으로 움직일 수 있어요",
+      "언어 선택 칸을 줄이고, 위쪽 바 높이를 도구마다 똑같이 맞췄어요",
+      "오른쪽 패널의 각 항목(새로 그릴 도형, 색 팔레트, 선 모양 등) 제목을 누르면 접고 펼 수 있어요. 접은 상태는 기억해요"
+     ]
     }
    }
   },
@@ -53,6 +235,97 @@
       "Fry Draw now has its own pink accent color, so each tool is easy to tell apart",
       "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
      ]
+    },
+    "es": {
+     "title": "Color por herramienta y bordes más discretos",
+     "items": [
+      "Fry Draw ahora tiene su propio color de acento rosa, así que cada herramienta se distingue fácilmente",
+      "Los contornos dorados de todos los botones y cuadros ahora son gris suave. El color se mantiene en la pestaña seleccionada y en botones clave como Guardar y Ejecutar"
+     ]
+    },
+    "fr": {
+     "title": "Couleur par outil et bordures plus discrètes",
+     "items": [
+      "Fry Draw a maintenant sa propre couleur d'accent rose, pour reconnaître chaque outil d'un coup d'œil",
+      "Les contours dorés de tous les boutons et champs sont maintenant gris clair. La couleur reste sur l'onglet sélectionné et les boutons importants comme Enregistrer et Exécuter"
+     ]
+    },
+    "de": {
+     "title": "Farbe pro Tool und dezentere Rahmen",
+     "items": [
+      "Fry Draw hat jetzt eine eigene Akzentfarbe (Rosa), so lässt sich jedes Tool leicht unterscheiden",
+      "Goldene Rahmen an allen Schaltflächen und Feldern sind jetzt hellgrau. Farbe bleibt nur am ausgewählten Tab und an wichtigen Schaltflächen wie Speichern und Ausführen"
+     ]
+    },
+    "ja": {
+     "title": "ツールごとの色と落ち着いた枠線",
+     "items": [
+      "Fry Drawのテーマカラーがピンクになりました。ツールごとに色が違うので、どのツールか一目でわかります",
+      "すべてのボタンと入力欄の金色の枠線を薄いグレーにしました。色が残るのは選択中のタブと、保存・実行などの重要なボタンだけです"
+     ]
+    },
+    "zh": {
+     "title": "每个工具专属颜色，边框更低调",
+     "items": [
+      "Fry Draw 的主题色改为粉色。每个工具颜色不同，一眼就能分辨",
+      "所有按钮和输入框的金色边框改为浅灰色。只有选中的标签页以及保存、运行等重要按钮保留颜色"
+     ]
+    },
+    "pt": {
+     "title": "Cor por ferramenta e bordas mais discretas",
+     "items": [
+      "O Fry Draw agora tem sua própria cor de destaque rosa, então cada ferramenta é fácil de identificar",
+      "Os contornos dourados de todos os botões e campos agora são cinza claro. A cor fica só na aba selecionada e em botões importantes como Salvar e Executar"
+     ]
+    },
+    "ru": {
+     "title": "Свой цвет у каждого инструмента и более спокойные рамки",
+     "items": [
+      "У Fry Draw теперь свой акцентный цвет — розовый, поэтому инструменты легко различать",
+      "Золотые рамки у всех кнопок и полей стали светло-серыми. Цвет остался только у выбранной вкладки и важных кнопок, таких как «Сохранить» и «Запустить»"
+     ]
+    },
+    "tr": {
+     "title": "Araca özel renk ve daha sade kenarlıklar",
+     "items": [
+      "Fry Draw artık kendine ait pembe vurgu rengine sahip; böylece her araç kolayca ayırt edilir",
+      "Tüm düğme ve kutulardaki altın rengi çerçeveler artık açık gri. Renk yalnızca seçili sekmede ve Kaydet, Çalıştır gibi önemli düğmelerde kalıyor"
+     ]
+    },
+    "it": {
+     "title": "Colore per strumento e bordi più discreti",
+     "items": [
+      "Fry Draw ora ha il suo colore di accento rosa, così ogni strumento si riconosce subito",
+      "I contorni dorati di tutti i pulsanti e campi ora sono grigio chiaro. Il colore resta sulla scheda selezionata e sui pulsanti importanti come Salva ed Esegui"
+     ]
+    },
+    "pl": {
+     "title": "Kolor dla każdego narzędzia i spokojniejsze obramowania",
+     "items": [
+      "Fry Draw ma teraz własny kolor akcentu (różowy), dzięki czemu łatwo odróżnić każde narzędzie",
+      "Złote obramowania wszystkich przycisków i pól są teraz jasnoszare. Kolor zostaje tylko na wybranej karcie i ważnych przyciskach, takich jak Zapisz i Uruchom"
+     ]
+    },
+    "ar": {
+     "title": "لون لكل أداة وحدود أهدأ",
+     "items": [
+      "أصبح لـ Fry Draw لون مميز خاص به (وردي)، فيسهل التمييز بين الأدوات",
+      "أصبحت الحدود الذهبية لكل الأزرار والمربعات رمادية فاتحة. يبقى اللون فقط على التبويب المحدد والأزرار المهمة مثل حفظ وتشغيل"
+     ]
+    },
+    "nw": {
+     "title": "Per-tool color and quieter borders",
+     "items": [
+      "Fry Draw now has its own pink accent color, so each tool is easy to tell apart",
+      "Gold outlines on every button and box are now a soft gray. Color stays on the selected tab and key buttons such as Save and Run"
+     ]
+    },
+    "gk": {
+     "title": "도구별 색과 정돈된 테두리",
+     "items": [
+      "Fry Draw의 대표 색이 분홍으로 바뀌었어요. 도구마다 색이 달라서 어느 도구인지 한눈에 보여요",
+      "모든 단추와 칸의 금색 테두리를 옅은 회색으로 줄였어요. 선택한 탭, 저장·실행 같은 중요한 단추에만 색이 남아요"
+     ]
     }
    }
   },
@@ -68,6 +341,84 @@
      "title": "Sideways phone layout",
      "items": [
       "On a phone held sideways the drawing area is bigger (the panel moves to the right) and the top bar is slimmer"
+     ]
+    },
+    "es": {
+     "title": "Diseño con el móvil en horizontal",
+     "items": [
+      "Con el móvil en horizontal, el área de dibujo ya no es demasiado pequeña (el panel de propiedades pasa a la derecha). La barra superior también es más delgada"
+     ]
+    },
+    "fr": {
+     "title": "Disposition avec le téléphone à l'horizontale",
+     "items": [
+      "Téléphone à l'horizontale, la zone de dessin n'est plus trop petite (le panneau des propriétés passe à droite). La barre du haut est aussi plus fine"
+     ]
+    },
+    "de": {
+     "title": "Layout für Smartphone im Querformat",
+     "items": [
+      "Im Querformat ist die Zeichenfläche nicht mehr zu klein (der Eigenschaftenbereich wandert nach rechts). Auch die obere Leiste ist schmaler"
+     ]
+    },
+    "ja": {
+     "title": "横向き画面のレイアウト",
+     "items": [
+      "スマホを横向きにすると描画エリアが小さすぎた問題を直しました（プロパティ欄が右側に移ります）。上部バーもより細くなりました"
+     ]
+    },
+    "zh": {
+     "title": "横屏布局",
+     "items": [
+      "修复了手机横放时绘图区域过小的问题（属性面板移到右侧）。顶部栏也更窄了"
+     ]
+    },
+    "pt": {
+     "title": "Layout com o celular deitado",
+     "items": [
+      "Com o celular deitado, a área de desenho não fica mais pequena demais (o painel de propriedades vai para a direita). A barra superior também ficou mais fina"
+     ]
+    },
+    "ru": {
+     "title": "Раскладка для телефона в горизонтальном положении",
+     "items": [
+      "В горизонтальном положении телефона область рисования больше не слишком мала (панель свойств переезжает вправо). Верхняя панель тоже тоньше"
+     ]
+    },
+    "tr": {
+     "title": "Yatay telefon düzeni",
+     "items": [
+      "Telefon yatay tutulduğunda çizim alanının çok küçük olması düzeltildi (özellikler paneli sağa geçer). Üst çubuk da daha ince"
+     ]
+    },
+    "it": {
+     "title": "Layout con il telefono in orizzontale",
+     "items": [
+      "Con il telefono in orizzontale l'area di disegno non è più troppo piccola (il pannello proprietà va a destra). Anche la barra superiore è più sottile"
+     ]
+    },
+    "pl": {
+     "title": "Układ dla telefonu w poziomie",
+     "items": [
+      "Przy telefonie w poziomie obszar rysowania nie jest już za mały (panel właściwości przechodzi na prawo). Górny pasek też jest cieńszy"
+     ]
+    },
+    "ar": {
+     "title": "تخطيط الهاتف في الوضع الأفقي",
+     "items": [
+      "عند إمالة الهاتف أفقيًا لم تعد مساحة الرسم صغيرة جدًا (تنتقل لوحة الخصائص إلى اليمين). كما صار الشريط العلوي أنحف"
+     ]
+    },
+    "nw": {
+     "title": "Sideways phone layout",
+     "items": [
+      "On a phone held sideways the drawing area is bigger (the panel moves to the right) and the top bar is slimmer"
+     ]
+    },
+    "gk": {
+     "title": "가로 화면 배치",
+     "items": [
+      "휴대폰을 가로로 눕히면 그림 영역이 너무 작던 것을 고쳤어요 (속성 칸이 오른쪽으로 가요). 위쪽 바도 더 얇아요"
      ]
     }
    }
@@ -86,6 +437,97 @@
      "items": [
       "While editing together, the number of people and their names are shown at the top (each person has a colour)",
       "The mouse pointers of other people looking at the same page appear in their colour with a name tag. Your own pointer is not drawn"
+     ]
+    },
+    "es": {
+     "title": "Ver quién está y sus punteros al editar juntos",
+     "items": [
+      "Al editar juntos, arriba se muestran el número de personas y sus nombres (cada persona tiene un color)",
+      "Los punteros de las demás personas que ven la misma página aparecen con su color y una etiqueta con su nombre. Tu propio puntero no se dibuja"
+     ]
+    },
+    "fr": {
+     "title": "Voir qui est là et leurs pointeurs pendant l'édition à plusieurs",
+     "items": [
+      "Pendant l'édition à plusieurs, le nombre de personnes et leurs noms s'affichent en haut (chaque personne a sa couleur)",
+      "Les pointeurs des autres personnes qui regardent la même page apparaissent avec leur couleur et une étiquette à leur nom. Votre propre pointeur n'est pas dessiné"
+     ]
+    },
+    "de": {
+     "title": "Beim gemeinsamen Bearbeiten sehen, wer da ist, und ihre Mauszeiger",
+     "items": [
+      "Beim gemeinsamen Bearbeiten werden oben die Anzahl der Personen und ihre Namen angezeigt (jede Person hat eine Farbe)",
+      "Die Mauszeiger anderer, die dieselbe Seite ansehen, erscheinen in ihrer Farbe mit Namensschild. Dein eigener Zeiger wird nicht gezeichnet"
+     ]
+    },
+    "ja": {
+     "title": "共同編集中の参加者とマウスポインターを表示",
+     "items": [
+      "共同編集中は、上部に参加人数と名前が表示されます（人ごとに色が違います）",
+      "同じページを見ているほかの人のマウスポインターが、その人の色と名札付きで表示されます。自分のポインターは描きません"
+     ]
+    },
+    "zh": {
+     "title": "协同编辑时显示在线成员和鼠标指针",
+     "items": [
+      "协同编辑时，顶部会显示在线人数和名字（每人颜色不同）",
+      "正在看同一页面的其他人的鼠标指针，会以各自的颜色和名字标签显示。不会另外绘制你自己的指针"
+     ]
+    },
+    "pt": {
+     "title": "Veja quem está presente e seus ponteiros ao editar juntos",
+     "items": [
+      "Ao editar juntos, o número de pessoas e seus nomes aparecem no topo (cada pessoa tem uma cor)",
+      "Os ponteiros das outras pessoas que estão vendo a mesma página aparecem com a cor delas e uma etiqueta com o nome. Seu próprio ponteiro não é desenhado"
+     ]
+    },
+    "ru": {
+     "title": "Видно, кто в документе, и их указатели при совместном редактировании",
+     "items": [
+      "При совместном редактировании вверху показаны число участников и их имена (у каждого свой цвет)",
+      "Указатели других людей, которые смотрят ту же страницу, видны их цветом и с табличкой с именем. Ваш собственный указатель не рисуется"
+     ]
+    },
+    "tr": {
+     "title": "Birlikte düzenlerken kimlerin olduğu ve fare imleçleri görünür",
+     "items": [
+      "Birlikte düzenlerken üstte kişi sayısı ve isimler görünür (her kişinin bir rengi var)",
+      "Aynı sayfaya bakan diğer kişilerin fare imleçleri kendi renkleri ve isim etiketleriyle görünür. Kendi imleciniz ayrıca çizilmez"
+     ]
+    },
+    "it": {
+     "title": "Vedi chi è presente e i loro puntatori quando modificate insieme",
+     "items": [
+      "Durante la modifica condivisa, in alto compaiono il numero di persone e i loro nomi (ognuno ha un colore)",
+      "I puntatori delle altre persone che guardano la stessa pagina compaiono con il loro colore e un'etichetta col nome. Il tuo puntatore non viene disegnato"
+     ]
+    },
+    "pl": {
+     "title": "Widać, kto jest obecny, i ich kursory podczas wspólnej edycji",
+     "items": [
+      "Podczas wspólnej edycji u góry widać liczbę osób i ich imiona (każda osoba ma swój kolor)",
+      "Kursory innych osób oglądających tę samą stronę są widoczne w ich kolorze, z etykietą z imieniem. Twój własny kursor nie jest rysowany"
+     ]
+    },
+    "ar": {
+     "title": "عرض الموجودين ومؤشرات الفأرة الخاصة بهم أثناء التحرير المشترك",
+     "items": [
+      "أثناء التحرير المشترك يظهر في الأعلى عدد الموجودين وأسماؤهم (لكل شخص لون)",
+      "تظهر مؤشرات فأرة الآخرين الذين يشاهدون الصفحة نفسها بلونهم مع بطاقة باسمهم. لا يُرسم مؤشرك أنت"
+     ]
+    },
+    "nw": {
+     "title": "Show who is in and their mouse pointers when editing together",
+     "items": [
+      "While editing together, the number of people and their names are shown at the top (each person has a colour)",
+      "The mouse pointers of other people looking at the same page appear in their colour with a name tag. Your own pointer is not drawn"
+     ]
+    },
+    "gk": {
+     "title": "같이 고칠 때 접속자와 마우스 포인터 보이기",
+     "items": [
+      "같이 고치는 중에는 위쪽에 접속자 수와 이름이 보여요 (사람마다 색이 달라요)",
+      "같은 페이지를 보고 있는 다른 사람의 마우스 포인터가 그 사람 색과 이름표로 보여요. 내 포인터는 따로 그리지 않아요"
      ]
     }
    }
@@ -1457,6 +1899,123 @@
       "Edit group contents lets you work inside a regular group without ungrouping",
       "Symbols are covered by undo, autosave and project files; you can rename them or detach a copy from its symbol"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 13: símbolos y edición dentro de grupos",
+     "items": [
+      "Símbolos: selecciona formas y elige Crear símbolo; luego coloca tantas copias como quieras desde la lista de símbolos bajo la pestaña Capas",
+      "Edita un símbolo una vez y todas las copias colocadas se actualizan. Haz doble clic en un grupo o pulsa Editar símbolo para entrar, y Terminar edición arriba para salir",
+      "Editar contenido del grupo te deja trabajar dentro de un grupo normal sin desagruparlo",
+      "Los símbolos se guardan con deshacer, autoguardado y archivos de proyecto; puedes renombrarlos o separar una copia de su símbolo"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 13 : symboles et édition dans les groupes",
+     "items": [
+      "Symboles : sélectionnez des formes et choisissez Créer un symbole, puis placez autant de copies que vous voulez depuis la liste des symboles sous l'onglet Calques",
+      "Modifiez un symbole une fois et toutes les copies placées se mettent à jour. Double-cliquez sur un groupe ou cliquez sur Modifier le symbole pour y entrer, et sur Terminer la modification en haut pour en sortir",
+      "Modifier le contenu du groupe permet de travailler dans un groupe ordinaire sans le dissocier",
+      "Les symboles sont pris en charge par l'annulation, l'enregistrement auto et les fichiers projet ; vous pouvez les renommer ou détacher une copie de son symbole"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 13: Symbole und Bearbeiten in Gruppen",
+     "items": [
+      "Symbole: Formen auswählen und Symbol erstellen wählen, dann beliebig viele Kopien aus der Symbolliste unter dem Tab Ebenen platzieren",
+      "Ein Symbol einmal bearbeiten, und alle platzierten Kopien ändern sich mit. Doppelklick auf eine Gruppe oder Symbol bearbeiten öffnet sie, Bearbeitung beenden oben schließt sie",
+      "Gruppeninhalt bearbeiten erlaubt Arbeiten in einer normalen Gruppe, ohne sie aufzulösen",
+      "Symbole werden von Rückgängig, automatischem Speichern und Projektdateien erfasst; du kannst sie umbenennen oder eine Kopie vom Symbol lösen"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 13：シンボルとグループ内編集",
+     "items": [
+      "シンボル：図形を選んで「シンボルにする」を押すとシンボルになります。レイヤータブ下の一覧から「配置」でいくつでも置けます",
+      "シンボル編集：シンボルを1つ直すと、配置したすべてのコピーが一緒に変わります。グループをダブルクリックするか「シンボルを編集」を押すと中に入り、上部の「編集を終える」で出ます",
+      "「グループ内編集」で、通常のグループの中の図形もグループを解除せずに直接編集できます",
+      "シンボルは元に戻す、自動保存、プロジェクトファイルにそのまま保存されます。名前を変えたり、シンボルから切り離したりもできます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 13：符号与组内编辑",
+     "items": [
+      "符号：选中图形后点击“创建符号”即可变为符号。可在图层标签页下方的列表中用“放置”放任意多个",
+      "编辑符号：修改一个符号，所有已放置的副本都会同步变化。双击编组或点击“编辑符号”进入编组，点击顶部“完成编辑”退出",
+      "用“组内编辑”可以不取消编组，直接修改普通编组里的图形",
+      "符号会完整保留在撤销、自动保存和项目文件中。也可以重命名，或将副本与符号分离"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 13: símbolos e edição dentro de grupos",
+     "items": [
+      "Símbolos: selecione formas e escolha Criar símbolo; depois coloque quantas cópias quiser pela lista de símbolos na aba Camadas",
+      "Edite um símbolo uma vez e todas as cópias colocadas são atualizadas. Clique duas vezes em um grupo ou em Editar símbolo para entrar, e em Concluir edição no topo para sair",
+      "Editar conteúdo do grupo permite trabalhar dentro de um grupo comum sem desagrupar",
+      "Os símbolos são salvos com desfazer, salvamento automático e arquivos de projeto; dá para renomeá-los ou desvincular uma cópia do símbolo"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 13: символы и редактирование внутри групп",
+     "items": [
+      "Символы: выделите фигуры и выберите «Сделать символом», затем размещайте сколько угодно копий из списка символов под вкладкой «Слои»",
+      "Измените символ один раз — обновятся все размещённые копии. Двойной щелчок по группе или «Редактировать символ» — вход внутрь, «Завершить редактирование» вверху — выход",
+      "«Редактировать внутри группы» позволяет работать внутри обычной группы, не разгруппировывая её",
+      "Символы сохраняются в отмене действий, автосохранении и файлах проекта; их можно переименовать или отвязать копию от символа"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 13: semboller ve grup içi düzenleme",
+     "items": [
+      "Semboller: şekilleri seçip Sembol yap'a basın, ardından Katmanlar sekmesinin altındaki sembol listesinden istediğiniz kadar kopya yerleştirin",
+      "Bir sembolü bir kez düzenleyin, yerleştirilmiş tüm kopyalar güncellenir. İçine girmek için gruba çift tıklayın veya Sembolü düzenle'ye basın, çıkmak için üstteki Düzenlemeyi bitir'e basın",
+      "Grup içeriğini düzenle ile normal bir grubun içinde grubu çözmeden çalışabilirsiniz",
+      "Semboller geri alma, otomatik kaydetme ve proje dosyalarında korunur; yeniden adlandırabilir veya bir kopyayı sembolünden ayırabilirsiniz"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 13: simboli e modifica nei gruppi",
+     "items": [
+      "Simboli: seleziona delle forme e scegli Crea simbolo, poi posiziona quante copie vuoi dall'elenco dei simboli sotto la scheda Livelli",
+      "Modifica un simbolo una volta e tutte le copie posizionate si aggiornano. Fai doppio clic su un gruppo o premi Modifica simbolo per entrare, e Termina modifica in alto per uscire",
+      "Modifica contenuto del gruppo permette di lavorare dentro un gruppo normale senza separarlo",
+      "I simboli sono coperti da annulla, salvataggio automatico e file di progetto; puoi rinominarli o staccare una copia dal suo simbolo"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 13: symbole i edycja wewnątrz grup",
+     "items": [
+      "Symbole: zaznacz kształty i wybierz Utwórz symbol, a potem wstawiaj dowolnie wiele kopii z listy symboli pod kartą Warstwy",
+      "Edytuj symbol raz, a wszystkie wstawione kopie się zaktualizują. Kliknij dwukrotnie grupę lub Edytuj symbol, aby wejść, i Zakończ edycję u góry, aby wyjść",
+      "Edycja zawartości grupy pozwala pracować w zwykłej grupie bez rozgrupowywania",
+      "Symbole obejmuje cofanie, autozapis i pliki projektu; można zmieniać ich nazwy lub odłączyć kopię od symbolu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 13: الرموز والتحرير داخل المجموعات",
+     "items": [
+      "الرموز: حدّد أشكالًا واختر إنشاء رمز، ثم ضع ما تشاء من النسخ من قائمة الرموز أسفل تبويب الطبقات",
+      "عدّل الرمز مرة واحدة فتتحدث كل النسخ الموضوعة. انقر نقرًا مزدوجًا على مجموعة أو اضغط تحرير الرمز للدخول، وإنهاء التحرير في الأعلى للخروج",
+      "يتيح تحرير محتوى المجموعة العمل داخل مجموعة عادية دون فك تجميعها",
+      "تُحفظ الرموز مع التراجع والحفظ التلقائي وملفات المشروع، ويمكنك إعادة تسميتها أو فصل نسخة عن رمزها"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 13: symbols and group edit mode",
+     "items": [
+      "Symbols: select shapes and choose Make symbol, then place as many copies as you like from the symbol list under the Layers tab",
+      "Edit a symbol once and every placed copy updates. Double-click a group or press Edit symbol to enter it, and Finish editing at the top to leave",
+      "Edit group contents lets you work inside a regular group without ungrouping",
+      "Symbols are covered by undo, autosave and project files; you can rename them or detach a copy from its symbol"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 13: 심볼과 묶음 안 고치기",
+     "items": [
+      "심볼: 도형을 골라 '심볼로 만들기'를 누르면 심볼이 돼요. 레이어 탭 아래 목록에서 '놓기'로 몇 개든 놓을 수 있어요",
+      "심볼 고치기: 심볼 하나를 고치면 놓아 둔 모든 복사본이 같이 바뀌어요. 묶음을 두 번 누르거나 '심볼 고치기'를 누르면 묶음 안으로 들어가고, 위쪽 '고치기 끝내기'로 나와요",
+      "'묶음 안 고치기'로 일반 묶음 안의 도형도 풀지 않고 바로 고칠 수 있어요",
+      "심볼은 되돌리기, 자동 저장, 프로젝트 파일에 그대로 저장돼요. 이름을 바꾸거나 심볼에서 떼어낼 수도 있어요"
+     ]
     }
    }
   },
@@ -1479,6 +2038,123 @@
       "Canvas size list: SNS, screen, paper (A3 to business card) and icon presets, plus swap width and height",
       "Fixed some contours being misjoined in image trace"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 12: tiradores de degradado, texto a contornos, tamaños predefinidos",
+     "items": [
+      "Tiradores de degradado: selecciona una forma con relleno degradado para ver tiradores en el lienzo. Arrastra el inicio/fin de un degradado lineal para cambiar la dirección (Mayús: de 15 en 15 grados), o el centro y el radio de uno radial",
+      "Convertir texto en contornos: convierte el texto en una forma con puntos editables, conservando relleno, efectos y sombra",
+      "Lista de tamaños de lienzo: predefinidos para redes sociales, pantalla, papel (de A3 a tarjeta de visita) e iconos, y cambio entre ancho y alto",
+      "Se corrigieron contornos mal unidos al vectorizar imágenes"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 12 : poignées de dégradé, texte en contours, formats prédéfinis",
+     "items": [
+      "Poignées de dégradé : sélectionnez une forme remplie d'un dégradé pour afficher des poignées sur le canevas. Faites glisser le début/la fin d'un dégradé linéaire pour changer sa direction (Maj : par pas de 15 degrés), ou le centre et le rayon d'un dégradé radial",
+      "Convertir le texte en contours : transforme le texte en forme aux points modifiables, en gardant remplissage, effets et ombre",
+      "Liste de tailles de canevas : formats réseaux sociaux, écran, papier (du A3 à la carte de visite) et icônes, avec inversion largeur/hauteur",
+      "Correction de contours mal raccordés lors de la vectorisation d'images"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 12: Verlaufsgriffe, Text in Pfade, Größenvorlagen",
+     "items": [
+      "Verlaufsgriffe: Wähle eine Form mit Verlaufsfüllung, um Griffe auf der Zeichenfläche zu erhalten. Ziehe Start/Ende eines linearen Verlaufs, um die Richtung zu ändern (Umschalt: 15-Grad-Schritte), oder Mitte und Radius eines radialen",
+      "Text in Pfade umwandeln: Text wird zu einer Form mit bearbeitbaren Punkten, Füllung, Effekte und Schatten bleiben erhalten",
+      "Liste der Zeichenflächengrößen: Vorlagen für Social Media, Bildschirm, Papier (A3 bis Visitenkarte) und Icons, dazu Breite und Höhe tauschen",
+      "Fehlerhaft verbundene Konturen beim Bildnachzeichnen behoben"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 12：グラデーションハンドル、文字のアウトライン化、サイズ一覧",
+     "items": [
+      "グラデーションハンドル：グラデーションで塗った図形を選ぶと、キャンバスにハンドルが出ます。線形は始点・終点をドラッグして向きを変え（Shift：15度ずつ）、円形は中心と半径をドラッグします",
+      "文字をアウトライン図形に変換：文字を点を編集できる図形に変えます。色・影などの装飾はそのまま引き継ぎます",
+      "キャンバスサイズ一覧：SNS、画面、用紙（A3〜名刺）、アイコンのサイズを一覧から選び、縦横を入れ替えられます",
+      "ベクター化で一部の輪郭がずれていた問題を直しました"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 12：渐变手柄、文字转轮廓、尺寸列表",
+     "items": [
+      "渐变手柄：选中填充了渐变的图形，画布上会出现手柄。线性渐变拖动起点和终点改变方向（Shift：每次 15 度），径向渐变拖动中心和半径",
+      "文字转轮廓：把文字转换为可编辑锚点的图形，保留颜色、效果和阴影",
+      "画布尺寸列表：从列表中选择社交媒体、屏幕、纸张（A3 到名片）和图标尺寸，并可互换宽高",
+      "修复了图像描摹中部分轮廓错位的问题"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 12: alças de degradê, texto em contornos, tamanhos predefinidos",
+     "items": [
+      "Alças de degradê: selecione uma forma com preenchimento em degradê para ver alças na tela. Arraste o início/fim de um degradê linear para mudar a direção (Shift: de 15 em 15 graus), ou o centro e o raio de um radial",
+      "Converter texto em contornos: transforma o texto em uma forma com pontos editáveis, mantendo preenchimento, efeitos e sombra",
+      "Lista de tamanhos de tela: predefinições para redes sociais, tela, papel (de A3 a cartão de visita) e ícones, além de trocar largura e altura",
+      "Corrigidos contornos mal ligados na vetorização de imagens"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 12: маркеры градиента, текст в контуры, готовые размеры",
+     "items": [
+      "Маркеры градиента: выделите фигуру с градиентной заливкой — на холсте появятся маркеры. У линейного градиента перетаскивайте начало и конец, чтобы сменить направление (Shift — шаг 15 градусов), у радиального — центр и радиус",
+      "Преобразовать текст в контуры: текст становится фигурой с редактируемыми точками, заливка, эффекты и тень сохраняются",
+      "Список размеров холста: заготовки для соцсетей, экрана, бумаги (от A3 до визитки) и иконок, плюс смена ширины и высоты местами",
+      "Исправлены неправильно соединённые контуры при векторизации изображения"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 12: degrade tutamaçları, metni anahatlara çevirme, boyut listesi",
+     "items": [
+      "Degrade tutamaçları: degrade dolgulu bir şekli seçince tuvalde tutamaçlar çıkar. Doğrusal degradenin başlangıç/bitişini sürükleyerek yönü değiştirin (Shift: 15 derecelik adımlar), dairesel degradede merkezi ve yarıçapı sürükleyin",
+      "Metni anahatlara dönüştür: metni noktaları düzenlenebilir bir şekle çevirir; dolgu, efektler ve gölge korunur",
+      "Tuval boyutu listesi: sosyal medya, ekran, kâğıt (A3'ten kartvizite) ve simge boyutları, ayrıca genişlik ile yüksekliği değiştirme",
+      "Görüntüyü vektöre çevirmede bazı kontürlerin yanlış birleşmesi düzeltildi"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 12: maniglie del gradiente, testo in contorni, formati predefiniti",
+     "items": [
+      "Maniglie del gradiente: seleziona una forma con riempimento sfumato per vedere le maniglie sulla tela. Trascina inizio/fine di un gradiente lineare per cambiarne la direzione (Maiusc: a passi di 15 gradi), oppure centro e raggio di uno radiale",
+      "Converti testo in contorni: trasforma il testo in una forma con punti modificabili, mantenendo riempimento, effetti e ombra",
+      "Elenco dimensioni della tela: formati per social, schermo, carta (da A3 a biglietto da visita) e icone, più lo scambio tra larghezza e altezza",
+      "Corretti alcuni contorni uniti male nella vettorizzazione delle immagini"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 12: uchwyty gradientu, tekst na kontury, gotowe rozmiary",
+     "items": [
+      "Uchwyty gradientu: zaznacz kształt z wypełnieniem gradientowym, a na płótnie pojawią się uchwyty. Przeciągnij początek/koniec gradientu liniowego, aby zmienić kierunek (Shift: co 15 stopni), albo środek i promień gradientu radialnego",
+      "Zamień tekst na kontury: tekst staje się kształtem z edytowalnymi punktami, z zachowaniem wypełnienia, efektów i cienia",
+      "Lista rozmiarów płótna: gotowe formaty dla mediów społecznościowych, ekranu, papieru (od A3 do wizytówki) i ikon, plus zamiana szerokości z wysokością",
+      "Poprawiono źle połączone kontury przy wektoryzacji obrazu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 12: مقابض التدرج، تحويل النص إلى مخططات، قائمة المقاسات",
+     "items": [
+      "مقابض التدرج: حدّد شكلًا مملوءًا بتدرج لتظهر مقابض على اللوحة. اسحب بداية ونهاية التدرج الخطي لتغيير الاتجاه (Shift: بخطوات 15 درجة)، أو مركز التدرج الدائري ونصف قطره",
+      "تحويل النص إلى مخططات: يحوّل النص إلى شكل بنقاط قابلة للتعديل مع الاحتفاظ بالتعبئة والتأثيرات والظل",
+      "قائمة مقاسات اللوحة: مقاسات جاهزة لوسائل التواصل والشاشة والورق (من A3 إلى بطاقة العمل) والأيقونات، مع تبديل العرض والارتفاع",
+      "إصلاح بعض الحواف التي كانت تتصل بشكل خاطئ عند تحويل الصورة إلى متجه"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 12: gradient handles, text to outlines, size presets",
+     "items": [
+      "Gradient handles: select a gradient-filled shape to get on-canvas handles. Drag the start/end of a linear gradient to change direction (Shift snaps to 15 degrees), or the centre and radius of a radial one",
+      "Convert text to outlines: turn text into an editable path shape, keeping fill, effects and shadow",
+      "Canvas size list: SNS, screen, paper (A3 to business card) and icon presets, plus swap width and height",
+      "Fixed some contours being misjoined in image trace"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 12: 그라데이션 손잡이, 글자 윤곽선, 크기 목록",
+     "items": [
+      "그라데이션 손잡이: 그라데이션을 칠한 도형을 고르면 캔버스에 손잡이가 나와요. 선형은 시작·끝 점을 끌어 방향을 바꾸고(Shift: 15도씩), 원형은 가운데와 반지름을 끌어요",
+      "글자 윤곽선 도형으로 바꾸기: 글자를 점을 고칠 수 있는 도형으로 바꿔요. 색·그림자 같은 꾸밈은 그대로 가져가요",
+      "캔버스 크기 목록: SNS, 화면, 종이(A3~명함), 아이콘 크기를 목록에서 고르고 가로↔세로를 바꿔요",
+      "벡터로 따기에서 일부 윤곽이 어긋나던 문제를 고쳤어요"
+     ]
     }
    }
   },
@@ -1500,6 +2176,123 @@
       "Shape library: draw 16 shapes such as speech bubble, gear and ring by dragging",
       "Trace image to vector: convert a placed picture into shapes with threshold, levels and simplify controls",
       "Select similar: pick all shapes with the same colour or type at once"
+     ]
+    },
+    "es": {
+     "title": "Fry Draw 11: pincel, biblioteca de formas, vectorizar imagen, seleccionar similares",
+     "items": [
+      "Herramienta pincel: el trazo engrosa si vas despacio y adelgaza si vas rápido, respeta la presión del lápiz y puede afinarse en ambos extremos",
+      "Biblioteca de formas: dibuja arrastrando 16 formas como bocadillo, engranaje y anillo",
+      "Vectorizar imagen: convierte en formas el contorno de una imagen colocada, ajustando umbral, niveles y simplificación",
+      "Seleccionar similares: elige de una vez todas las formas del mismo color o tipo"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 11 : pinceau, bibliothèque de formes, vectorisation, sélection similaire",
+     "items": [
+      "Outil pinceau : le trait s'épaissit lentement et s'affine vite, tient compte de la pression du stylet et peut s'effiler aux deux extrémités",
+      "Bibliothèque de formes : dessinez en glissant 16 formes comme bulle, engrenage et anneau",
+      "Vectoriser une image : convertit les contours d'une image placée en formes, avec seuil, niveaux et simplification réglables",
+      "Sélection similaire : sélectionne d'un coup toutes les formes de même couleur ou de même type"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 11: Pinsel, Formenbibliothek, Bild nachzeichnen, Ähnliches auswählen",
+     "items": [
+      "Pinselwerkzeug: Striche werden langsam dicker und schnell dünner, berücksichtigen Stiftdruck und können an beiden Enden spitz zulaufen",
+      "Formenbibliothek: 16 Formen wie Sprechblase, Zahnrad und Ring per Ziehen zeichnen",
+      "Bild in Vektoren nachzeichnen: Konturen eines eingefügten Bildes mit Schwellenwert, Stufen und Vereinfachung in Formen umwandeln",
+      "Ähnliches auswählen: alle Formen mit gleicher Farbe oder gleichem Typ auf einmal wählen"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 11：ブラシ、図形ライブラリ、ベクター化、似た図形を選択",
+     "items": [
+      "ブラシツール：ゆっくり描くと太く、速く描くと細くなります。ペンの筆圧も反映し、始点と終点を細くとがらせることもできます",
+      "図形ライブラリ：吹き出し・歯車・リングなど16種類の図形をドラッグで描けます",
+      "画像をベクター化：読み込んだ画像の輪郭を、しきい値・段階・単純化の度合いを決めて図形に変えます",
+      "似た図形を選択：同じ色・同じ種類の図形をまとめて選びます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 11：画笔、图形库、图像描摹、选择相似对象",
+     "items": [
+      "画笔工具：画得慢线条变粗，画得快变细；支持笔压，两端可设置为尖头",
+      "图形库：拖动即可绘制对话气泡、齿轮、圆环等 16 种图形",
+      "图像描摹为矢量：设定阈值、层级和简化程度，把导入图片的轮廓转换为图形",
+      "选择相似对象：一次选中颜色相同或类型相同的所有图形"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 11: pincel, biblioteca de formas, vetorizar imagem, selecionar semelhantes",
+     "items": [
+      "Ferramenta pincel: o traço engrossa devagar e afina rápido, respeita a pressão da caneta e pode afinar nas duas pontas",
+      "Biblioteca de formas: desenhe arrastando 16 formas como balão de fala, engrenagem e anel",
+      "Vetorizar imagem: converte o contorno de uma imagem inserida em formas, com limiar, níveis e simplificação ajustáveis",
+      "Selecionar semelhantes: escolhe de uma vez todas as formas da mesma cor ou do mesmo tipo"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 11: кисть, библиотека фигур, векторизация, выбор похожих",
+     "items": [
+      "Кисть: при медленном движении линия толще, при быстром — тоньше; учитывает нажим пера и может сужаться на обоих концах",
+      "Библиотека фигур: 16 фигур — облачко реплики, шестерёнка, кольцо и другие — рисуются перетаскиванием",
+      "Векторизация изображения: контуры вставленной картинки превращаются в фигуры с настройкой порога, уровней и упрощения",
+      "Выбрать похожие: сразу выделяет все фигуры того же цвета или типа"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 11: fırça, şekil kitaplığı, görüntüyü vektöre çevirme, benzerleri seçme",
+     "items": [
+      "Fırça aracı: yavaş çizince kalınlaşır, hızlı çizince incelir; kalem basıncını algılar ve iki ucu sivriltilebilir",
+      "Şekil kitaplığı: konuşma balonu, dişli ve halka gibi 16 şekli sürükleyerek çizin",
+      "Görüntüyü vektöre çevir: yerleştirilen resmin kontürlerini eşik, seviye ve sadeleştirme ayarlarıyla şekle dönüştürür",
+      "Benzerleri seç: aynı renkteki veya aynı türdeki tüm şekilleri tek seferde seçer"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 11: pennello, libreria di forme, vettorizzazione, seleziona simili",
+     "items": [
+      "Strumento pennello: il tratto si ispessisce lentamente e si assottiglia velocemente, rispetta la pressione della penna e può assottigliarsi alle estremità",
+      "Libreria di forme: disegna trascinando 16 forme come fumetto, ingranaggio e anello",
+      "Vettorizza immagine: converte in forme i contorni di un'immagine inserita, con soglia, livelli e semplificazione regolabili",
+      "Seleziona simili: sceglie in una volta tutte le forme dello stesso colore o tipo"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 11: pędzel, biblioteka kształtów, wektoryzacja, zaznacz podobne",
+     "items": [
+      "Narzędzie pędzel: wolny ruch daje grubszą linię, szybki cieńszą; uwzględnia nacisk pióra i może zwężać się na obu końcach",
+      "Biblioteka kształtów: rysuj przeciąganiem 16 kształtów, takich jak dymek, koło zębate i pierścień",
+      "Wektoryzacja obrazu: zamienia kontury wstawionego obrazu na kształty z regulacją progu, poziomów i uproszczenia",
+      "Zaznacz podobne: wybiera naraz wszystkie kształty o tym samym kolorze lub typie"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 11: الفرشاة، مكتبة الأشكال، تحويل الصورة إلى متجه، تحديد المتشابه",
+     "items": [
+      "أداة الفرشاة: يزداد سمك الخط مع البطء ويرقّ مع السرعة، وتراعي ضغط القلم، ويمكن جعل طرفيها مدببين",
+      "مكتبة الأشكال: ارسم بالسحب 16 شكلًا مثل فقاعة الكلام والترس والحلقة",
+      "تحويل الصورة إلى متجه: يحوّل حواف الصورة المُدرجة إلى أشكال مع ضبط العتبة والمستويات ودرجة التبسيط",
+      "تحديد المتشابه: يحدد دفعة واحدة كل الأشكال ذات اللون نفسه أو النوع نفسه"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 11: brush, shape library, image trace, select similar",
+     "items": [
+      "Brush tool: strokes get thicker when slow and thinner when fast, respect pen pressure, and can taper at both ends",
+      "Shape library: draw 16 shapes such as speech bubble, gear and ring by dragging",
+      "Trace image to vector: convert a placed picture into shapes with threshold, levels and simplify controls",
+      "Select similar: pick all shapes with the same colour or type at once"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 11: 붓, 도형 모음, 벡터로 따기, 비슷한 도형 고르기",
+     "items": [
+      "붓 도구: 천천히 그으면 굵고 빠르게 그으면 가늘어져요. 펜은 누르는 힘도 반영하고, 처음과 끝을 뾰족하게 할 수 있어요",
+      "도형 모음: 말풍선·톱니·고리 등 16가지 도형을 끌어서 그려요",
+      "그림 벡터로 따기: 불러온 그림의 윤곽을 기준·단계·단순화 정도를 정해 도형으로 바꿔요",
+      "비슷한 도형 고르기: 같은 색·같은 종류의 도형을 한 번에 골라요"
      ]
     }
    }
@@ -1527,6 +2320,149 @@
       "Show all and Unlock all buttons in the Layers tab",
       "Pages and colour adjustments are saved with SVG and project files"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 10: varias páginas, ajustes de color, zoom con dos dedos",
+     "items": [
+      "Varias páginas: añade, duplica, reordena, borra y renombra páginas en la pestaña Capas. Cada página tiene su propio tamaño y contenido, y las formas se pueden enviar o copiar a otra página",
+      "Al exportar, elige Todas las páginas: varios archivos de una vez, o un solo PDF de varias páginas al imprimir",
+      "Ajustes de color: brillo, contraste, saturación, tono, blanco y negro e invertir, tanto para imágenes como para formas",
+      "En pantallas táctiles, pellizca con dos dedos para acercar, alejar y desplazar; el zoom se centra en la posición del dedo o de la rueda del ratón",
+      "Botones Mostrar todo y Desbloquear todo en la pestaña Capas",
+      "Las páginas y los ajustes de color se guardan en SVG y archivos de proyecto"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 10 : plusieurs pages, réglages de couleur, zoom à deux doigts",
+     "items": [
+      "Plusieurs pages : ajoutez, dupliquez, réordonnez, supprimez et renommez des pages dans l'onglet Calques. Chaque page a sa taille et son contenu, et les formes peuvent être envoyées ou copiées vers une autre page",
+      "Choisissez Toutes les pages à l'export : plusieurs fichiers d'un coup, ou un seul PDF multipage via l'impression",
+      "Réglages de couleur : luminosité, contraste, saturation, teinte, noir et blanc et inversion, pour les images comme pour les formes",
+      "Sur écran tactile, pincez à deux doigts pour zoomer et vous déplacer ; le zoom se centre sur le doigt ou la molette",
+      "Boutons Tout afficher et Tout déverrouiller dans l'onglet Calques",
+      "Les pages et réglages de couleur sont enregistrés dans les fichiers SVG et projet"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 10: mehrere Seiten, Farbkorrektur, Zwei-Finger-Zoom",
+     "items": [
+      "Mehrere Seiten: Seiten im Tab Ebenen hinzufügen, duplizieren, sortieren, löschen und umbenennen. Jede Seite hat eigene Größe und Inhalte, Formen lassen sich auf eine andere Seite verschieben oder kopieren",
+      "Beim Export Alle Seiten wählen: mehrere Dateien auf einmal oder ein mehrseitiges PDF über Drucken",
+      "Farbkorrektur: Helligkeit, Kontrast, Sättigung, Farbton, Schwarzweiß und Invertieren für Bilder und Formen",
+      "Auf Touchscreens mit zwei Fingern zoomen und verschieben; gezoomt wird um die Finger- bzw. Mausradposition",
+      "Schaltflächen Alle einblenden und Alle entsperren im Tab Ebenen",
+      "Seiten und Farbkorrekturen werden in SVG- und Projektdateien gespeichert"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 10：複数ページ、色補正、2本指で拡大・移動",
+     "items": [
+      "複数ページ：レイヤータブでページの追加・複製・並べ替え・削除・名前変更ができます。ページごとにサイズと絵が別々で、図形を別のページに移動・コピーできます",
+      "書き出し時に「すべてのページ」を選ぶと複数ファイルを一度に、PDF・印刷では1つの文書として出力します",
+      "色補正：明るさ・コントラスト・彩度・色相・白黒・色の反転を、画像にも図形にも使えます",
+      "タッチ画面で2本指で拡大・縮小・移動できます。拡大は指（またはマウスホイール）の位置を中心にします",
+      "レイヤータブに「すべて表示」「すべてロック解除」ボタン",
+      "ページ・色補正はSVGとプロジェクトファイルにそのまま保存されます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 10：多页面、色彩调整、双指缩放和平移",
+     "items": [
+      "多页面：在图层标签页中添加、复制、排序、删除和重命名页面。每个页面有独立的尺寸和内容，图形可以移动或复制到其他页面",
+      "导出时选择“所有页面”，可一次导出多个文件；PDF 和打印则输出为一个文档",
+      "色彩调整：亮度、对比度、饱和度、色相、黑白、反色，图片和图形都能用",
+      "触摸屏上用双指缩放和平移，缩放以手指（或鼠标滚轮）位置为中心",
+      "图层标签页新增“全部显示”和“全部解锁”按钮",
+      "页面和色彩调整会完整保存在 SVG 和项目文件中"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 10: várias páginas, ajustes de cor, zoom com dois dedos",
+     "items": [
+      "Várias páginas: adicione, duplique, reordene, apague e renomeie páginas na aba Camadas. Cada página tem tamanho e conteúdo próprios, e as formas podem ser enviadas ou copiadas para outra página",
+      "Ao exportar, escolha Todas as páginas: vários arquivos de uma vez, ou um único PDF de várias páginas pela impressão",
+      "Ajustes de cor: brilho, contraste, saturação, matiz, preto e branco e inverter, para imagens e formas",
+      "Em telas sensíveis ao toque, use dois dedos para aproximar, afastar e mover; o zoom se centra na posição do dedo ou da roda do mouse",
+      "Botões Mostrar tudo e Desbloquear tudo na aba Camadas",
+      "Páginas e ajustes de cor são salvos em SVG e arquivos de projeto"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 10: несколько страниц, цветокоррекция, масштаб двумя пальцами",
+     "items": [
+      "Несколько страниц: добавляйте, дублируйте, переставляйте, удаляйте и переименовывайте страницы во вкладке «Слои». У каждой страницы свой размер и содержимое, фигуры можно перенести или скопировать на другую страницу",
+      "При экспорте выберите «Все страницы»: сразу несколько файлов или один многостраничный PDF через печать",
+      "Цветокоррекция: яркость, контраст, насыщенность, оттенок, чёрно-белое и инверсия — и для картинок, и для фигур",
+      "На сенсорных экранах масштабируйте и двигайте холст двумя пальцами; масштаб центрируется по пальцам или колесу мыши",
+      "Кнопки «Показать все» и «Разблокировать все» во вкладке «Слои»",
+      "Страницы и цветокоррекция сохраняются в SVG и файлах проекта"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 10: çoklu sayfa, renk ayarları, iki parmakla yakınlaştırma",
+     "items": [
+      "Çoklu sayfa: Katmanlar sekmesinde sayfa ekleyin, çoğaltın, sıralayın, silin ve yeniden adlandırın. Her sayfanın kendi boyutu ve içeriği var; şekiller başka sayfaya taşınabilir veya kopyalanabilir",
+      "Dışa aktarırken Tüm sayfalar'ı seçin: tek seferde ayrı dosyalar ya da yazdırma ile tek bir çok sayfalı PDF",
+      "Renk ayarları: parlaklık, kontrast, doygunluk, ton, siyah-beyaz ve ters çevirme; hem resimler hem şekiller için",
+      "Dokunmatik ekranlarda iki parmakla yakınlaştırın ve kaydırın; yakınlaştırma parmak veya fare tekerleği konumunu merkez alır",
+      "Katmanlar sekmesinde Tümünü göster ve Tüm kilitleri aç düğmeleri",
+      "Sayfalar ve renk ayarları SVG ve proje dosyalarına kaydedilir"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 10: più pagine, regolazioni colore, zoom con due dita",
+     "items": [
+      "Più pagine: aggiungi, duplica, riordina, elimina e rinomina pagine nella scheda Livelli. Ogni pagina ha dimensioni e contenuti propri, e le forme si possono spostare o copiare su un'altra pagina",
+      "All'esportazione scegli Tutte le pagine: più file in una volta, oppure un unico PDF multipagina tramite stampa",
+      "Regolazioni colore: luminosità, contrasto, saturazione, tonalità, bianco e nero e inverti, per immagini e forme",
+      "Sugli schermi touch usa due dita per ingrandire, ridurre e spostarti; lo zoom si centra sulla posizione del dito o della rotella",
+      "Pulsanti Mostra tutto e Sblocca tutto nella scheda Livelli",
+      "Pagine e regolazioni colore vengono salvate in SVG e file di progetto"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 10: wiele stron, korekta kolorów, powiększanie dwoma palcami",
+     "items": [
+      "Wiele stron: dodawaj, duplikuj, zmieniaj kolejność, usuwaj i zmieniaj nazwy stron na karcie Warstwy. Każda strona ma własny rozmiar i zawartość, a kształty można przenieść lub skopiować na inną stronę",
+      "Przy eksporcie wybierz Wszystkie strony: wiele plików naraz albo jeden wielostronicowy PDF przez drukowanie",
+      "Korekta kolorów: jasność, kontrast, nasycenie, odcień, czerń i biel oraz odwrócenie, dla obrazów i kształtów",
+      "Na ekranach dotykowych powiększaj i przesuwaj dwoma palcami; powiększenie jest wyśrodkowane na palcach lub kółku myszy",
+      "Przyciski Pokaż wszystko i Odblokuj wszystko na karcie Warstwy",
+      "Strony i korekta kolorów są zapisywane w plikach SVG i projektu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 10: صفحات متعددة، تعديل الألوان، التكبير بإصبعين",
+     "items": [
+      "صفحات متعددة: أضف الصفحات وكرّرها ورتّبها واحذفها وأعد تسميتها في تبويب الطبقات. لكل صفحة مقاسها ومحتواها، ويمكن نقل الأشكال أو نسخها إلى صفحة أخرى",
+      "اختر كل الصفحات عند التصدير: عدة ملفات دفعة واحدة، أو ملف PDF واحد متعدد الصفحات عبر الطباعة",
+      "تعديل الألوان: السطوع والتباين والتشبع ودرجة اللون والأبيض والأسود وعكس الألوان، للصور والأشكال معًا",
+      "على الشاشات اللمسية كبّر وصغّر وحرّك بإصبعين، ويتمركز التكبير حول موضع الإصبع أو عجلة الفأرة",
+      "زرّا إظهار الكل وإلغاء قفل الكل في تبويب الطبقات",
+      "تُحفظ الصفحات وتعديلات الألوان في ملفات SVG والمشروع"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 10: multiple pages, colour adjustments, pinch zoom",
+     "items": [
+      "Multiple pages: add, duplicate, reorder, delete and rename pages in the Layers tab. Each page has its own size and artwork, and shapes can be sent or copied to another page",
+      "Choose All pages when exporting: separate files at once, or a single multi-page PDF through print",
+      "Colour adjustments: brightness, contrast, saturation, hue, grayscale and invert for pictures and shapes alike",
+      "Two-finger pinch to zoom and pan on touch screens; zoom now centres on the finger or mouse-wheel position",
+      "Show all and Unlock all buttons in the Layers tab",
+      "Pages and colour adjustments are saved with SVG and project files"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 10: 여러 페이지, 색 보정, 두 손가락 확대·이동",
+     "items": [
+      "여러 페이지: 레이어 탭에서 페이지를 추가·복제·순서 바꾸기·지우기·이름 바꾸기. 페이지마다 크기와 그림이 따로이고, 도형을 다른 페이지로 보내거나 복사해 보낼 수 있어요",
+      "받을 때 '모든 페이지'를 고르면 한 번에 여러 파일로, PDF·인쇄는 한 문서로 나와요",
+      "색 보정: 밝기·대비·채도·색조·흑백·색 뒤집기를 그림과 도형에 모두 쓸 수 있어요",
+      "터치 화면에서 두 손가락으로 확대·축소하고 움직여요. 확대는 손가락(또는 마우스 휠) 위치를 중심으로 해요",
+      "레이어 탭에 모두 보이기·잠금 모두 풀기 버튼",
+      "페이지·색 보정은 SVG와 프로젝트 파일에 그대로 저장돼요"
+     ]
     }
    }
   },
@@ -1550,6 +2486,136 @@
       "Repeat: grid array, radial array (count, spread angle, pivot), and mirror copy (right, below, or around the canvas centre)",
       "Offset and outline: grow or shrink a shape by an amount, and convert a stroke into a filled shape of its width",
       "Guides are saved with SVG and project files"
+     ]
+    },
+    "es": {
+     "title": "Fry Draw 9: reglas y guías, cuadrícula isométrica, copia repetida y en espejo, desplazar y contorno",
+     "items": [
+      "Reglas arriba y a la izquierda del lienzo; arrastra desde una regla al lienzo para crear guías. Las formas se ajustan a las guías; arrastra una guía para moverla o fuera del lienzo para borrarla (también ocultar, bloquear y editar con números)",
+      "Estilos de cuadrícula: cuadrada, de puntos y triangular (isométrica), y el ajuste a la cuadrícula sigue el estilo",
+      "Repetir: matriz en cuadrícula, matriz circular (cantidad, ángulo de apertura, centro) y copia en espejo (a la derecha, abajo o respecto al centro del lienzo)",
+      "Desplazar y contorno: agranda o reduce una forma, y convierte un trazo en una forma rellena de su grosor",
+      "Las guías y la cuadrícula se guardan en SVG y archivos de proyecto"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 9 : règles et repères, grille isométrique, copie répétée et miroir, décalage et contour",
+     "items": [
+      "Règles en haut et à gauche du canevas ; faites glisser depuis une règle pour créer des repères. Les formes s'aimantent aux repères ; déplacez un repère en le glissant, ou supprimez-le en le sortant du canevas (masquer, verrouiller et saisie numérique aussi)",
+      "Styles de grille : carrée, à points et triangulaire (isométrique), et l'aimantation à la grille suit le style",
+      "Répétition : réseau en grille, réseau circulaire (nombre, angle d'ouverture, centre) et copie miroir (à droite, en dessous ou autour du centre du canevas)",
+      "Décalage et contour : agrandit ou réduit une forme, et convertit un trait en forme pleine de son épaisseur",
+      "Les repères et la grille sont enregistrés dans les fichiers SVG et projet"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 9: Lineale und Hilfslinien, isometrisches Raster, Wiederholen und Spiegelkopie, Versatz und Kontur",
+     "items": [
+      "Lineale oben und links; von einem Lineal auf die Zeichenfläche ziehen erzeugt Hilfslinien. Formen rasten an Hilfslinien ein; Hilfslinien ziehen zum Verschieben oder aus der Fläche zum Löschen (auch ausblenden, sperren und numerisch ändern)",
+      "Rasterarten: Quadrat-, Punkt- und Dreiecksraster (isometrisch), das Einrasten folgt der Rasterart",
+      "Wiederholen: Rasteranordnung, Kreisanordnung (Anzahl, Öffnungswinkel, Drehpunkt) und Spiegelkopie (rechts, unten oder um die Flächenmitte)",
+      "Versatz und Kontur: Form vergrößern oder verkleinern und eine Linie in eine gefüllte Form ihrer Breite umwandeln",
+      "Hilfslinien und Rastereinstellungen werden in SVG- und Projektdateien gespeichert"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 9：定規とガイド、アイソメトリックグリッド、繰り返し・鏡像コピー、オフセット・アウトライン",
+     "items": [
+      "定規：キャンバスの上と左に定規を表示し、定規からキャンバスへドラッグするとガイド線ができます。図形はガイドにスナップし、ガイドはドラッグで移動、キャンバスの外へドラッグで削除できます（非表示・ロック・数値で編集も可能）",
+      "グリッドの種類：四角・点・三角（アイソメトリック）グリッド。グリッドへのスナップも同じ形に合わせます",
+      "繰り返し複製：グリッド状に並べる、円形に並べる（個数・広げる角度・中心を選択）、鏡像コピー（右・下・キャンバス中央基準）",
+      "オフセット・アウトライン：図形を外に広げたり内に縮めたりし、線を線幅ぶんの図形に変えます",
+      "ガイドとグリッドの設定はSVG・プロジェクトファイルに一緒に保存されます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 9：标尺与参考线、等距网格、重复与镜像复制、偏移与轮廓",
+     "items": [
+      "标尺：在画布上方和左侧显示标尺，从标尺拖到画布即可创建参考线。图形会吸附到参考线；拖动参考线可移动，拖出画布可删除（也可隐藏、锁定和用数字修改）",
+      "网格样式：方格、点阵、三角（等距）网格，对齐网格也会按相同样式吸附",
+      "重复复制：网格排列、环形排列（数量、展开角度、中心可选）、镜像复制（以右侧、下方或画布中心为基准）",
+      "偏移与轮廓：将图形向外扩展或向内收缩，并把线条转换为与线宽相同的图形",
+      "参考线和网格设置会一并保存在 SVG 和项目文件中"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 9: réguas e guias, grade isométrica, cópia repetida e espelhada, deslocamento e contorno",
+     "items": [
+      "Réguas no topo e à esquerda da tela; arraste de uma régua para a tela para criar guias. As formas se encaixam nas guias; arraste uma guia para movê-la ou para fora da tela para apagá-la (também ocultar, bloquear e editar com números)",
+      "Estilos de grade: quadrada, de pontos e triangular (isométrica), e o encaixe na grade segue o estilo",
+      "Repetir: matriz em grade, matriz circular (quantidade, ângulo de abertura, centro) e cópia espelhada (à direita, abaixo ou em torno do centro da tela)",
+      "Deslocamento e contorno: aumenta ou reduz uma forma e converte um traço em uma forma preenchida da sua espessura",
+      "Guias e configurações de grade são salvas em SVG e arquivos de projeto"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 9: линейки и направляющие, изометрическая сетка, повтор и зеркальная копия, смещение и контур",
+     "items": [
+      "Линейки сверху и слева от холста; перетащите от линейки на холст, чтобы создать направляющую. Фигуры прилипают к направляющим; направляющую можно перетащить или стащить за холст, чтобы удалить (а также скрыть, заблокировать и задать числом)",
+      "Типы сетки: квадратная, точечная и треугольная (изометрическая), привязка к сетке следует её типу",
+      "Повтор: размножение сеткой, по кругу (количество, угол разворота, центр) и зеркальная копия (вправо, вниз или относительно центра холста)",
+      "Смещение и контур: расширить или сузить фигуру, а линию превратить в залитую фигуру её толщины",
+      "Направляющие и настройки сетки сохраняются в SVG и файлах проекта"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 9: cetveller ve kılavuzlar, izometrik ızgara, tekrarlı ve ayna kopya, ofset ve anahat",
+     "items": [
+      "Tuvalin üstünde ve solunda cetveller; cetvelden tuvale sürükleyerek kılavuz oluşturun. Şekiller kılavuzlara yapışır; kılavuzu sürükleyerek taşıyın veya tuvalin dışına sürükleyerek silin (gizleme, kilitleme ve sayıyla düzenleme de var)",
+      "Izgara stilleri: kare, nokta ve üçgen (izometrik) ızgara; ızgaraya yapışma da aynı stile uyar",
+      "Tekrar: ızgara dizisi, dairesel dizi (adet, açılma açısı, merkez) ve ayna kopya (sağa, aşağıya veya tuval merkezine göre)",
+      "Ofset ve anahat: şekli dışa doğru büyütür veya içe doğru küçültür, çizgiyi kalınlığı kadar dolgulu bir şekle çevirir",
+      "Kılavuzlar ve ızgara ayarları SVG ve proje dosyalarına birlikte kaydedilir"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 9: righelli e guide, griglia isometrica, copia ripetuta e speculare, offset e contorno",
+     "items": [
+      "Righelli in alto e a sinistra della tela; trascina da un righello sulla tela per creare guide. Le forme si agganciano alle guide; trascina una guida per spostarla o fuori dalla tela per eliminarla (anche nascondi, blocca e modifica numerica)",
+      "Stili di griglia: quadrata, a punti e triangolare (isometrica), e l'aggancio alla griglia segue lo stile",
+      "Ripeti: serie a griglia, serie circolare (numero, angolo di apertura, centro) e copia speculare (a destra, sotto o attorno al centro della tela)",
+      "Offset e contorno: ingrandisce o riduce una forma, e converte un tratto in una forma piena del suo spessore",
+      "Guide e impostazioni della griglia vengono salvate in SVG e file di progetto"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 9: linijki i prowadnice, siatka izometryczna, powielanie i lustrzana kopia, przesunięcie i kontur",
+     "items": [
+      "Linijki u góry i z lewej strony płótna; przeciągnij z linijki na płótno, aby utworzyć prowadnicę. Kształty przyciągają się do prowadnic; prowadnicę można przeciągnąć albo usunąć, wyciągając ją poza płótno (także ukrywanie, blokowanie i edycja liczbowa)",
+      "Rodzaje siatki: kwadratowa, kropkowa i trójkątna (izometryczna), a przyciąganie do siatki dopasowuje się do jej rodzaju",
+      "Powielanie: układ w siatce, układ kołowy (liczba, kąt rozłożenia, środek) i lustrzana kopia (w prawo, w dół lub względem środka płótna)",
+      "Przesunięcie i kontur: powiększa lub zmniejsza kształt i zamienia linię w wypełniony kształt o jej grubości",
+      "Prowadnice i ustawienia siatki są zapisywane w plikach SVG i projektu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 9: المساطر والأدلة، الشبكة متساوية القياس، النسخ المتكرر والمعكوس، الإزاحة والمخطط",
+     "items": [
+      "مساطر أعلى اللوحة ويسارها؛ اسحب من المسطرة إلى اللوحة لإنشاء خط دليل. تلتصق الأشكال بالأدلة، ويمكن سحب الدليل لنقله أو إلى خارج اللوحة لحذفه (مع الإخفاء والقفل والتعديل بالأرقام)",
+      "أنماط الشبكة: مربعة ونقطية ومثلثة (متساوية القياس)، ويتبع الالتصاق بالشبكة النمط نفسه",
+      "التكرار: صفّ شبكي، وصفّ دائري (العدد وزاوية الانتشار والمركز)، ونسخ معكوس (إلى اليمين أو الأسفل أو حول مركز اللوحة)",
+      "الإزاحة والمخطط: تكبير الشكل للخارج أو تصغيره للداخل، وتحويل الخط إلى شكل مملوء بعرضه",
+      "تُحفظ الأدلة وإعدادات الشبكة مع ملفات SVG والمشروع"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 9: rulers and guides, isometric grid, repeat and mirror copy, offset and outline",
+     "items": [
+      "Rulers along the top and left; drag from a ruler onto the canvas to create guides. Shapes snap to guides; drag a guide to move it or off the canvas to delete it (hide, lock and numeric edit too)",
+      "Grid styles: square, dot and triangular (isometric) grids, and snap-to-grid follows the style",
+      "Repeat: grid array, radial array (count, spread angle, pivot), and mirror copy (right, below, or around the canvas centre)",
+      "Offset and outline: grow or shrink a shape by an amount, and convert a stroke into a filled shape of its width",
+      "Guides are saved with SVG and project files"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 9: 눈금자와 가이드, 아이소메트릭 격자, 반복·거울 복사, 윤곽·넓히기",
+     "items": [
+      "눈금자: 캔버스 위·왼쪽에 눈금자를 보여주고, 눈금자에서 캔버스로 끌면 가이드 선이 생겨요. 도형이 가이드에 달라붙고, 가이드를 끌어 옮기거나 캔버스 밖으로 끌어 지울 수 있어요 (숨기기·잠그기·숫자로 고치기도 가능)",
+      "격자 모양 고르기: 네모·점·삼각(아이소메트릭) 격자, 격자에 맞추기도 같은 모양으로 맞아요",
+      "반복 복제: 격자로 늘어놓기, 둥글게 돌려 놓기(개수·펼칠 각도·가운데 고르기), 거울 복사(오른쪽·아래쪽·캔버스 가운데 기준)",
+      "윤곽·넓히기: 도형을 바깥으로 넓히거나 안으로 좁히고, 선을 선 굵기만큼의 도형으로 바꿔요",
+      "가이드와 격자 설정이 SVG·프로젝트 파일에 함께 저장돼요"
      ]
     }
    }
@@ -1577,6 +2643,149 @@
       "Canvas tab: Fit canvas to artwork trims empty space",
       "SVG export lets you include or omit the background and the editing data"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 8: ajustes de exportación, exportar solo la selección, copiar al portapapeles, imprimir",
+     "items": [
+      "Guardar > Ajustes de exportación: elige PNG, JPG, WebP, SVG o PDF (imprimir), una escala de 0,5x a 4x y la calidad; se muestran de antemano el tamaño resultante y el peso del SVG",
+      "Elige el área: lienzo completo, recortar al contenido o solo las formas seleccionadas",
+      "Copia la imagen al portapapeles para pegarla en otras apps",
+      "PDF / imprimir: abre el diálogo de impresión al tamaño del lienzo para guardar como PDF",
+      "Pestaña Lienzo: Ajustar lienzo al dibujo recorta el espacio vacío",
+      "El SVG permite incluir u omitir el fondo y los datos de edición"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 8 : réglages d'export, export de la sélection seule, copie dans le presse-papiers, impression",
+     "items": [
+      "Enregistrer > Réglages d'export : choisissez PNG, JPG, WebP, SVG ou PDF (impression), une échelle de 0,5x à 4x et la qualité ; la taille obtenue et le poids du SVG s'affichent à l'avance",
+      "Choisissez la zone : tout le canevas, recadrer sur le contenu ou formes sélectionnées seulement",
+      "Copiez l'image dans le presse-papiers pour la coller dans d'autres applis",
+      "PDF / impression : ouvre la fenêtre d'impression à la taille du canevas pour enregistrer en PDF",
+      "Onglet Canevas : Ajuster le canevas au dessin supprime l'espace vide",
+      "L'export SVG permet d'inclure ou non le fond et les données d'édition"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 8: Exporteinstellungen, nur Auswahl exportieren, in Zwischenablage kopieren, Drucken",
+     "items": [
+      "Speichern > Exporteinstellungen: PNG, JPG, WebP, SVG oder PDF (Drucken) wählen, Skalierung 0,5x bis 4x und Qualität festlegen; Ergebnisgröße und SVG-Dateigröße werden vorab angezeigt",
+      "Bereich wählen: ganze Zeichenfläche, auf Inhalt zuschneiden oder nur ausgewählte Formen",
+      "Bild in die Zwischenablage kopieren und direkt in anderen Apps einfügen",
+      "PDF / Drucken: öffnet den Druckdialog in Zeichenflächengröße, um als PDF zu speichern",
+      "Tab Zeichenfläche: Zeichenfläche an Grafik anpassen schneidet leeren Raum ab",
+      "Beim SVG lässt sich wählen, ob Hintergrund und Bearbeitungsdaten enthalten sind"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 8：書き出し設定、選んだ図形だけ書き出し、クリップボードにコピー、印刷",
+     "items": [
+      "保存 ▸ 書き出し設定：PNG・JPG・WebP・SVG・PDF（印刷）から選び、倍率（0.5〜4倍）と品質を決めます。仕上がりサイズとSVGの容量を事前に表示します",
+      "範囲を選ぶ：キャンバス全体、絵の内容に合わせて切り抜き、選んだ図形だけ",
+      "画像としてクリップボードにコピーして、ほかのアプリにすぐ貼り付け",
+      "PDF・印刷：キャンバスサイズのまま印刷ウィンドウを開いて、PDFとして保存できます",
+      "キャンバスタブの「キャンバスを絵のサイズに合わせる」で余白を切り取り",
+      "SVGは背景を含めるか、編集情報を含めるかを選べます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 8：导出设置、仅导出所选图形、复制到剪贴板、打印",
+     "items": [
+      "保存 ▸ 导出设置：在 PNG、JPG、WebP、SVG、PDF（打印）中选择，并设定倍率（0.5～4 倍）和质量。会预先显示输出尺寸和 SVG 文件大小",
+      "选择范围：整个画布、按内容裁剪、仅所选图形",
+      "以图片形式复制到剪贴板，直接粘贴到其他应用",
+      "PDF / 打印：按画布尺寸打开打印窗口，可保存为 PDF",
+      "画布标签页中的“画布适应图稿”可裁掉空白区域",
+      "SVG 可选择是否包含背景和编辑信息"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 8: configurações de exportação, exportar só a seleção, copiar para a área de transferência, imprimir",
+     "items": [
+      "Salvar > Configurações de exportação: escolha PNG, JPG, WebP, SVG ou PDF (impressão), uma escala de 0,5x a 4x e a qualidade; o tamanho final e o peso do SVG aparecem antes",
+      "Escolha a área: tela inteira, recortar ao conteúdo ou só as formas selecionadas",
+      "Copie a imagem para a área de transferência e cole em outros apps",
+      "PDF / impressão: abre a janela de impressão no tamanho da tela para salvar como PDF",
+      "Aba Tela: Ajustar tela ao desenho corta o espaço vazio",
+      "O SVG permite incluir ou não o fundo e os dados de edição"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 8: настройки экспорта, экспорт только выделенного, копирование в буфер, печать",
+     "items": [
+      "Сохранить > Настройки экспорта: выберите PNG, JPG, WebP, SVG или PDF (печать), масштаб от 0,5x до 4x и качество; итоговый размер и вес SVG видны заранее",
+      "Выбор области: весь холст, обрезка по содержимому или только выделенные фигуры",
+      "Копирование картинки в буфер обмена, чтобы сразу вставить в другие приложения",
+      "PDF / печать: открывает окно печати в размере холста, можно сохранить как PDF",
+      "Вкладка «Холст»: «Подогнать холст под рисунок» обрезает пустое место",
+      "Для SVG можно выбрать, включать ли фон и данные редактирования"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 8: dışa aktarma ayarları, yalnızca seçimi dışa aktarma, panoya kopyalama, yazdırma",
+     "items": [
+      "Kaydet > Dışa aktarma ayarları: PNG, JPG, WebP, SVG veya PDF (yazdırma) seçin, 0,5x ile 4x arası ölçek ve kalite belirleyin; sonuç boyutu ve SVG dosya boyutu önceden gösterilir",
+      "Alanı seçin: tüm tuval, içeriğe göre kırp veya yalnızca seçili şekiller",
+      "Resmi panoya kopyalayıp diğer uygulamalara hemen yapıştırın",
+      "PDF / yazdırma: tuval boyutunda yazdırma penceresini açar, PDF olarak kaydedebilirsiniz",
+      "Tuval sekmesi: Tuvali çizime sığdır boş alanı kırpar",
+      "SVG'de arka planın ve düzenleme verilerinin dahil edilip edilmeyeceğini seçebilirsiniz"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 8: impostazioni di esportazione, esporta solo la selezione, copia negli appunti, stampa",
+     "items": [
+      "Salva > Impostazioni di esportazione: scegli PNG, JPG, WebP, SVG o PDF (stampa), una scala da 0,5x a 4x e la qualità; dimensione risultante e peso del SVG sono mostrati in anticipo",
+      "Scegli l'area: tutta la tela, ritaglia al contenuto o solo le forme selezionate",
+      "Copia l'immagine negli appunti per incollarla in altre app",
+      "PDF / stampa: apre la finestra di stampa alle dimensioni della tela per salvare in PDF",
+      "Scheda Tela: Adatta tela al disegno elimina lo spazio vuoto",
+      "L'SVG permette di includere o meno lo sfondo e i dati di modifica"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 8: ustawienia eksportu, eksport tylko zaznaczenia, kopiowanie do schowka, drukowanie",
+     "items": [
+      "Zapisz > Ustawienia eksportu: wybierz PNG, JPG, WebP, SVG lub PDF (druk), skalę od 0,5x do 4x i jakość; rozmiar wyniku i wielkość pliku SVG są widoczne z góry",
+      "Wybierz obszar: całe płótno, przytnij do zawartości lub tylko zaznaczone kształty",
+      "Skopiuj obraz do schowka, aby wkleić go w innych aplikacjach",
+      "PDF / druk: otwiera okno drukowania w rozmiarze płótna, można zapisać jako PDF",
+      "Karta Płótno: Dopasuj płótno do rysunku przycina puste miejsce",
+      "W SVG można wybrać, czy dołączyć tło i dane edycji"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 8: إعدادات التصدير، تصدير المحدد فقط، النسخ إلى الحافظة، الطباعة",
+     "items": [
+      "حفظ > إعدادات التصدير: اختر PNG أو JPG أو WebP أو SVG أو PDF (طباعة)، ومقياسًا من 0.5x إلى 4x والجودة؛ ويظهر المقاس الناتج وحجم ملف SVG مسبقًا",
+      "اختر النطاق: اللوحة كاملة، أو القص حسب المحتوى، أو الأشكال المحددة فقط",
+      "انسخ الصورة إلى الحافظة لتلصقها مباشرة في تطبيقات أخرى",
+      "PDF / طباعة: يفتح نافذة الطباعة بمقاس اللوحة لتحفظها بصيغة PDF",
+      "تبويب اللوحة: ملاءمة اللوحة للرسم يقص المساحة الفارغة",
+      "يتيح SVG اختيار تضمين الخلفية وبيانات التحرير أو حذفها"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 8: export settings, selection-only export, clipboard copy, print",
+     "items": [
+      "Save > Export settings: choose PNG, JPG, WebP, SVG or PDF (print), pick a 0.5x to 4x scale and quality; the resulting size and SVG file size are shown up front",
+      "Choose the area: whole canvas, crop to content, or selected shapes only",
+      "Copy the picture to the clipboard to paste it into other apps",
+      "PDF / print: opens the print dialog at the canvas size so you can save as PDF",
+      "Canvas tab: Fit canvas to artwork trims empty space",
+      "SVG export lets you include or omit the background and the editing data"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 8: 내보내기 설정, 고른 도형만 받기, 클립보드 복사, 인쇄",
+     "items": [
+      "받기 ▸ 내보내기 설정: PNG·JPG·WebP·SVG·PDF(인쇄) 중에서 고르고 배율(0.5~4배)과 품질을 정해요. 결과 크기와 SVG 용량을 미리 보여줘요",
+      "범위 고르기: 캔버스 전체, 그림 내용에 맞춰 자르기, 고른 도형만",
+      "그림으로 클립보드에 복사해서 다른 앱에 바로 붙여 넣기",
+      "PDF·인쇄: 캔버스 크기 그대로 인쇄 창을 열어 PDF로 저장할 수 있어요",
+      "캔버스 탭의 '캔버스를 그림 크기에 맞추기'로 빈 공간 잘라내기",
+      "SVG는 배경 포함 여부와 편집 정보 포함 여부를 고를 수 있어요"
+     ]
     }
    }
   },
@@ -1600,6 +2809,136 @@
       "Drop shadow settings: offset X and Y, blur, opacity and colour",
       "Clipping masks: the top shape clips the shapes below it; Ungroup releases it",
       "All of it survives SVG save and reopen"
+     ]
+    },
+    "es": {
+     "title": "Fry Draw 7: degradados multicolor, rellenos de patrón, ajustes de sombra, máscaras de recorte",
+     "items": [
+      "Degradados con varias paradas de color; edita la posición y opacidad de cada una con números (añadir, quitar, invertir). Los degradados radiales también ajustan centro y extensión",
+      "Rellenos de patrón: rayas, cuadrícula, puntos y cuadros con color, fondo, tamaño de celda, grosor y ángulo",
+      "Ajustes de sombra: desplazamiento X e Y, desenfoque, opacidad y color",
+      "Máscaras de recorte: la forma superior recorta las formas de debajo; Desagrupar la libera",
+      "Todo se conserva al guardar en SVG y volver a abrir"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 7 : dégradés multicolores, motifs de remplissage, réglages d'ombre, masques d'écrêtage",
+     "items": [
+      "Dégradés à plusieurs couleurs ; modifiez la position et l'opacité de chaque couleur en chiffres (ajouter, retirer, inverser). Les dégradés radiaux règlent aussi le centre et l'étendue",
+      "Motifs de remplissage : rayures, grille, points et damier avec couleur, fond, taille de cellule, épaisseur et angle",
+      "Réglages d'ombre portée : décalage X et Y, flou, opacité et couleur",
+      "Masques d'écrêtage : la forme du dessus découpe les formes en dessous ; Dissocier la libère",
+      "Tout est conservé à l'enregistrement en SVG et à la réouverture"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 7: mehrfarbige Verläufe, Musterfüllungen, Schatteneinstellungen, Schnittmasken",
+     "items": [
+      "Verläufe mit mehreren Farbstopps; Position und Deckkraft jedes Stopps numerisch bearbeiten (hinzufügen, entfernen, umkehren). Radiale Verläufe erhalten Mitte und Ausdehnung",
+      "Musterfüllungen: Streifen, Raster, Punkte und Karos mit Farbe, Hintergrund, Zellgröße, Stärke und Winkel",
+      "Schlagschatten-Einstellungen: Versatz X und Y, Weichzeichnung, Deckkraft und Farbe",
+      "Schnittmasken: Die oberste Form schneidet die Formen darunter zu; Gruppierung aufheben löst sie wieder",
+      "Alles bleibt beim Speichern als SVG und erneuten Öffnen erhalten"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 7：多色グラデーション、パターン塗り、影の設定、クリッピングマスク",
+     "items": [
+      "グラデーションに色を複数入れ、各色の位置と透明度を数値で編集できます（色の追加・削除・反転）。円形グラデーションは中心と広がりも調整",
+      "パターン塗り：ストライプ・格子・水玉・チェックを、模様の色、背景、マスの大きさ、太さ、角度でカスタマイズ",
+      "影の設定：横・縦の距離、ぼかし、濃さ、色",
+      "クリッピングマスク：いちばん上の図形の形で下の図形を切り抜いて表示し、解除で元に戻します",
+      "SVGで保存して開き直しても、すべてそのまま引き継がれます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 7：多色渐变、图案填充、阴影设置、剪切蒙版",
+     "items": [
+      "渐变可加入多个颜色，并用数字修改每个颜色的位置和透明度（添加、删除、反转）。径向渐变还可调整中心和扩散",
+      "图案填充：条纹、网格、圆点、格子，可设置图案颜色、背景、单元大小、粗细和角度",
+      "阴影设置：水平和垂直距离、模糊、浓度、颜色",
+      "剪切蒙版：用最上层图形的形状裁切下方图形，取消编组即可还原",
+      "保存为 SVG 后重新打开，所有效果都完整保留"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 7: degradês com várias cores, preenchimento com padrão, ajustes de sombra, máscaras de recorte",
+     "items": [
+      "Degradês com várias paradas de cor; edite a posição e a opacidade de cada uma com números (adicionar, remover, inverter). Degradês radiais também ajustam centro e expansão",
+      "Preenchimento com padrão: listras, grade, bolinhas e xadrez com cor, fundo, tamanho da célula, espessura e ângulo",
+      "Ajustes de sombra: deslocamento X e Y, desfoque, opacidade e cor",
+      "Máscaras de recorte: a forma de cima recorta as formas de baixo; Desagrupar a libera",
+      "Tudo é mantido ao salvar em SVG e abrir de novo"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 7: многоцветные градиенты, заливка узором, настройки тени, обтравочные маски",
+     "items": [
+      "Градиенты с несколькими цветами; позицию и прозрачность каждого цвета можно задать числом (добавить, удалить, развернуть). У радиального градиента настраиваются центр и размах",
+      "Заливка узором: полосы, сетка, точки и клетка с настройкой цвета, фона, размера ячейки, толщины и угла",
+      "Настройки тени: смещение по X и Y, размытие, плотность и цвет",
+      "Обтравочные маски: верхняя фигура обрезает фигуры под ней; «Разгруппировать» снимает маску",
+      "Всё сохраняется при записи в SVG и повторном открытии"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 7: çok renkli degradeler, desen dolguları, gölge ayarları, kırpma maskeleri",
+     "items": [
+      "Degradelere birden çok renk ekleyin; her rengin konumunu ve opaklığını sayıyla düzenleyin (ekle, kaldır, ters çevir). Dairesel degradelerde merkez ve yayılma da ayarlanır",
+      "Desen dolguları: çizgili, ızgara, puantiye ve kareli desenler; desen rengi, arka plan, hücre boyutu, kalınlık ve açıyla",
+      "Gölge ayarları: yatay ve dikey uzaklık, bulanıklık, yoğunluk ve renk",
+      "Kırpma maskeleri: en üstteki şekil alttaki şekilleri kırparak gösterir; Grubu çöz ile geri alınır",
+      "Hepsi SVG olarak kaydedip yeniden açınca aynen korunur"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 7: gradienti multicolore, riempimenti a motivo, impostazioni ombra, maschere di ritaglio",
+     "items": [
+      "Gradienti con più colori; modifica posizione e opacità di ciascun colore con i numeri (aggiungi, rimuovi, inverti). I gradienti radiali regolano anche centro ed estensione",
+      "Riempimenti a motivo: righe, griglia, pois e quadretti con colore, sfondo, dimensione cella, spessore e angolo",
+      "Impostazioni ombra: spostamento X e Y, sfocatura, opacità e colore",
+      "Maschere di ritaglio: la forma in cima ritaglia quelle sottostanti; Separa la rilascia",
+      "Tutto si conserva salvando in SVG e riaprendo"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 7: gradienty wielokolorowe, wypełnienia wzorem, ustawienia cienia, maski przycinające",
+     "items": [
+      "Gradienty z wieloma kolorami; pozycję i krycie każdego koloru można ustawić liczbowo (dodaj, usuń, odwróć). Gradienty radialne mają też regulację środka i rozproszenia",
+      "Wypełnienia wzorem: paski, siatka, kropki i kratka z kolorem, tłem, rozmiarem komórki, grubością i kątem",
+      "Ustawienia cienia: przesunięcie X i Y, rozmycie, krycie i kolor",
+      "Maski przycinające: najwyższy kształt przycina kształty pod nim; Rozgrupuj ją zdejmuje",
+      "Wszystko zostaje zachowane po zapisie do SVG i ponownym otwarciu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 7: تدرجات متعددة الألوان، تعبئة بالنقوش، إعدادات الظل، أقنعة القص",
+     "items": [
+      "تدرجات بعدة ألوان، مع تعديل موضع كل لون وشفافيته بالأرقام (إضافة، حذف، عكس). وللتدرج الدائري ضبط المركز والانتشار أيضًا",
+      "التعبئة بالنقوش: خطوط وشبكة ونقاط ومربعات مع ضبط اللون والخلفية وحجم الخلية والسُمك والزاوية",
+      "إعدادات الظل: الإزاحة الأفقية والرأسية، والتمويه، والكثافة، واللون",
+      "أقنعة القص: يقص الشكل العلوي الأشكال التي تحته، ويُلغى ذلك بفك التجميع",
+      "يبقى كل ذلك كما هو بعد الحفظ بصيغة SVG وإعادة الفتح"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 7: multi-stop gradients, pattern fills, shadow settings, clipping masks",
+     "items": [
+      "Gradients with many colour stops; edit each stop's position and opacity numerically (add, remove, reverse); radial gradients get centre and spread",
+      "Pattern fills: stripes, grid, dots and checks with colour, background, cell size, thickness and angle",
+      "Drop shadow settings: offset X and Y, blur, opacity and colour",
+      "Clipping masks: the top shape clips the shapes below it; Ungroup releases it",
+      "All of it survives SVG save and reopen"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 7: 여러 색 그라데이션, 무늬 채우기, 그림자 설정, 클리핑 마스크",
+     "items": [
+      "그라데이션에 색을 여러 개 넣고, 각 색의 위치와 투명도를 숫자로 고쳐요 (색 추가·지우기·거꾸로). 둥근 그라데이션은 가운데와 퍼짐도 조절",
+      "무늬 채우기: 줄무늬·격자·점·체크 무늬를 무늬 색, 바탕, 칸 크기, 굵기, 각도로 꾸며요",
+      "그림자 설정: 가로·세로 거리, 번짐, 진하기, 색",
+      "클리핑 마스크: 맨 위 도형 모양으로 아래 도형들을 잘라 보여주고, 풀기로 되돌려요",
+      "SVG로 받고 다시 열어도 모두 그대로 이어져요"
      ]
     }
    }
@@ -1625,6 +2964,136 @@
       "Added Georgia, Trebuchet, Courier and Comic to the font list",
       "Multi-line text and text on a path survive SVG save and reopen"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 6: edición de texto en el lienzo, varias líneas, texto en trayecto",
+     "items": [
+      "Escribe y edita texto directamente en el lienzo: haz clic con la herramienta Texto para escribir allí mismo y doble clic sobre un texto para volver a editarlo (Ctrl+Enter o clic fuera para terminar)",
+      "Texto de varias líneas con alineación izquierda/centro/derecha, interlineado, espaciado entre letras, cursiva y subrayado",
+      "Texto en trayecto: selecciona un texto y una línea o forma, pulsa el botón y el texto fluye a lo largo de ella; la posición inicial es ajustable",
+      "Se añadieron Georgia, Trebuchet, Courier y Comic a la lista de fuentes",
+      "El texto de varias líneas y el texto en trayecto se conservan al guardar en SVG y volver a abrir"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 6 : édition du texte sur le canevas, plusieurs lignes, texte sur un tracé",
+     "items": [
+      "Tapez et modifiez le texte directement sur le canevas : cliquez avec l'outil Texte pour écrire sur place, double-cliquez sur un texte pour le modifier (Ctrl+Entrée ou clic à l'extérieur pour terminer)",
+      "Texte sur plusieurs lignes avec alignement gauche/centre/droite, interligne, espacement des lettres, italique et soulignement",
+      "Texte sur un tracé : sélectionnez un texte et une ligne ou forme, cliquez sur le bouton et le texte suit le tracé ; la position de départ est réglable",
+      "Ajout de Georgia, Trebuchet, Courier et Comic à la liste des polices",
+      "Le texte multiligne et le texte sur tracé sont conservés à l'enregistrement en SVG et à la réouverture"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 6: Textbearbeitung auf der Zeichenfläche, mehrzeilig, Text auf Pfad",
+     "items": [
+      "Text direkt auf der Zeichenfläche schreiben und bearbeiten: mit dem Textwerkzeug klicken und an Ort und Stelle tippen, Text doppelklicken zum erneuten Bearbeiten (Strg+Enter oder Klick daneben beendet)",
+      "Mehrzeiliger Text mit Ausrichtung links/Mitte/rechts, Zeilenabstand, Zeichenabstand, kursiv und unterstrichen",
+      "Text auf Pfad: einen Text und eine Linie oder Form auswählen, Schaltfläche drücken, und der Text folgt dem Pfad; die Startposition ist einstellbar",
+      "Georgia, Trebuchet, Courier und Comic zur Schriftliste hinzugefügt",
+      "Mehrzeiliger Text und Text auf Pfad bleiben beim Speichern als SVG und erneuten Öffnen erhalten"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 6：テキストボックス編集、複数行、パスに沿った文字",
+     "items": [
+      "文字をキャンバス上で直接書いて編集：文字ツールでクリックするとその場で入力、文字をダブルクリックで再編集（Ctrl+Enterまたは外側をクリックで終了）",
+      "複数行の文字、左・中央・右揃え、行間、文字間隔、斜体、下線",
+      "パスに沿って文字を書く：文字1つと線（または図形）を一緒に選んでボタンを押すと、線に沿って文字が流れます。開始位置も調整できます",
+      "フォント一覧にGeorgia・Trebuchet・Courier・Comicを追加",
+      "SVGで保存して開き直しても、複数行・パスに沿った文字がそのまま残ります"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 6：画布上编辑文字、多行文字、沿路径排列文字",
+     "items": [
+      "直接在画布上输入和修改文字：用文字工具点击即可就地输入，双击文字可再次编辑（Ctrl+Enter 或点击外部结束）",
+      "多行文字，左对齐、居中、右对齐，行距、字距、斜体、下划线",
+      "文字沿路径排列：同时选中一个文字和一条线（或图形）后点击按钮，文字会沿线排布，起始位置也可调整",
+      "字体列表新增 Georgia、Trebuchet、Courier、Comic",
+      "保存为 SVG 后重新打开，多行文字和沿路径文字都会保留"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 6: edição de texto na tela, várias linhas, texto no caminho",
+     "items": [
+      "Digite e edite texto direto na tela: clique com a ferramenta Texto para digitar no lugar e dê dois cliques num texto para editar de novo (Ctrl+Enter ou clique fora para terminar)",
+      "Texto em várias linhas com alinhamento à esquerda/centro/direita, entrelinha, espaçamento entre letras, itálico e sublinhado",
+      "Texto no caminho: selecione um texto e uma linha ou forma, aperte o botão e o texto acompanha o caminho; a posição inicial é ajustável",
+      "Georgia, Trebuchet, Courier e Comic adicionadas à lista de fontes",
+      "Texto em várias linhas e texto no caminho são mantidos ao salvar em SVG e abrir de novo"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 6: редактирование текста на холсте, многострочный текст, текст по контуру",
+     "items": [
+      "Пишите и правьте текст прямо на холсте: щелчок инструментом «Текст» — ввод на месте, двойной щелчок по тексту — повторное редактирование (Ctrl+Enter или щелчок снаружи — завершить)",
+      "Многострочный текст с выравниванием влево/по центру/вправо, межстрочным и межбуквенным интервалом, курсивом и подчёркиванием",
+      "Текст по контуру: выделите текст и линию или фигуру, нажмите кнопку — и текст потечёт вдоль неё; начальную позицию можно настроить",
+      "В список шрифтов добавлены Georgia, Trebuchet, Courier и Comic",
+      "Многострочный текст и текст по контуру сохраняются при записи в SVG и повторном открытии"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 6: tuvalde metin düzenleme, çok satırlı metin, yol üzerinde metin",
+     "items": [
+      "Metni doğrudan tuvalde yazıp düzenleyin: Metin aracıyla tıklayıp yerinde yazın, tekrar düzenlemek için metne çift tıklayın (bitirmek için Ctrl+Enter veya dışarı tıklayın)",
+      "Sola/ortaya/sağa hizalama, satır aralığı, harf aralığı, italik ve altı çizili ile çok satırlı metin",
+      "Yol üzerinde metin: bir metin ile bir çizgi veya şekli birlikte seçip düğmeye basın, metin çizgi boyunca akar; başlangıç konumu ayarlanabilir",
+      "Yazı tipi listesine Georgia, Trebuchet, Courier ve Comic eklendi",
+      "Çok satırlı metin ve yol üzerindeki metin SVG olarak kaydedip yeniden açınca korunur"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 6: modifica del testo sulla tela, più righe, testo su tracciato",
+     "items": [
+      "Scrivi e modifica il testo direttamente sulla tela: clicca con lo strumento Testo per scrivere sul posto, fai doppio clic su un testo per modificarlo di nuovo (Ctrl+Invio o clic fuori per terminare)",
+      "Testo su più righe con allineamento a sinistra/centro/destra, interlinea, spaziatura tra lettere, corsivo e sottolineato",
+      "Testo su tracciato: seleziona un testo e una linea o forma, premi il pulsante e il testo scorre lungo di essa; la posizione iniziale è regolabile",
+      "Aggiunti Georgia, Trebuchet, Courier e Comic all'elenco dei caratteri",
+      "Testo su più righe e testo su tracciato si conservano salvando in SVG e riaprendo"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 6: edycja tekstu na płótnie, wiele linii, tekst na ścieżce",
+     "items": [
+      "Pisz i edytuj tekst bezpośrednio na płótnie: kliknij narzędziem Tekst, aby pisać w miejscu, kliknij dwukrotnie tekst, aby go ponownie edytować (Ctrl+Enter lub kliknięcie obok kończy)",
+      "Tekst wielowierszowy z wyrównaniem do lewej/środka/prawej, interlinią, odstępem między literami, kursywą i podkreśleniem",
+      "Tekst na ścieżce: zaznacz tekst i linię lub kształt, naciśnij przycisk, a tekst popłynie wzdłuż niej; pozycję początkową można regulować",
+      "Do listy czcionek dodano Georgia, Trebuchet, Courier i Comic",
+      "Tekst wielowierszowy i tekst na ścieżce zostają zachowane po zapisie do SVG i ponownym otwarciu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 6: تحرير النص على اللوحة، نص متعدد الأسطر، نص على مسار",
+     "items": [
+      "اكتب النص وعدّله مباشرة على اللوحة: انقر بأداة النص للكتابة في مكانها، وانقر نقرًا مزدوجًا على النص لتحريره مجددًا (Ctrl+Enter أو النقر خارجه للإنهاء)",
+      "نص متعدد الأسطر مع محاذاة يسار/وسط/يمين، وتباعد الأسطر، وتباعد الأحرف، ومائل، وتسطير",
+      "نص على مسار: حدّد نصًا وخطًا أو شكلًا معًا واضغط الزر فيمتد النص على طوله، ويمكن ضبط موضع البداية",
+      "أُضيفت الخطوط Georgia وTrebuchet وCourier وComic إلى القائمة",
+      "يبقى النص متعدد الأسطر والنص على المسار بعد الحفظ بصيغة SVG وإعادة الفتح"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 6: on-canvas text editing, multi-line, text on a path",
+     "items": [
+      "Type and edit text directly on the canvas: click with the Text tool to type in place, double-click text to edit again (Ctrl+Enter or click outside to finish)",
+      "Multi-line text with left/centre/right alignment, line spacing, letter spacing, italic and underline",
+      "Text on a path: select a text and a line or shape, press the button, and the text flows along it; the start position is adjustable",
+      "Added Georgia, Trebuchet, Courier and Comic to the font list",
+      "Multi-line text and text on a path survive SVG save and reopen"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 6: 글자 상자 편집, 여러 줄, 선 따라 쓰기",
+     "items": [
+      "글자를 캔버스에서 바로 쓰고 고쳐요: 글자 도구로 누르면 그 자리에서 입력, 글자를 두 번 누르면 다시 편집 (Ctrl+Enter 또는 바깥을 누르면 끝)",
+      "여러 줄 글자, 왼쪽·가운데·오른쪽 맞춤, 줄 간격, 글자 간격, 기울임, 밑줄",
+      "글자를 선 따라 쓰기: 글자 하나와 선(또는 도형)을 같이 골라 버튼을 누르면 선을 따라 글자가 흘러요. 시작 위치도 조절돼요",
+      "글꼴 목록에 Georgia·Trebuchet·Courier·Comic 추가",
+      "SVG로 받고 다시 열어도 여러 줄·선 따라 쓰기가 그대로 남아요"
+     ]
     }
    }
   },
@@ -1649,6 +3118,136 @@
       "Double-click a curve to add a point without changing the shape",
       "Ellipses convert to exact 4-point curves, and curves from imported SVG (C, S, Q, T) can be edited as nodes"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 5: pluma Bézier y tiradores de curva",
+     "items": [
+      "Herramienta pluma (✒️): haz clic para poner puntos y arrastra para sacar tiradores de curva; haz clic en el primer punto para cerrar, o vuelve a hacer clic en el último o usa los botones para terminar",
+      "Herramienta de nodos: selecciona un punto para ver sus tiradores y arrástralos para dar forma a la curva (Alt: solo un lado)",
+      "Haz suave o angular el punto seleccionado, todos los puntos suaves o angulares, y borra el punto seleccionado",
+      "Doble clic en una curva para añadir un punto sin cambiar la forma",
+      "Las elipses pasan a ser curvas exactas de 4 puntos, y las curvas de un SVG importado (C, S, Q, T) se pueden editar como nodos"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 5 : plume de Bézier et poignées de courbe",
+     "items": [
+      "Outil plume (✒️) : cliquez pour placer des points, faites glisser pour tirer des poignées de courbe ; cliquez sur le premier point pour fermer, ou recliquez sur le dernier ou utilisez les boutons pour terminer",
+      "Outil nœuds : sélectionnez un point pour voir ses poignées et faites-les glisser pour façonner la courbe (Alt : un seul côté)",
+      "Rendre le point sélectionné lisse ou anguleux, tous les points lisses ou anguleux, et supprimer le point sélectionné",
+      "Double-cliquez sur une courbe pour ajouter un point sans changer la forme",
+      "Les ellipses deviennent des courbes exactes à 4 points, et les courbes d'un SVG importé (C, S, Q, T) se modifient comme des nœuds"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 5: Bézier-Zeichenstift und Kurvengriffe",
+     "items": [
+      "Zeichenstift (✒️): klicken setzt Punkte, ziehen erzeugt Kurvengriffe; Klick auf den ersten Punkt schließt den Pfad, erneuter Klick auf den letzten Punkt oder die Schaltflächen beenden ihn",
+      "Knotenwerkzeug: einen Punkt auswählen, um seine Griffe zu sehen, und sie ziehen, um die Kurve zu formen (Alt: nur eine Seite)",
+      "Ausgewählten Punkt glatt oder eckig machen, alle Punkte glatt oder eckig, ausgewählten Punkt löschen",
+      "Doppelklick auf eine Kurve fügt einen Punkt hinzu, ohne die Form zu ändern",
+      "Ellipsen werden zu exakten 4-Punkt-Kurven, und Kurven aus importiertem SVG (C, S, Q, T) lassen sich als Knoten bearbeiten"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 5：ベジェペン、曲線ハンドルの編集",
+     "items": [
+      "ペンツール（✒️）：クリックで点を打ち、ドラッグすると曲線ハンドルができます。最初の点をクリックすると閉じ、最後の点をもう一度クリックするかボタンで終了します",
+      "点の編集で点をクリックするとハンドルが現れ、ドラッグして曲線を整えられます（Alt：片側のハンドルだけ）",
+      "選んだ点だけスムーズ・角に、すべてスムーズ・すべて角に、選んだ点を削除",
+      "曲線上をダブルクリックすると、形を保ったまま点が増えます",
+      "円は4点の正確な曲線に変わり、読み込んだSVGの曲線（C・S・Q・T）も点として編集できます"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 5：贝塞尔钢笔、曲线手柄编辑",
+     "items": [
+      "钢笔工具（✒️）：点击放置锚点，拖动拉出曲线手柄。点击第一个锚点闭合路径，再次点击最后一个锚点或使用按钮结束",
+      "锚点编辑时点击锚点会出现手柄，拖动即可调整曲线（Alt：只移动一侧手柄）",
+      "将所选锚点设为平滑或尖角，全部平滑或全部尖角，删除所选锚点",
+      "双击曲线可在不改变形状的情况下增加锚点",
+      "椭圆会转换为精确的 4 点曲线，导入 SVG 中的曲线（C、S、Q、T）也能按锚点编辑"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 5: caneta Bézier e alças de curva",
+     "items": [
+      "Ferramenta caneta (✒️): clique para pôr pontos e arraste para puxar alças de curva; clique no primeiro ponto para fechar, ou clique de novo no último ou use os botões para terminar",
+      "Ferramenta de nós: selecione um ponto para ver suas alças e arraste-as para moldar a curva (Alt: só um lado)",
+      "Deixe o ponto selecionado suave ou anguloso, todos os pontos suaves ou angulosos, e apague o ponto selecionado",
+      "Dê dois cliques numa curva para adicionar um ponto sem mudar a forma",
+      "Elipses viram curvas exatas de 4 pontos, e curvas de SVG importado (C, S, Q, T) podem ser editadas como nós"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 5: перо Безье и маркеры кривых",
+     "items": [
+      "Перо (✒️): щелчок ставит точку, перетаскивание вытягивает маркеры кривой; щелчок по первой точке замыкает контур, повторный щелчок по последней или кнопки — завершают",
+      "Редактирование узлов: выделите точку, чтобы увидеть её маркеры, и тяните их, чтобы придать кривой форму (Alt — только одна сторона)",
+      "Сделать выбранную точку гладкой или угловой, все точки гладкими или угловыми, удалить выбранную точку",
+      "Двойной щелчок по кривой добавляет точку, не меняя форму",
+      "Эллипсы превращаются в точные кривые из 4 точек, а кривые из импортированного SVG (C, S, Q, T) можно править как узлы"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 5: Bézier kalemi ve eğri tutamaçları",
+     "items": [
+      "Kalem aracı (✒️): tıklayarak nokta koyun, sürükleyerek eğri tutamaçları çıkarın; kapatmak için ilk noktaya tıklayın, bitirmek için son noktaya tekrar tıklayın veya düğmeleri kullanın",
+      "Düğüm aracı: tutamaçlarını görmek için bir nokta seçin ve eğriyi biçimlendirmek için sürükleyin (Alt: yalnızca bir taraf)",
+      "Seçili noktayı yumuşak veya köşeli yapın, tüm noktaları yumuşak veya köşeli yapın, seçili noktayı silin",
+      "Bir eğriye çift tıklayarak şekli değiştirmeden nokta ekleyin",
+      "Elipsler tam 4 noktalı eğrilere dönüşür; içe aktarılan SVG'deki eğriler (C, S, Q, T) de düğüm olarak düzenlenebilir"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 5: penna di Bézier e maniglie delle curve",
+     "items": [
+      "Strumento penna (✒️): clicca per mettere punti, trascina per estrarre le maniglie della curva; clicca sul primo punto per chiudere, o di nuovo sull'ultimo o usa i pulsanti per terminare",
+      "Strumento nodi: seleziona un punto per vederne le maniglie e trascinale per modellare la curva (Alt: un solo lato)",
+      "Rendi morbido o spigoloso il punto selezionato, tutti i punti morbidi o spigolosi, ed elimina il punto selezionato",
+      "Doppio clic su una curva per aggiungere un punto senza cambiare la forma",
+      "Le ellissi diventano curve esatte a 4 punti, e le curve di un SVG importato (C, S, Q, T) si possono modificare come nodi"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 5: pióro Béziera i uchwyty krzywych",
+     "items": [
+      "Pióro (✒️): klikaj, aby stawiać punkty, przeciągaj, aby wyciągać uchwyty krzywej; kliknij pierwszy punkt, aby zamknąć, albo ponownie ostatni lub użyj przycisków, aby zakończyć",
+      "Narzędzie węzłów: zaznacz punkt, aby zobaczyć jego uchwyty, i przeciągaj je, kształtując krzywą (Alt: tylko jedna strona)",
+      "Ustaw zaznaczony punkt jako gładki lub ostry, wszystkie punkty jako gładkie lub ostre, usuń zaznaczony punkt",
+      "Kliknij dwukrotnie krzywą, aby dodać punkt bez zmiany kształtu",
+      "Elipsy zamieniają się w dokładne krzywe z 4 punktów, a krzywe z importowanego SVG (C, S, Q, T) można edytować jako węzły"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 5: قلم بيزيه ومقابض المنحنيات",
+     "items": [
+      "أداة القلم (✒️): انقر لوضع النقاط واسحب لإخراج مقابض المنحنى؛ انقر على النقطة الأولى للإغلاق، أو انقر على الأخيرة مجددًا أو استخدم الأزرار للإنهاء",
+      "أداة النقاط: حدّد نقطة لتظهر مقابضها واسحبها لتشكيل المنحنى (Alt: جهة واحدة فقط)",
+      "جعل النقطة المحددة ناعمة أو حادة، وكل النقاط ناعمة أو حادة، وحذف النقطة المحددة",
+      "انقر نقرًا مزدوجًا على منحنى لإضافة نقطة دون تغيير الشكل",
+      "تتحول الأشكال البيضاوية إلى منحنيات دقيقة من 4 نقاط، ويمكن تحرير منحنيات SVG المستوردة (C وS وQ وT) كنقاط"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 5: Bezier pen and curve handles",
+     "items": [
+      "Pen tool: click to place points, drag to pull out curve handles; click the first point to close, or click the last point again or use the buttons to finish",
+      "Node tool: select a point to see its handles and drag them to shape the curve (Alt: move one side only)",
+      "Make the selected point smooth or sharp, all points smooth or sharp, and delete the selected point",
+      "Double-click a curve to add a point without changing the shape",
+      "Ellipses convert to exact 4-point curves, and curves from imported SVG (C, S, Q, T) can be edited as nodes"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 5: 베지어 펜, 곡선 손잡이 고치기",
+     "items": [
+      "펜 도구(✒️): 눌러서 점을 찍고 끌면 곡선 손잡이가 생겨요. 처음 점을 누르면 닫히고, 마지막 점을 다시 누르거나 버튼으로 끝내요",
+      "점 고치기에서 점을 누르면 손잡이가 나타나서 끌어 곡선을 다듬을 수 있어요 (Alt: 한쪽 손잡이만)",
+      "고른 점만 부드럽게·꺾기, 모두 부드럽게·모두 꺾기, 고른 점 지우기",
+      "곡선 위를 두 번 누르면 모양이 그대로인 채 점이 늘어요",
+      "원은 점 4개짜리 정확한 곡선으로 바뀌고, 가져온 SVG의 곡선(C·S·Q·T)도 점으로 고칠 수 있어요"
+     ]
     }
    }
   },
@@ -1672,6 +3271,136 @@
       "Eyedropper tool: copy fill and stroke style from an object, or paint it onto the object you selected first",
       "Colour palette with saved swatches and a screen colour picker",
       "Layers: double-click to rename, drag the grip to reorder, Shift-click to select several"
+     ]
+    },
+    "es": {
+     "title": "Fry Draw 4: redimensionar en 8 direcciones, rotar en grupo, ajuste inteligente, cuentagotas, paleta, renombrar y arrastrar capas",
+     "items": [
+      "La selección tiene 8 tiradores de tamaño; redimensiona y rota varios objetos a la vez (Mayús: mantener proporción, pasos de 15 grados)",
+      "Al mover, los objetos se ajustan a los bordes y centros de otros objetos y del lienzo, con líneas guía rosas (se puede desactivar en la pestaña Lienzo)",
+      "Cuentagotas: copia el relleno y el estilo de trazo de un objeto, o aplícalo al objeto que seleccionaste antes",
+      "Paleta de colores con muestras guardadas (guardar y borrar) y selector de color de la pantalla",
+      "Capas: doble clic para renombrar, arrastra ⠿ para reordenar, Mayús para seleccionar varias"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 4 : redimensionnement 8 directions, rotation groupée, magnétisme intelligent, pipette, palette, renommer et glisser les calques",
+     "items": [
+      "La sélection a 8 poignées de redimensionnement ; redimensionnez et faites pivoter plusieurs objets ensemble (Maj : garder les proportions, pas de 15 degrés)",
+      "En déplaçant, les objets s'aimantent aux bords et centres des autres objets et du canevas, avec des lignes roses (désactivable dans l'onglet Canevas)",
+      "Pipette : copie le remplissage et le style de trait d'un objet, ou l'applique à l'objet sélectionné avant",
+      "Palette de couleurs avec nuancier enregistré (ajouter, supprimer) et prélèvement de couleur à l'écran",
+      "Calques : double-clic pour renommer, glisser ⠿ pour réordonner, Maj pour en sélectionner plusieurs"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 4: 8-Wege-Skalierung, Gruppendrehung, intelligentes Einrasten, Pipette, Palette, Ebenen umbenennen und ziehen",
+     "items": [
+      "Auswahlen erhalten 8 Größengriffe; mehrere Objekte gemeinsam skalieren und drehen (Umschalt: Verhältnis halten, 15-Grad-Schritte)",
+      "Beim Verschieben rasten Objekte an Kanten und Mitten anderer Objekte und der Zeichenfläche ein, mit rosa Hilfslinien (im Tab Zeichenfläche abschaltbar)",
+      "Pipette: Füllung und Linienstil eines Objekts übernehmen oder auf das zuvor ausgewählte Objekt übertragen",
+      "Farbpalette mit gespeicherten Farbfeldern (speichern, löschen) und Farbaufnahme vom Bildschirm",
+      "Ebenen: Doppelklick zum Umbenennen, ⠿ ziehen zum Sortieren, Umschalt zum Mehrfachauswählen"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 4：8方向サイズ変更、複数回転、スナップ、スポイト、カラーパレット、レイヤー名・ドラッグ",
+     "items": [
+      "選んだ図形の周りに8つのサイズ変更点ができます。複数選んでもまとめて拡大・縮小・回転できます（Shift：比率維持・15度ずつ）",
+      "図形を動かすと、ほかの図形やキャンバスの端・中央にスナップし、ピンクの線で知らせます（キャンバスタブでオフにできます）",
+      "スポイトツール：図形の色と線のスタイルを取り込むか、先に別の図形を選んでおくとその図形に適用します",
+      "カラーパレットとマイカラーの保存・削除、画面から色を拾う",
+      "レイヤー：名前をダブルクリックで名前変更、⠿をドラッグで順番変更、Shiftで複数選択"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 4：8 向缩放、多对象旋转、智能吸附、吸管、调色板、图层重命名和拖动",
+     "items": [
+      "选中的图形周围有 8 个缩放点。多选时也能一起放大、缩小和旋转（Shift：保持比例、每次 15 度）",
+      "移动图形时会吸附到其他图形或画布的边缘和中心，并用粉色线提示（可在画布标签页关闭）",
+      "吸管工具：吸取图形的颜色和线条样式，或先选中另一个图形再将样式应用到它上面",
+      "调色板，可保存和删除自定义颜色，也能从屏幕取色",
+      "图层：双击名称重命名，拖动 ⠿ 调整顺序，按 Shift 多选"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 4: redimensionar em 8 direções, girar em grupo, encaixe inteligente, conta-gotas, paleta, renomear e arrastar camadas",
+     "items": [
+      "A seleção ganha 8 alças de tamanho; redimensione e gire vários objetos juntos (Shift: manter proporção, passos de 15 graus)",
+      "Ao mover, os objetos encaixam nas bordas e centros de outros objetos e da tela, com linhas-guia rosa (pode desligar na aba Tela)",
+      "Conta-gotas: copia o preenchimento e o estilo de traço de um objeto, ou aplica no objeto selecionado antes",
+      "Paleta de cores com amostras salvas (salvar e apagar) e captura de cor da tela",
+      "Camadas: dois cliques para renomear, arraste ⠿ para reordenar, Shift para selecionar várias"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 4: масштаб в 8 направлениях, поворот группы, умная привязка, пипетка, палитра, переименование и перетаскивание слоёв",
+     "items": [
+      "У выделения 8 маркеров размера; можно масштабировать и вращать несколько объектов сразу (Shift — сохранить пропорции, шаг 15 градусов)",
+      "При перемещении объекты прилипают к краям и центрам других объектов и холста, показывая розовые линии (отключается во вкладке «Холст»)",
+      "Пипетка: берёт заливку и стиль линии объекта или переносит их на объект, выбранный заранее",
+      "Палитра с сохранёнными цветами (сохранить, удалить) и выбор цвета с экрана",
+      "Слои: двойной щелчок — переименовать, перетащить ⠿ — изменить порядок, Shift — выбрать несколько"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 4: 8 yönlü boyutlandırma, toplu döndürme, akıllı yapışma, damlalık, palet, katman adı ve sürükleme",
+     "items": [
+      "Seçimlerde 8 boyutlandırma tutamacı var; birden çok nesneyi birlikte boyutlandırıp döndürün (Shift: oranı koru, 15 derecelik adımlar)",
+      "Taşırken nesneler diğer nesnelerin ve tuvalin kenarlarına ve merkezlerine yapışır, pembe çizgilerle gösterilir (Tuval sekmesinden kapatılabilir)",
+      "Damlalık aracı: bir nesnenin dolgu ve çizgi stilini alır ya da önce seçtiğiniz nesneye uygular",
+      "Kayıtlı renklerle renk paleti (kaydet, sil) ve ekrandan renk seçici",
+      "Katmanlar: yeniden adlandırmak için çift tıklayın, sıralamak için ⠿ tutamacını sürükleyin, birden çok seçmek için Shift"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 4: ridimensionamento in 8 direzioni, rotazione di gruppo, aggancio intelligente, contagocce, tavolozza, rinomina e trascina livelli",
+     "items": [
+      "La selezione ha 8 maniglie di ridimensionamento; ridimensiona e ruota più oggetti insieme (Maiusc: mantieni proporzioni, passi di 15 gradi)",
+      "Spostandoli, gli oggetti si agganciano a bordi e centri di altri oggetti e della tela, con linee guida rosa (disattivabile nella scheda Tela)",
+      "Contagocce: copia riempimento e stile del tratto da un oggetto, o applicalo all'oggetto selezionato prima",
+      "Tavolozza con campioni salvati (salva ed elimina) e selettore di colore dallo schermo",
+      "Livelli: doppio clic per rinominare, trascina ⠿ per riordinare, Maiusc per selezionarne più di uno"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 4: skalowanie w 8 kierunkach, obracanie grupy, inteligentne przyciąganie, pipeta, paleta, nazwy i przeciąganie warstw",
+     "items": [
+      "Zaznaczenie ma 8 uchwytów rozmiaru; skaluj i obracaj kilka obiektów naraz (Shift: zachowaj proporcje, co 15 stopni)",
+      "Podczas przesuwania obiekty przyciągają się do krawędzi i środków innych obiektów oraz płótna, z różowymi liniami (można wyłączyć na karcie Płótno)",
+      "Pipeta: pobiera wypełnienie i styl linii z obiektu albo nakłada je na wcześniej zaznaczony obiekt",
+      "Paleta kolorów z zapisanymi próbkami (zapisz, usuń) i pobieranie koloru z ekranu",
+      "Warstwy: kliknij dwukrotnie, aby zmienić nazwę, przeciągnij ⠿, aby zmienić kolejność, Shift, aby zaznaczyć kilka"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 4: تغيير الحجم من 8 اتجاهات، تدوير مجموعة، التصاق ذكي، قطّارة، لوحة ألوان، تسمية الطبقات وسحبها",
+     "items": [
+      "للتحديد 8 مقابض لتغيير الحجم، ويمكن تغيير حجم عدة كائنات وتدويرها معًا (Shift: الحفاظ على النسبة، بخطوات 15 درجة)",
+      "عند التحريك تلتصق الكائنات بحواف ومراكز الكائنات الأخرى واللوحة مع خطوط إرشاد وردية (يمكن إيقافها من تبويب اللوحة)",
+      "أداة القطّارة: تنسخ التعبئة ونمط الخط من كائن، أو تطبقهما على الكائن الذي حددته أولًا",
+      "لوحة ألوان مع ألوان محفوظة (حفظ وحذف) والتقاط لون من الشاشة",
+      "الطبقات: انقر نقرًا مزدوجًا لإعادة التسمية، واسحب ⠿ لتغيير الترتيب، وShift لتحديد عدة طبقات"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 4: 8-way resize, group rotate, smart snapping, eyedropper, palette, layer rename and drag",
+     "items": [
+      "Selections get 8 resize handles; resize and rotate several objects together (Shift: keep ratio, 15 degree steps)",
+      "Objects snap to the edges and centres of other objects and the canvas while moving, with pink guide lines (can be turned off in the Canvas tab)",
+      "Eyedropper tool: copy fill and stroke style from an object, or paint it onto the object you selected first",
+      "Colour palette with saved swatches and a screen colour picker",
+      "Layers: double-click to rename, drag the grip to reorder, Shift-click to select several"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 4: 8방향 크기 조절, 여러 개 돌리기, 달라붙기, 스포이트, 색 팔레트, 레이어 이름·끌기",
+     "items": [
+      "고른 도형 둘레에 8개의 크기 조절 점이 생겨요. 여러 개를 골라도 한꺼번에 늘이고 줄이고 돌릴 수 있어요 (Shift: 비율 유지·15도씩)",
+      "도형을 옮길 때 다른 도형이나 캔버스의 가장자리·가운데에 달라붙고 분홍 줄로 알려줘요 (캔버스 탭에서 끌 수 있어요)",
+      "스포이트 도구: 도형의 색과 선 모양을 가져오거나, 먼저 다른 도형을 골라 두면 그 도형에 입혀요",
+      "색 팔레트와 내 색 저장·지우기, 화면에서 색 고르기",
+      "레이어: 이름 두 번 눌러 이름 바꾸기, ⠿를 끌어서 순서 바꾸기, Shift로 여러 개 고르기"
      ]
     }
    }
@@ -1699,6 +3428,149 @@
       "SVG downloads now carry editing data, so reopening the file restores everything exactly",
       "Fixed rounding errors when scaling objects"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 3: estilos de trazo, puntas de flecha, modos de fusión, tamaño numérico",
+     "items": [
+      "Estilos de trazo: longitud y separación de guiones, puntos redondos, extremos (redondo, plano, cuadrado) y uniones (redonda, en punta, biselada)",
+      "Puntas de flecha: añade flecha, flecha abierta, punto, rombo o barra a cualquier extremo de líneas y curvas, con tamaño ajustable",
+      "Modos de fusión: 12 modos como multiplicar, trama y superponer",
+      "Edita posición y tamaño con números X, Y, ancho y alto (funciona con varios objetos y bloqueo de proporción)",
+      "Las descargas SVG ahora incluyen los datos de edición, así que al reabrir el archivo todo se recupera tal cual",
+      "Se corrigieron errores de redondeo al escalar objetos"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 3 : styles de trait, pointes de flèche, modes de fusion, taille numérique",
+     "items": [
+      "Styles de trait : longueur et écart des tirets, pointillés ronds, extrémités (arrondie, plate, carrée) et jointures (arrondie, pointue, biseautée)",
+      "Pointes de flèche : ajoutez flèche, flèche ouverte, point, losange ou barre à chaque extrémité des lignes et courbes, taille réglable",
+      "Modes de fusion : 12 modes comme produit, superposition et incrustation",
+      "Modifiez position et taille avec les valeurs X, Y, largeur et hauteur (plusieurs objets possibles, avec verrouillage des proportions)",
+      "Les SVG téléchargés contiennent désormais les données d'édition, donc rouvrir le fichier restaure tout à l'identique",
+      "Correction d'erreurs d'arrondi lors du redimensionnement"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 3: Linienstile, Pfeilspitzen, Mischmodi, numerische Größe",
+     "items": [
+      "Linienstile: Strichlänge und Abstand, runde Punkte, Linienenden (rund, flach, eckig) und Ecken (rund, spitz, abgeschrägt)",
+      "Pfeilspitzen: Pfeil, offener Pfeil, Punkt, Raute oder Balken an beide Enden von Linien und Kurven, Größe einstellbar",
+      "Mischmodi: 12 Modi wie Multiplizieren, Negativ multiplizieren und Ineinanderkopieren",
+      "Position und Größe über X, Y, Breite und Höhe bearbeiten (auch für mehrere Objekte, mit Seitenverhältnissperre)",
+      "SVG-Downloads enthalten jetzt Bearbeitungsdaten, beim erneuten Öffnen ist alles exakt wiederhergestellt",
+      "Rundungsfehler beim Skalieren behoben"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 3：線のスタイル、矢印、描画モード、数値でサイズ変更",
+     "items": [
+      "線のスタイル：破線の長さ・間隔、丸い点線、線端（丸・平ら・四角）、角（丸・とがり・面取り）",
+      "矢印：線と曲線の両端に矢印・開いた矢印・丸・ひし形・棒を付けられ、大きさも調整",
+      "描画モード：乗算・スクリーン・オーバーレイなど12種類",
+      "位置とサイズをX・Y・幅・高さの数値で編集（複数選択でもOK、比率固定も可能）",
+      "SVGで保存すると編集情報も一緒に入るので、開き直してもそのまま続けて編集できます",
+      "サイズ変更時に小数点の誤差が出ていた問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 3：线条样式、箭头、混合模式、用数字修改尺寸",
+     "items": [
+      "线条样式：虚线长度与间隔、圆点虚线、端点（圆头、平头、方头）、拐角（圆角、尖角、斜角）",
+      "箭头：可在直线和曲线两端添加箭头、开放箭头、圆点、菱形、短杠，并调整大小",
+      "混合模式：正片叠底、滤色、叠加等 12 种",
+      "用 X、Y、宽、高数字修改位置和尺寸（可多选，也可锁定比例）",
+      "保存为 SVG 时会附带编辑信息，重新打开后可原样继续编辑",
+      "修复了缩放时出现小数误差的问题"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 3: estilos de traço, pontas de seta, modos de mesclagem, tamanho numérico",
+     "items": [
+      "Estilos de traço: comprimento e espaço dos tracejados, pontilhado redondo, pontas (arredondada, reta, quadrada) e junções (arredondada, em ponta, chanfrada)",
+      "Pontas de seta: adicione seta, seta aberta, ponto, losango ou barra em qualquer ponta de linhas e curvas, com tamanho ajustável",
+      "Modos de mesclagem: 12 modos como multiplicar, tela e sobrepor",
+      "Edite posição e tamanho com números X, Y, largura e altura (funciona com vários objetos, com trava de proporção)",
+      "Os downloads SVG agora levam os dados de edição, então reabrir o arquivo restaura tudo exatamente",
+      "Corrigidos erros de arredondamento ao redimensionar objetos"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 3: стили линий, наконечники стрелок, режимы наложения, размер числом",
+     "items": [
+      "Стили линий: длина и промежуток штрихов, круглые точки, концы (круглый, плоский, квадратный) и стыки (скруглённый, острый, срезанный)",
+      "Наконечники: стрелка, открытая стрелка, точка, ромб или черта на любом конце линий и кривых, размер настраивается",
+      "Режимы наложения: 12 режимов, например умножение, экран и перекрытие",
+      "Положение и размер задаются числами X, Y, ширина и высота (можно для нескольких объектов, с фиксацией пропорций)",
+      "Скачанный SVG теперь содержит данные редактирования, и при повторном открытии всё восстанавливается в точности",
+      "Исправлены ошибки округления при масштабировании"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 3: çizgi stilleri, ok uçları, karışım modları, sayıyla boyut",
+     "items": [
+      "Çizgi stilleri: kesik çizgi uzunluğu ve aralığı, yuvarlak noktalar, uç biçimleri (yuvarlak, düz, kare) ve köşe birleşimleri (yuvarlak, sivri, pahlı)",
+      "Ok uçları: çizgi ve eğrilerin iki ucuna ok, açık ok, nokta, eşkenar dörtgen veya çubuk ekleyin, boyut ayarlanabilir",
+      "Karışım modları: çoğalt, ekran ve bindirme gibi 12 mod",
+      "Konumu ve boyutu X, Y, genişlik ve yükseklik sayılarıyla düzenleyin (birden çok nesnede de çalışır, oran kilidiyle)",
+      "SVG indirmeleri artık düzenleme verilerini taşıyor; dosyayı yeniden açınca her şey aynen geri gelir",
+      "Nesneleri ölçeklerken oluşan yuvarlama hataları düzeltildi"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 3: stili del tratto, punte di freccia, metodi di fusione, dimensioni numeriche",
+     "items": [
+      "Stili del tratto: lunghezza e spazio dei trattini, puntini tondi, estremità (arrotondata, piatta, quadrata) e giunzioni (arrotondata, a spigolo, smussata)",
+      "Punte di freccia: aggiungi freccia, freccia aperta, punto, rombo o barra a ciascuna estremità di linee e curve, con dimensione regolabile",
+      "Metodi di fusione: 12 metodi come moltiplica, schermo e sovrapponi",
+      "Modifica posizione e dimensioni con i numeri X, Y, larghezza e altezza (anche per più oggetti, con blocco proporzioni)",
+      "I download SVG ora includono i dati di modifica, così riaprendo il file tutto torna esattamente com'era",
+      "Corretti errori di arrotondamento nel ridimensionamento"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 3: style linii, groty strzałek, tryby mieszania, rozmiar liczbowo",
+     "items": [
+      "Style linii: długość i odstęp kresek, okrągłe kropki, zakończenia (okrągłe, płaskie, kwadratowe) i narożniki (zaokrąglone, ostre, ścięte)",
+      "Groty: dodaj strzałkę, otwartą strzałkę, kropkę, romb lub kreskę na dowolnym końcu linii i krzywych, z regulacją rozmiaru",
+      "Tryby mieszania: 12 trybów, m.in. mnożenie, ekran i nakładka",
+      "Edytuj pozycję i rozmiar liczbami X, Y, szerokość i wysokość (działa dla wielu obiektów, z blokadą proporcji)",
+      "Pobrane pliki SVG zawierają teraz dane edycji, więc po ponownym otwarciu wszystko wraca dokładnie",
+      "Poprawiono błędy zaokrągleń przy skalowaniu"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 3: أنماط الخط، رؤوس الأسهم، أوضاع المزج، الحجم بالأرقام",
+     "items": [
+      "أنماط الخط: طول الشُّرَط والمسافة بينها، ونقاط مستديرة، ونهايات الخط (مستديرة، مسطحة، مربعة)، والزوايا (مستديرة، حادة، مشطوفة)",
+      "رؤوس الأسهم: أضف سهمًا أو سهمًا مفتوحًا أو نقطة أو معينًا أو شَرطة إلى أي طرف من الخطوط والمنحنيات مع ضبط الحجم",
+      "أوضاع المزج: 12 وضعًا مثل الضرب والشاشة والتراكب",
+      "تعديل الموضع والحجم بأرقام X وY والعرض والارتفاع (يعمل مع عدة كائنات مع قفل النسبة)",
+      "تتضمن ملفات SVG المنزَّلة الآن بيانات التحرير، فيعود كل شيء كما هو عند إعادة فتح الملف",
+      "إصلاح أخطاء التقريب عند تغيير حجم الكائنات"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 3: stroke styles, arrowheads, blend modes, numeric size",
+     "items": [
+      "Stroke styles: dash length and gap, round dots, line caps (round, butt, square) and joins (round, miter, bevel)",
+      "Arrowheads: add an arrow, open arrow, dot, diamond or bar to either end of lines and curves, with adjustable size",
+      "Blend modes: 12 modes such as multiply, screen and overlay",
+      "Edit position and size with X, Y, width and height numbers (works for several objects, with aspect lock)",
+      "SVG downloads now carry editing data, so reopening the file restores everything exactly",
+      "Fixed rounding errors when scaling objects"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 3: 선 모양, 화살표, 섞기 방식, 숫자로 크기 고치기",
+     "items": [
+      "선 모양: 점선 길이·간격, 동그란 점선, 끝 모양(둥글게·평평하게·네모), 꺾이는 곳(둥글게·뾰족하게·깎아서)",
+      "화살표: 선과 곡선의 양쪽 끝에 화살표·열린 화살표·동그라미·마름모·막대 달기, 크기 조절",
+      "섞기 방식: 곱하기·스크린·오버레이 등 12가지",
+      "위치와 크기를 X·Y·가로·세로 숫자로 고치기 (여러 개를 골라도 되고 비율 지키기 가능)",
+      "SVG로 받으면 편집 정보가 함께 들어가서 다시 열면 그대로 이어서 고칠 수 있어요",
+      "크기를 바꿀 때 소수점 오차가 생기던 문제 고침"
+     ]
     }
    }
   },
@@ -1725,6 +3597,149 @@
       "Layer list: show/hide, lock, reorder",
       "Insert your own pictures (PNG/JPG), choose a font and bold"
      ]
+    },
+    "es": {
+     "title": "Fry Draw 2: edición de nodos, grupos, operaciones de formas, capas",
+     "items": [
+      "Herramienta de nodos (N): arrastra los puntos de curvas, polígonos, rectángulos y elipses; doble clic en una línea para añadir un punto o en un punto para borrarlo; cambia entre angular y suave",
+      "Agrupar/desagrupar (Ctrl+G), alinear (izquierda, centro, derecha, arriba, abajo) y distribuir uniformemente",
+      "Operaciones de formas: unir, intersecar, restar, excluir",
+      "Degradados (lineal, radial) con dirección, desenfoque y sombra",
+      "Lista de capas: mostrar/ocultar, bloquear, reordenar",
+      "Inserta tus propias imágenes (PNG/JPG), elige fuente y negrita"
+     ]
+    },
+    "fr": {
+     "title": "Fry Draw 2 : édition des nœuds, groupes, opérations booléennes, calques",
+     "items": [
+      "Outil nœuds (N) : déplacez les points des courbes, polygones, rectangles et ellipses ; double-cliquez sur une ligne pour ajouter un point ou sur un point pour le supprimer ; basculez anguleux/lisse",
+      "Grouper/dissocier (Ctrl+G), aligner (gauche, centre, droite, haut, bas) et répartir uniformément",
+      "Opérations de formes : union, intersection, soustraction, exclusion",
+      "Dégradés (linéaire, radial) avec direction, flou et ombre portée",
+      "Liste des calques : afficher/masquer, verrouiller, réordonner",
+      "Insérez vos propres images (PNG/JPG), choisissez une police et le gras"
+     ]
+    },
+    "de": {
+     "title": "Fry Draw 2: Knotenbearbeitung, Gruppen, boolesche Formen, Ebenen",
+     "items": [
+      "Knotenwerkzeug (N): Punkte von Kurven, Polygonen, Rechtecken und Ellipsen ziehen, Doppelklick auf eine Linie fügt einen Punkt hinzu, auf einen Punkt löscht ihn, eckig/glatt umschalten",
+      "Gruppieren/aufheben (Strg+G), ausrichten (links, Mitte, rechts, oben, unten) und gleichmäßig verteilen",
+      "Formoperationen: vereinen, Schnittmenge, subtrahieren, ausschließen",
+      "Verläufe (linear, radial) mit Richtung, Weichzeichnung und Schlagschatten",
+      "Ebenenliste: ein-/ausblenden, sperren, Reihenfolge ändern",
+      "Eigene Bilder (PNG/JPG) einfügen, Schrift und Fett wählen"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 2：点の編集、グループ化、図形の合成、レイヤー",
+     "items": [
+      "点の編集ツール（N）：曲線・多角形・四角・円の点をドラッグで移動、線をダブルクリックで点を追加、点をダブルクリックで削除、角／スムーズの切り替え",
+      "グループ化・解除（Ctrl+G）、整列（左・中央・右・上・下）と横・縦の間隔をそろえる",
+      "図形の合成：1つに合体、重なりだけ、型抜き、重なりを除外",
+      "グラデーション（線形・円形）と向き、ぼかし、影",
+      "レイヤー一覧：表示／非表示、ロック、前後の順番変更",
+      "自分の画像（PNG・JPG）を挿入、フォント選択と太字"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 2：锚点编辑、编组、图形合并、图层",
+     "items": [
+      "锚点编辑工具（N）：拖动曲线、多边形、矩形和椭圆的锚点；双击线条添加锚点，双击锚点删除；切换尖角/平滑",
+      "编组/取消编组（Ctrl+G），对齐（左、中、右、上、下）与水平/垂直等距分布",
+      "图形合并：联集、交集、减去、排除重叠",
+      "渐变（线性、径向）及方向、模糊、阴影",
+      "图层列表：显示/隐藏、锁定、调整前后顺序",
+      "插入自己的图片（PNG、JPG），选择字体和加粗"
+     ]
+    },
+    "pt": {
+     "title": "Fry Draw 2: edição de nós, grupos, operações de formas, camadas",
+     "items": [
+      "Ferramenta de nós (N): arraste pontos de curvas, polígonos, retângulos e elipses; dois cliques numa linha adicionam um ponto e num ponto o apagam; alterne entre anguloso e suave",
+      "Agrupar/desagrupar (Ctrl+G), alinhar (esquerda, centro, direita, topo, base) e distribuir igualmente",
+      "Operações de formas: unir, interseção, subtrair, excluir",
+      "Degradês (linear, radial) com direção, desfoque e sombra",
+      "Lista de camadas: mostrar/ocultar, bloquear, reordenar",
+      "Insira suas próprias imagens (PNG/JPG), escolha fonte e negrito"
+     ]
+    },
+    "ru": {
+     "title": "Fry Draw 2: редактирование узлов, группы, булевы операции, слои",
+     "items": [
+      "Инструмент узлов (N): двигайте точки кривых, многоугольников, прямоугольников и эллипсов; двойной щелчок по линии добавляет точку, по точке — удаляет; переключение угловая/гладкая",
+      "Группировка/разгруппировка (Ctrl+G), выравнивание (слева, по центру, справа, сверху, снизу) и равномерное распределение",
+      "Операции с фигурами: объединение, пересечение, вычитание, исключение",
+      "Градиенты (линейный, радиальный) с направлением, размытие и тень",
+      "Список слоёв: показать/скрыть, заблокировать, изменить порядок",
+      "Вставка своих картинок (PNG/JPG), выбор шрифта и жирный"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw 2: düğüm düzenleme, gruplar, şekil birleştirme, katmanlar",
+     "items": [
+      "Düğüm aracı (N): eğri, çokgen, dikdörtgen ve elipslerin noktalarını sürükleyin; nokta eklemek için çizgiye, silmek için noktaya çift tıklayın; köşeli/yumuşak arasında geçiş yapın",
+      "Grupla/grubu çöz (Ctrl+G), hizala (sol, orta, sağ, üst, alt) ve eşit dağıt",
+      "Şekil işlemleri: birleştir, kesişim, çıkar, hariç tut",
+      "Degradeler (doğrusal, dairesel) ve yön, bulanıklık ve gölge",
+      "Katman listesi: göster/gizle, kilitle, sırala",
+      "Kendi resimlerinizi (PNG/JPG) ekleyin, yazı tipi ve kalın seçin"
+     ]
+    },
+    "it": {
+     "title": "Fry Draw 2: modifica dei nodi, gruppi, operazioni sulle forme, livelli",
+     "items": [
+      "Strumento nodi (N): trascina i punti di curve, poligoni, rettangoli ed ellissi; doppio clic su una linea per aggiungere un punto o su un punto per eliminarlo; passa tra spigoloso e morbido",
+      "Raggruppa/separa (Ctrl+G), allinea (sinistra, centro, destra, alto, basso) e distribuisci uniformemente",
+      "Operazioni sulle forme: unione, intersezione, sottrazione, esclusione",
+      "Gradienti (lineare, radiale) con direzione, sfocatura e ombra",
+      "Elenco livelli: mostra/nascondi, blocca, riordina",
+      "Inserisci le tue immagini (PNG/JPG), scegli carattere e grassetto"
+     ]
+    },
+    "pl": {
+     "title": "Fry Draw 2: edycja węzłów, grupy, operacje logiczne na kształtach, warstwy",
+     "items": [
+      "Narzędzie węzłów (N): przeciągaj punkty krzywych, wielokątów, prostokątów i elips; kliknij dwukrotnie linię, aby dodać punkt, lub punkt, aby go usunąć; przełączaj ostry/gładki",
+      "Grupuj/rozgrupuj (Ctrl+G), wyrównaj (do lewej, środka, prawej, góry, dołu) i rozłóż równomiernie",
+      "Operacje na kształtach: suma, część wspólna, odejmowanie, wykluczenie",
+      "Gradienty (liniowy, radialny) z kierunkiem, rozmycie i cień",
+      "Lista warstw: pokaż/ukryj, zablokuj, zmień kolejność",
+      "Wstawiaj własne obrazy (PNG/JPG), wybieraj czcionkę i pogrubienie"
+     ]
+    },
+    "ar": {
+     "title": "Fry Draw 2: تحرير النقاط، التجميع، دمج الأشكال، الطبقات",
+     "items": [
+      "أداة النقاط (N): اسحب نقاط المنحنيات والمضلعات والمستطيلات والأشكال البيضاوية، وانقر نقرًا مزدوجًا على خط لإضافة نقطة أو على نقطة لحذفها، وبدّل بين الحاد والناعم",
+      "تجميع/فك التجميع (Ctrl+G)، ومحاذاة (يسار، وسط، يمين، أعلى، أسفل)، وتوزيع متساوٍ",
+      "عمليات الأشكال: توحيد، تقاطع، طرح، استبعاد",
+      "تدرجات (خطي، دائري) مع الاتجاه، والتمويه، والظل",
+      "قائمة الطبقات: إظهار/إخفاء، قفل، تغيير الترتيب",
+      "أدرج صورك الخاصة (PNG/JPG)، واختر الخط والخط العريض"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw 2: node editing, groups, boolean shapes, layers",
+     "items": [
+      "Node tool (N): drag points of curves, polygons, rectangles and ellipses, double-click a line to add a point or a point to delete it, switch sharp/smooth",
+      "Group/ungroup (Ctrl+G), align (left, centre, right, top, bottom) and distribute evenly",
+      "Shape operations: union, intersect, subtract, exclude",
+      "Gradients (linear, radial) with direction, blur and drop shadow",
+      "Layer list: show/hide, lock, reorder",
+      "Insert your own pictures (PNG/JPG), choose a font and bold"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 2: 점 고치기, 묶기, 합치기, 레이어",
+     "items": [
+      "점 고치기 도구(N): 곡선·다각형·네모·원의 점을 끌어 옮기고, 선을 두 번 눌러 점 늘리기, 점을 두 번 눌러 지우기, 꺾인 선/부드러운 선 바꾸기",
+      "묶기·풀기(Ctrl+G), 정렬(왼쪽·가운데·오른쪽·위·아래)과 가로·세로 간격 같게",
+      "도형 합치기: 하나로 합치기, 겹친 곳만, 빼기, 겹친 곳 빼기",
+      "그라데이션(직선·둥글게)과 방향, 흐리게, 그림자",
+      "레이어 목록: 보이기/숨기기, 잠그기, 앞뒤 순서 바꾸기",
+      "내 그림(PNG·JPG) 넣기, 글꼴 고르기와 굵게"
+     ]
     }
    }
   },
@@ -1732,7 +3747,176 @@
    "date": "2026-11-05",
    "build": "v1",
    "title": "Fry Draw 첫 공개",
-   "tr": {"en": {"title": "Fry Draw first release", "items": ["Drawing tools: freehand, straight line, smooth curve, square, circle, polygon, star, text, colour fill, eraser", "Selecting: move, rotate, resize, flip, duplicate, change order, select several at once", "Symmetry drawing: one stroke repeats 2 to 24 times around the centre, mirror flip also possible", "15 patterns: spirograph, rose curve, Lissajous, spiral, golden spiral, sunflower dots, flower pattern, star shape, string art, concentric shapes, waves, dot grid, arc tiles, Koch snowflake, Sierpinski triangle, heart", "Set the canvas size yourself, background colour or transparent background, grid and snap to grid", "Ask the AI (test feature) in words to draw shapes", "Export as PNG (1x and 2x), SVG or project file; open SVG or project files; auto save"]}},
+   "tr": {
+    "en": {
+     "title": "Fry Draw first release",
+     "items": [
+      "Drawing tools: freehand, straight line, smooth curve, square, circle, polygon, star, text, colour fill, eraser",
+      "Selecting: move, rotate, resize, flip, duplicate, change order, select several at once",
+      "Symmetry drawing: one stroke repeats 2 to 24 times around the centre, mirror flip also possible",
+      "15 patterns: spirograph, rose curve, Lissajous, spiral, golden spiral, sunflower dots, flower pattern, star shape, string art, concentric shapes, waves, dot grid, arc tiles, Koch snowflake, Sierpinski triangle, heart",
+      "Set the canvas size yourself, background colour or transparent background, grid and snap to grid",
+      "Ask the AI (test feature) in words to draw shapes",
+      "Export as PNG (1x and 2x), SVG or project file; open SVG or project files; auto save"
+     ]
+    },
+    "es": {
+     "title": "Primera versión de Fry Draw",
+     "items": [
+      "Herramientas de dibujo: mano alzada, línea recta, curva suave, cuadrado, círculo, polígono, estrella, texto, relleno de color, borrador",
+      "Selección: mover, rotar, redimensionar, voltear, duplicar, cambiar el orden, seleccionar varios a la vez",
+      "Dibujo simétrico: un trazo se repite de 2 a 24 veces alrededor del centro, también con volteo en espejo",
+      "15 patrones: espirógrafo, curva rosa, Lissajous, espiral, espiral áurea, puntos de girasol, motivo floral, estrella, arte con hilos, formas concéntricas, ondas, cuadrícula de puntos, mosaico de arcos, copo de Koch, triángulo de Sierpinski, corazón",
+      "Define tú el tamaño del lienzo, color de fondo o fondo transparente, cuadrícula y ajuste a la cuadrícula",
+      "Pide a la IA (función de prueba) con palabras que dibuje formas",
+      "Exporta como PNG (1x y 2x), SVG o archivo de proyecto; abre SVG o archivos de proyecto; guardado automático"
+     ]
+    },
+    "fr": {
+     "title": "Première version de Fry Draw",
+     "items": [
+      "Outils de dessin : main levée, ligne droite, courbe lisse, carré, cercle, polygone, étoile, texte, remplissage, gomme",
+      "Sélection : déplacer, faire pivoter, redimensionner, retourner, dupliquer, changer l'ordre, sélectionner plusieurs à la fois",
+      "Dessin symétrique : un trait se répète de 2 à 24 fois autour du centre, avec effet miroir possible",
+      "15 motifs : spirographe, courbe en rose, Lissajous, spirale, spirale d'or, points de tournesol, motif floral, étoile, art filaire, formes concentriques, vagues, grille de points, tuiles en arc, flocon de Koch, triangle de Sierpinski, cœur",
+      "Définissez vous-même la taille du canevas, la couleur ou la transparence du fond, la grille et l'aimantation à la grille",
+      "Demandez à l'IA (fonction d'essai) de dessiner des formes en quelques mots",
+      "Export en PNG (1x et 2x), SVG ou fichier projet ; ouverture de SVG ou de fichiers projet ; enregistrement automatique"
+     ]
+    },
+    "de": {
+     "title": "Erste Version von Fry Draw",
+     "items": [
+      "Zeichenwerkzeuge: Freihand, gerade Linie, glatte Kurve, Quadrat, Kreis, Polygon, Stern, Text, Farbfüllung, Radierer",
+      "Auswahl: verschieben, drehen, skalieren, spiegeln, duplizieren, Reihenfolge ändern, mehrere gleichzeitig auswählen",
+      "Symmetrisch zeichnen: ein Strich wiederholt sich 2- bis 24-mal um die Mitte, auch gespiegelt",
+      "15 Muster: Spirograph, Rosenkurve, Lissajous, Spirale, goldene Spirale, Sonnenblumenpunkte, Blumenmuster, Sternform, Fadenbild, konzentrische Formen, Wellen, Punktraster, Bogenkacheln, Koch-Schneeflocke, Sierpinski-Dreieck, Herz",
+      "Zeichenflächengröße selbst festlegen, Hintergrundfarbe oder transparenter Hintergrund, Raster und Einrasten am Raster",
+      "Die KI (Testfunktion) per Text bitten, Formen zu zeichnen",
+      "Export als PNG (1x und 2x), SVG oder Projektdatei; SVG- und Projektdateien öffnen; automatisches Speichern"
+     ]
+    },
+    "ja": {
+     "title": "Fry Draw 初公開",
+     "items": [
+      "描画ツール：フリーハンド、直線、なめらかな曲線、四角、円、多角形、星、文字、塗りつぶし、消しゴム",
+      "選択：移動、回転、サイズ変更、反転、複製、順番変更、複数選択",
+      "対称描画：1回描くと2〜24重に回転して重なり、鏡像反転も可能",
+      "模様15種：スピログラフ、バラ曲線、リサジュー、らせん、黄金らせん、ひまわりの点、花模様、星形、ストリングアート、同心図形、波、点グリッド、円弧タイル、コッホ雪片、シェルピンスキーの三角形、ハート",
+      "キャンバスサイズを自由に決め、背景色と透明背景、グリッドとグリッドへのスナップ",
+      "AI（試験機能）に文章で指示して図形の絵を描く",
+      "PNG（1倍・2倍）、SVG、プロジェクトファイルで保存し、SVG・プロジェクトファイルを開く、自動保存"
+     ]
+    },
+    "zh": {
+     "title": "Fry Draw 首次发布",
+     "items": [
+      "绘图工具：自由线条、直线、平滑曲线、矩形、圆、多边形、星形、文字、颜色填充、橡皮擦",
+      "选择：移动、旋转、缩放、翻转、复制、调整顺序、多选",
+      "对称绘图：画一笔即可绕中心旋转重复 2～24 次，也可镜像翻转",
+      "15 种图案：繁花曲线、玫瑰线、利萨茹曲线、螺旋、黄金螺旋、向日葵点阵、花纹、星形、绕线画、同心图形、波浪、点阵网格、圆弧拼贴、科赫雪花、谢尔宾斯基三角形、爱心",
+      "自定义画布尺寸，设置背景色或透明背景，网格及对齐网格",
+      "用文字让 AI（测试功能）绘制图形",
+      "导出为 PNG（1 倍、2 倍）、SVG 或项目文件，可打开 SVG 和项目文件，自动保存"
+     ]
+    },
+    "pt": {
+     "title": "Primeira versão do Fry Draw",
+     "items": [
+      "Ferramentas de desenho: mão livre, linha reta, curva suave, quadrado, círculo, polígono, estrela, texto, preenchimento de cor, borracha",
+      "Seleção: mover, girar, redimensionar, espelhar, duplicar, mudar a ordem, selecionar vários de uma vez",
+      "Desenho simétrico: um traço se repete de 2 a 24 vezes ao redor do centro, com espelhamento também",
+      "15 padrões: espirógrafo, curva rosa, Lissajous, espiral, espiral áurea, pontos de girassol, padrão floral, estrela, arte com fios, formas concêntricas, ondas, grade de pontos, mosaico de arcos, floco de Koch, triângulo de Sierpinski, coração",
+      "Defina você mesmo o tamanho da tela, cor de fundo ou fundo transparente, grade e encaixe na grade",
+      "Peça à IA (recurso de teste) em palavras para desenhar formas",
+      "Exporte como PNG (1x e 2x), SVG ou arquivo de projeto; abra SVG ou arquivos de projeto; salvamento automático"
+     ]
+    },
+    "ru": {
+     "title": "Первый выпуск Fry Draw",
+     "items": [
+      "Инструменты рисования: от руки, прямая линия, плавная кривая, квадрат, круг, многоугольник, звезда, текст, заливка, ластик",
+      "Выделение: перемещение, поворот, изменение размера, отражение, дублирование, смена порядка, выбор нескольких сразу",
+      "Симметричное рисование: один штрих повторяется от 2 до 24 раз вокруг центра, можно и зеркально",
+      "15 узоров: спирограф, роза Гранди, фигуры Лиссажу, спираль, золотая спираль, точки подсолнуха, цветочный узор, звезда, изонить, концентрические фигуры, волны, сетка точек, плитки из дуг, снежинка Коха, треугольник Серпинского, сердце",
+      "Свой размер холста, цвет фона или прозрачный фон, сетка и привязка к сетке",
+      "Попросите ИИ (тестовая функция) словами нарисовать фигуры",
+      "Экспорт в PNG (1x и 2x), SVG или файл проекта; открытие SVG и файлов проекта; автосохранение"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw ilk sürüm",
+     "items": [
+      "Çizim araçları: serbest çizim, düz çizgi, yumuşak eğri, kare, daire, çokgen, yıldız, metin, renk dolgusu, silgi",
+      "Seçim: taşıma, döndürme, boyutlandırma, çevirme, çoğaltma, sıra değiştirme, aynı anda birden çok seçme",
+      "Simetrik çizim: tek bir çizgi merkez etrafında 2 ila 24 kez tekrarlanır, ayna çevirme de mümkün",
+      "15 desen: spirograf, gül eğrisi, Lissajous, spiral, altın spiral, ayçiçeği noktaları, çiçek deseni, yıldız şekli, ip sanatı, iç içe şekiller, dalgalar, nokta ızgarası, yay karoları, Koch kar tanesi, Sierpinski üçgeni, kalp",
+      "Tuval boyutunu kendiniz belirleyin, arka plan rengi veya şeffaf arka plan, ızgara ve ızgaraya yapışma",
+      "Yapay zekâdan (deneme özelliği) sözcüklerle şekil çizmesini isteyin",
+      "PNG (1x ve 2x), SVG veya proje dosyası olarak dışa aktarın; SVG veya proje dosyalarını açın; otomatik kaydetme"
+     ]
+    },
+    "it": {
+     "title": "Prima versione di Fry Draw",
+     "items": [
+      "Strumenti di disegno: mano libera, linea retta, curva morbida, quadrato, cerchio, poligono, stella, testo, riempimento colore, gomma",
+      "Selezione: sposta, ruota, ridimensiona, capovolgi, duplica, cambia ordine, seleziona più elementi insieme",
+      "Disegno simmetrico: un tratto si ripete da 2 a 24 volte attorno al centro, anche con effetto specchio",
+      "15 motivi: spirografo, curva a rosa, Lissajous, spirale, spirale aurea, punti a girasole, motivo floreale, stella, string art, forme concentriche, onde, griglia di punti, piastrelle ad arco, fiocco di Koch, triangolo di Sierpinski, cuore",
+      "Imposta tu le dimensioni della tela, colore di sfondo o sfondo trasparente, griglia e aggancio alla griglia",
+      "Chiedi all'IA (funzione di prova) a parole di disegnare forme",
+      "Esporta in PNG (1x e 2x), SVG o file di progetto; apri SVG o file di progetto; salvataggio automatico"
+     ]
+    },
+    "pl": {
+     "title": "Pierwsze wydanie Fry Draw",
+     "items": [
+      "Narzędzia rysowania: odręczne, linia prosta, gładka krzywa, kwadrat, koło, wielokąt, gwiazda, tekst, wypełnienie kolorem, gumka",
+      "Zaznaczanie: przesuwanie, obracanie, zmiana rozmiaru, odbijanie, duplikowanie, zmiana kolejności, zaznaczanie wielu naraz",
+      "Rysowanie symetryczne: jedno pociągnięcie powtarza się od 2 do 24 razy wokół środka, możliwe też odbicie lustrzane",
+      "15 wzorów: spirograf, krzywa różana, Lissajous, spirala, złota spirala, kropki słonecznika, wzór kwiatowy, gwiazda, string art, kształty koncentryczne, fale, siatka kropek, kafelki z łuków, płatek Kocha, trójkąt Sierpińskiego, serce",
+      "Samodzielnie ustalany rozmiar płótna, kolor tła lub przezroczyste tło, siatka i przyciąganie do siatki",
+      "Poproś AI (funkcja testowa) słowami o narysowanie kształtów",
+      "Eksport do PNG (1x i 2x), SVG lub pliku projektu; otwieranie SVG i plików projektu; autozapis"
+     ]
+    },
+    "ar": {
+     "title": "الإصدار الأول من Fry Draw",
+     "items": [
+      "أدوات الرسم: رسم حر، خط مستقيم، منحنى ناعم، مربع، دائرة، مضلع، نجمة، نص، تعبئة لونية، ممحاة",
+      "التحديد: نقل، تدوير، تغيير الحجم، قلب، تكرار، تغيير الترتيب، تحديد عدة عناصر معًا",
+      "الرسم المتماثل: تتكرر الضربة الواحدة من 2 إلى 24 مرة حول المركز، مع إمكانية القلب المرآتي",
+      "15 نقشًا: سبيروغراف، منحنى الوردة، ليساجو، حلزون، الحلزون الذهبي، نقاط عباد الشمس، نقش زهري، شكل نجمة، فن الخيوط، أشكال متحدة المركز، أمواج، شبكة نقاط، بلاط الأقواس، ندفة كوخ، مثلث سيربنسكي، قلب",
+      "حدّد مقاس اللوحة بنفسك، ولون الخلفية أو خلفية شفافة، والشبكة والالتصاق بها",
+      "اطلب من الذكاء الاصطناعي (ميزة تجريبية) بالكلمات أن يرسم أشكالًا",
+      "التصدير بصيغة PNG (1x و2x) أو SVG أو ملف مشروع، وفتح ملفات SVG والمشروع، والحفظ التلقائي"
+     ]
+    },
+    "nw": {
+     "title": "Fry Draw first release",
+     "items": [
+      "Drawing tools: freehand, straight line, smooth curve, square, circle, polygon, star, text, colour fill, eraser",
+      "Selecting: move, rotate, resize, flip, duplicate, change order, select several at once",
+      "Symmetry drawing: one stroke repeats 2 to 24 times around the centre, mirror flip also possible",
+      "15 patterns: spirograph, rose curve, Lissajous, spiral, golden spiral, sunflower dots, flower pattern, star shape, string art, concentric shapes, waves, dot grid, arc tiles, Koch snowflake, Sierpinski triangle, heart",
+      "Set the canvas size yourself, background colour or transparent background, grid and snap to grid",
+      "Ask the AI (test feature) in words to draw shapes",
+      "Export as PNG (1x and 2x), SVG or project file; open SVG or project files; auto save"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 첫 공개",
+     "items": [
+      "그리기 도구: 자유 선, 직선, 부드러운 곡선, 네모, 원, 다각형, 별, 글자, 색 채우기, 지우개",
+      "고르기: 옮기기, 돌리기, 크기 바꾸기, 뒤집기, 복제, 순서 바꾸기, 여러 개 고르기",
+      "대칭 그리기: 한 번 그으면 2~24겹으로 돌려 겹치고, 거울 뒤집기도 가능",
+      "무늬 15가지: 스피로그래프, 장미 곡선, 리사주, 나선, 황금 나선, 해바라기 점, 꽃 무늬, 별 도형, 실 그림, 동심 도형, 물결, 점 격자, 호 타일, 코흐 눈송이, 시어핀스키 삼각형, 하트",
+      "캔버스 크기를 직접 정하고, 배경 색과 투명 배경, 격자와 격자 맞추기",
+      "AI(시험 기능)에게 글로 시켜 도형 그림 그리기",
+      "PNG(1배·2배), SVG, 프로젝트 파일로 받고 SVG·프로젝트 파일 열기, 자동 저장"
+     ]
+    }
+   },
    "items": [
     "그리기 도구: 자유 선, 직선, 부드러운 곡선, 네모, 원, 다각형, 별, 글자, 색 채우기, 지우개",
     "고르기: 옮기기, 돌리기, 크기 바꾸기, 뒤집기, 복제, 순서 바꾸기, 여러 개 고르기",

@@ -629,4 +629,6 @@ window.FCODE={ logos:{"python": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 2C8 2 
   sql:{id:'sql',name:'SQL',icon:'🗃️',ext:'sql',mime:'application/sql',indent:'  ',hl:sqlHl,words:SQL_WORDS,ex:EXSQ,tabs:[['out','결과'],['pv','표']],run:sqlRun,open:/\(\s*$/,starter:"CREATE TABLE 친구 (이름 TEXT, 나이 INTEGER);\nINSERT INTO 친구 VALUES ('철수', 12), ('영희', 11);\nSELECT * FROM 친구;\n"},
   beaconscript:{id:'beaconscript',name:'BeaconScript',icon:'🔥',ext:'bs',mime:'text/plain',indent:'    ',hl:bsHl,words:BS_WORDS,ex:EXBS,tabs:[['pv','규칙 보기'],['out','검사']],run:bsRun,sug:bsSug,live:true,open:/:\s*$/,starter:'on join:\n    chat "어서 와요!"\n'}
 }};
+/* hover tips in the editor (app.js) read the BeaconScript word meanings */
+window.FCODE.bsChips=bsChips;
 })();
