@@ -58,7 +58,7 @@ button,input,select,textarea{font:inherit; color:inherit;}
 /* editor */
 .ed{position:relative; flex:1; display:flex; min-height:0; background:var(--code); overflow:hidden;}
 .gut{flex:0 0 auto; padding:12px 8px 12px 10px; text-align:right; color:var(--c); font:13.5px/1.6 'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace; user-select:none; overflow:hidden; min-width:44px; border-right:1px solid var(--line);}
-.gut div{height:1.6em;} .gut .bad{color:#fff; background:#e5534b; border-radius:4px; padding:0 4px; margin-right:-4px;}
+.gut div{height:1.6em; position:relative;} .gut .fd{position:absolute; left:-9px; width:12px; text-align:center; cursor:pointer; opacity:.35; font-size:11px; user-select:none;} .gut:hover .fd,.gut .fd.cl{opacity:.95;} .gut .fd:hover{color:var(--fry,#e5a53b); opacity:1;} .gut .bad{color:#fff; background:#e5534b; border-radius:4px; padding:0 4px; margin-right:-4px;}
 .cw{position:relative; flex:1; min-width:0; overflow:hidden;}
 #hl,#code,#fhl{position:absolute; inset:0; margin:0; padding:12px 14px; font:13.5px/1.6 'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace; tab-size:4; white-space:pre; overflow:auto; border:0; letter-spacing:0; word-spacing:0;}
 #hl{pointer-events:none; color:var(--text); overflow:hidden;}
@@ -269,7 +269,7 @@ html[data-ff-theme] #langMenu button.on{background:var(--fry)!important;color:va
 <script src="../peer-room.js?v=1"></script>
 <script src="../ffco-strings.js?v=1"></script>
 <script src="../ffco.js?v=1"></script>
-<script src="app.js?v=p43"></script>
+<script src="app.js?v=p44"></script>
 <script src="../pwa.js" defer></script>
 <script src="../ping.js?v=20261212a" defer></script>
 <script src="../ff-polish.js?v=2" defer></script>
