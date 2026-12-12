@@ -504,33 +504,34 @@ if(curLang==='python'){ sys(T('▶ 실행(Ctrl+Enter)을 누르면 여기에 결
   $('findBtn').onclick=function(){ if(fb.hidden) open(); else close(); };
   document.addEventListener('keydown',function(e){ if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey&&e.key.toLowerCase()==='f'){ e.preventDefault(); open(); } else if(e.key==='F3'&&!fb.hidden){ e.preventDefault(); go(e.shiftKey?-1:1); } },true);
 })();
-/* ---------- AI 도우미: 하고 싶은 걸 적으면 AI가 알아서 설명하거나 고치거나 만들어요 (클라우드 Claude) ---------- */
+/* ---------- AI 도우미: 하고 싶은 걸 적고 Enter로 보내면 Taloric이 코드를 보고 답해요 ---------- */
 (function(){
-  if(!window.FFAI||!window.FFC||!FFAI.cloud) return;
-  var aout=$('aiOut'), row=$('aiApplyRow'), apply=$('aiApply'), ask=$('aiAsk'), stopB=$('aiStop'), sendB=$('aiSend'), busy=false, got=null;
-  ask.placeholder=T('하고 싶은 걸 적어 주세요. AI가 알아서 설명하거나 고치거나 만들어요 (Ctrl+Enter로 보내요)');
-  aout.setAttribute('data-empty',T('하고 싶은 걸 편하게 적어 보세요. 설명이 필요하면 설명하고, 고치거나 새로 만들어야 하면 AI가 알아서 코드를 써 줘요. 아무것도 안 적고 보내면 지금 코드를 봐 줘요.'));
-  function lang(){ var l=(window.FFT&&FFT.lang)||'ko'; return FFC.langName(l); }
-  function show(t){ aout.textContent=t; aout.scrollTop=aout.scrollHeight; }
+  if(!window.FFC) return;
+  var TAL='https://taloric-knowledge.frenchfries777mc.workers.dev', Q_MAX=600;
+  var aout=$('aiOut'), row=$('aiApplyRow'), apply=$('aiApply'), ask=$('aiAsk'), stopB=$('aiStop'), sendB=$('aiSend'), busy=false, got=null, ctl=null;
+  ask.placeholder=T('하고 싶은 걸 적어 주세요 (Enter로 보내요, 줄 바꿈은 Shift+Enter)');
+  aout.setAttribute('data-empty',T('하고 싶은 걸 편하게 적어 보세요. Taloric이 지금 코드를 보고 답해 줘요. 아무것도 안 적고 보내면 지금 코드를 봐 줘요.'));
   function setBusy(b){ busy=b; sendB.disabled=b; stopB.hidden=!b; }
   function visibleOutput(){ if(lastErr&&lastErr.error&&curLang==='python') return String(lastErr.error).slice(-1500); return (out.textContent||'').slice(-1500); }
-  function run(task,sys,prompt,mode){
-    if(busy) return; if(curLang==='beaconscript'){ sys=sys+' '+FFC.bsNote; prompt=FFC.bsRef+'\n\n'+prompt; }
-    got=null; row.hidden=true; setBusy(true); show(T('AI가 읽는 중…'));
-    FFAI.cloud(task,{system:sys,prompt:prompt,maxTokens:4000,onText:function(t){ show(t.indexOf('```')<0?t:(FFC.splitCode(t).rest||T('코드를 쓰는 중…'))); }})
-      .then(function(t){
-        var r=FFC.splitCode(t);
-        if(!r.code&&!r.open){ show(String(t||'').trim()||T('AI가 답하지 못했어요')); return; }
-        if(r.open){ show(T('코드가 너무 길어서 끝까지 만들지 못했어요. 더 짧게 부탁해 보세요.')); return; }
-        var had=!!code.value.trim(); got={code:r.code,mode:had?'fix':'write'}; show(r.rest||T('만들었어요'));
-        apply.textContent=had?T('이 코드로 바꾸기'):T('코드에 넣기'); row.hidden=false; },
-        function(e){ if(e&&e.kind==='stop') show(T('■ 멈췄어요')); else show((e&&e.message)||T('AI가 답하지 못했어요')); })
-      .then(function(){ setBusy(false); }); }
-  function send(){ if(busy) return; var q=ask.value.trim(), c=code.value, L=LG().name, l=lang();
+  function token(){ try{ for(var i=0;i<localStorage.length;i++){ var k=localStorage.key(i); if(!/^sb-[\w-]+-auth-token$/.test(k)) continue; var j=JSON.parse(localStorage.getItem(k)||'null'), t=j&&(j.access_token?j:(j.currentSession||null)); if(t&&typeof t.access_token==='string'&&/^[\w.\-]{20,16000}$/.test(t.access_token)&&(!t.expires_at||t.expires_at>Date.now()/1000+20)) return t.access_token; } }catch(e){} return ''; }
+  function line(cls,text){ var d=document.createElement('div'); d.className=cls; d.textContent=text; if(cls==='q'){ d.style.cssText='color:var(--dim);margin:8px 0 2px'; } if(cls==='err'){ d.style.color='#ff8a80'; } aout.appendChild(d); aout.scrollTop=aout.scrollHeight; return d; }
+  function post(t,body){ var h={'content-type':'application/json'}; if(t) h.authorization='Bearer '+t; ctl=new AbortController(); var tm=setTimeout(function(){ ctl.abort(); },60000);
+    return fetch(TAL+'/site/ask',{method:'POST',headers:h,body:JSON.stringify(body),signal:ctl.signal}).then(function(r){ clearTimeout(tm); return r.json().catch(function(){ return {}; }).then(function(j){ return {status:r.status,j:j||{}}; }); },function(e){ clearTimeout(tm); return {status:0,j:{error:e&&e.name==='AbortError'?'stop':'net'}}; }); }
+  function errText(c){ return c==='daily_limit'?T('오늘 쓸 수 있는 양을 다 썼어요. 내일 다시 해 주세요.'):c==='net'?T('인터넷 연결이 끊겼어요.'):c==='big'?T('질문이 너무 길어요. 줄여서 다시 해 주세요.'):T('AI가 답하지 못했어요'); }
+  function send(){ if(busy) return; var q=ask.value.replace(/\s+/g,' ').trim(), c=code.value, L=LG().name;
     if(!c.trim()&&!q){ toast('설명할 코드가 없어요. 만들 내용을 적어 주세요'); ask.focus(); return; }
-    run('code.write',FFC.codeAutoSys(l,L),FFC.codeAutoPrompt(L,c.slice(0,20000),visibleOutput(),q),'auto'); }
-  sendB.onclick=send; ask.addEventListener('keydown',function(e){ if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){ e.preventDefault(); send(); } });
-  stopB.onclick=function(){ FFAI.stop(); };
+    if(q.length>Q_MAX){ toast(errText('big')); return; }
+    var shown=q||T('지금 코드를 봐 주세요'), body={q:(q||'지금 코드를 봐 주세요'),tool:'Fry Code',context:{언어:L,코드:c.slice(0,2300),실행결과:visibleOutput().slice(-400)}};
+    got=null; row.hidden=true; ask.value=''; setBusy(true); line('q','› '+shown); var wait=line('',T('Taloric이 읽는 중…')); var t=token();
+    post(t,body).then(function(r){ if(r.status===401&&t) return post('',body); return r; }).then(function(r){
+      wait.remove();
+      if(r.status===200&&r.j.answer){ var ans=String(r.j.answer), sp=FFC.splitCode(ans); line('',ans);
+        if(sp.code&&!sp.open){ got={code:sp.code,mode:code.value.trim()?'fix':'write'}; apply.textContent=got.mode==='fix'?T('이 코드로 바꾸기'):T('코드에 넣기'); row.hidden=false; } }
+      else if(r.j.error==='stop') line('',T('■ 멈췄어요'));
+      else line('err',errText(r.j.error));
+    }).then(function(){ setBusy(false); ask.focus(); }); }
+  sendB.onclick=send; ask.addEventListener('keydown',function(e){ if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); send(); } });
+  stopB.onclick=function(){ if(ctl) ctl.abort(); };
   apply.onclick=function(){ if(!got) return; var c=got.code; code.focus();
     if(got.mode==='fix'){ code.select(); ins(c); } else if(!code.value.trim()){ ins(c); } else { ins('\n'+c+'\n'); }
     errLine=0; paint(); saveNow(); row.hidden=true; got=null; toast('적용했어요. ▶ 실행을 눌러 확인하세요'); };

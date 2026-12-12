@@ -4,6 +4,100 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v75",
+   "title": "Fry Code AI 도우미가 Taloric으로 답하고, Enter로 보내요",
+   "items": [
+    "질문은 보내면 입력창에서 사라지고 대화창에 남아요. 줄을 바꾸려면 Shift+Enter를 눌러요. 코드와 실행 결과를 함께 보고 답해요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "es": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "fr": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "de": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "ja": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "zh": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "pt": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "ru": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "tr": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "nw": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "gk": {
+     "title": "Fry Code AI 도우미가 Taloric으로 답하고, Enter로 보내요",
+     "items": [
+      "질문은 보내면 입력창에서 사라지고 대화창에 남아요. 줄을 바꾸려면 Shift+Enter를 눌러요. 코드와 실행 결과를 함께 보고 답해요"
+     ]
+    },
+    "it": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "pl": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    },
+    "ar": {
+     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "items": [
+      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v74",
    "title": "탈로릭 단추를 없앴어요",
    "items": [
