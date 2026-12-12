@@ -292,6 +292,10 @@ var drew=false;
 function emptyHint(){ if(outChars===0&&!drew&&!(tur&&tur.q&&tur.q.length)&&!$('pv').children.length) sys(T('(출력이 없어요 — print나 console.log가 한 번도 실행되지 않았어요)')); }
 function onTurtle(j){ drew=true; var cmds; try{ cmds=JSON.parse(j); }catch(e){ return; } var t=turtleCanvas(); Array.prototype.push.apply(t.q,cmds); if(!t.raf) t.raf=requestAnimationFrame(tpump); }
 
+/* a picture from the real matplotlib (plt.show(), or figures left at the end of a run) */
+function onImage(u){ if(!/^data:image\/png;base64,/.test(u)) return; drew=true; var im=new Image(); im.src=u; im.alt=T('그래프'); im.style.cssText='display:block;max-width:100%;background:#fff;margin:6px 0'; im.onload=stick; out.appendChild(im); lastPre=null; stick(); }
+function pkgFail(f){ if(f.net&&f.net.length) sys(F('{0}: 패키지를 내려받지 못했어요. 인터넷 연결을 확인하고 다시 실행해 주세요.',f.net.join(', ')),'err');
+  if(f.pip&&f.pip.length) sys(F('{0}: 브라우저에서 설치하지 못한 패키지예요. 파이썬만으로 된 패키지(PyPI)만 설치할 수 있어요. 이름이 맞는지, 인터넷이 연결됐는지 확인해 주세요.',f.pip.join(', ')),'err'); }
 /* ---------- graphs ---------- */
 function nice(lo,hi,n){ var span=hi-lo||1, step=Math.pow(10,Math.floor(Math.log10(span/n))), err=span/n/step; step*=err>=7.5?10:err>=3.5?5:err>=1.5?2:1;
   var a=Math.floor(lo/step)*step, ticks=[]; for(var v=a;v<=hi+step*1e-9;v+=step) if(v>=lo-step*1e-9) ticks.push(+v.toFixed(10)); return ticks; }
@@ -358,7 +362,7 @@ function onPlot(j){ drew=true; var f; try{ f=JSON.parse(j); }catch(e){ return; }
 /* ---------- running ---------- */
 var worker=null, ready=false, running=false, runId=0, pendingDone=null, lastErr=null;
 function state(t,spin){ $('state').innerHTML=t?(spin?'<span class="spin"></span> ':'')+esc(T(t)):''; }
-function mkWorker(){ worker=new Worker('worker.js?v=p1'); ready=false;
+function mkWorker(){ worker=new Worker('worker.js?v=p2'); ready=false;
   worker.onmessage=function(e){ var m=e.data;
     if(m.loading!=null){ if(running||!ready) state(m.loading||(running?'실행 중…':''),!!m.loading||running); }
     else if(m.ready){ ready=true; if(!running) state(''); else state('실행 중…',true); }
@@ -366,6 +370,8 @@ function mkWorker(){ worker=new Worker('worker.js?v=p1'); ready=false;
     else if(m.out!=null) write(m.out,m.err?'err':'');
     else if(m.turtle) onTurtle(m.turtle);
     else if(m.plot) onPlot(m.plot);
+    else if(m.image) onImage(m.image);
+    else if(m.pkgFail) pkgFail(m.pkgFail);
     else if(m.done&&m.done.id===runId){ pendingDone=m.done; checkDone(); } };
   worker.onerror=function(e){ console.error(e); };
   worker.postMessage({boot:true}); }
