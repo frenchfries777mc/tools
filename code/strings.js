@@ -1,4 +1,5 @@
 FFT.add({
+"접힌 부분을 펼쳤어요":["Unfolded the collapsed parts"],
 "보내기":["Send"],
 "AI에게 코드를 물어봐요":["Ask the AI about your code"],
 "코드를 설명하거나, 고치거나, 새로 만들어 달라고 아래에 적어 보세요. 아무것도 안 적고 보내면 지금 코드를 설명해 줘요.":["Type below to have your code explained, fixed or written. Send with nothing typed and the AI explains the code you have now."],
