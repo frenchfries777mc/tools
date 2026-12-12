@@ -633,6 +633,8 @@ document.addEventListener('keydown',function(e){
   if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){ e.preventDefault(); runNow(); return; }
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){ e.preventDefault(); saveNow(); toast(T('저장했어요')); return; }
   if(e.key==='/'&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector('.ov.open')){ e.preventDefault(); openSearch(); } });
+/* the shared shortcut window (? or Ctrl+/, ../ff-a11y.js): the keys above, the block copy/paste keys and Blockly's own undo/delete keys */
+if(window.FFKeys) FFKeys.set([['Ctrl+Enter','실행'],['Ctrl+S','지금 저장'],['/','블록 찾기'],['Ctrl+C · Ctrl+V','블록 복사 · 붙여넣기'],['Ctrl+Z · Ctrl+Shift+Z · Ctrl+Y','되돌리기 · 다시 하기'],['Delete · Backspace','고른 블록 지우기'],['Esc','열린 창 닫기'],['? · Ctrl+/','이 단축키 목록']]);
 
 /* ---------- share: the whole project in one link (#share=...) ---------- */
 /* blocks + the pictures and sounds the blocks use, packed as JSON, deflated when the browser can, then base64url in the address after the #.

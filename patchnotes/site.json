@@ -4,6 +4,130 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v71",
+   "title": "단축키 도움말과 보기 설정을 모든 도구에서 같이",
+   "items": [
+    "어느 도구에서든 ? 키(글 쓰는 중에는 Ctrl+/)를 누르면 그 도구의 단축키가 같은 모양의 창 하나에 모여 보여요. Esc로 닫혀요",
+    "시트·슬라이드에 따로 있던 단축키 창과 그림판·영상 편집의 단축키 글도 이 창으로 합쳤어요",
+    "파일 창 아래에 보기 설정을 넣었어요. 글자 크기(보통·크게·아주 크게)와 고대비를 고르면 모든 도구에 한 번에 적용돼요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Shortcut help and view settings shared by every tool",
+     "items": [
+      "In any tool, press ? (Ctrl+/ while typing) to see that tool's shortcuts in one window that looks the same everywhere. Esc closes it",
+      "The separate shortcut windows of Sheet and Slides and the shortcut text in Draw and Video now use this window",
+      "View settings at the bottom of the File window: text size (Normal, Large, Extra large) and high contrast apply to every tool at once"
+     ]
+    },
+    "es": {
+     "title": "Ayuda de atajos y ajustes de vista comunes a todas las herramientas",
+     "items": [
+      "En cualquier herramienta, pulsa ? (Ctrl+/ mientras escribes) para ver sus atajos en una ventana que se ve igual en todas. Esc la cierra",
+      "Las ventanas de atajos propias de Hoja y Diapositivas y el texto de atajos de Dibujo y Vídeo ahora usan esta ventana",
+      "Ajustes de vista al final de la ventana Archivo: el tamaño del texto (normal, grande, muy grande) y el alto contraste se aplican a todas las herramientas a la vez"
+     ]
+    },
+    "fr": {
+     "title": "Aide des raccourcis et réglages d'affichage communs à tous les outils",
+     "items": [
+      "Dans n'importe quel outil, appuie sur ? (Ctrl+/ pendant la saisie) pour voir ses raccourcis dans une fenêtre identique partout. Échap la ferme",
+      "Les fenêtres de raccourcis de Feuille et Diapositives et le texte des raccourcis de Dessin et Vidéo utilisent maintenant cette fenêtre",
+      "Réglages d'affichage en bas de la fenêtre Fichier : la taille du texte (normale, grande, très grande) et le contraste élevé s'appliquent à tous les outils d'un coup"
+     ]
+    },
+    "de": {
+     "title": "Tastenkürzel-Hilfe und Anzeige-Einstellungen in allen Werkzeugen",
+     "items": [
+      "In jedem Werkzeug zeigt ? (beim Schreiben Strg+/) seine Tastenkürzel in einem Fenster, das überall gleich aussieht. Esc schließt es",
+      "Die eigenen Kürzel-Fenster von Tabelle und Folien und der Kürzel-Text in Zeichnen und Video nutzen jetzt dieses Fenster",
+      "Anzeige-Einstellungen unten im Datei-Fenster: Textgröße (Normal, Groß, Sehr groß) und hoher Kontrast gelten sofort für alle Werkzeuge"
+     ]
+    },
+    "ja": {
+     "title": "ショートカットのヘルプと表示設定をすべてのツールで共通に",
+     "items": [
+      "どのツールでも ? キー（入力中は Ctrl+/）でそのツールのショートカットを同じ見た目の窓にまとめて表示します。Esc で閉じます",
+      "シートとスライドの個別のショートカット窓、お絵かきと動画編集のショートカット文もこの窓にまとめました",
+      "ファイル窓の下に表示設定を追加しました。文字の大きさ（標準・大きく・とても大きく）とハイコントラストがすべてのツールに一度に適用されます"
+     ]
+    },
+    "zh": {
+     "title": "所有工具共用的快捷键帮助和显示设置",
+     "items": [
+      "在任何工具中按 ?（输入时按 Ctrl+/），即可在同样外观的窗口中查看该工具的快捷键。按 Esc 关闭",
+      "表格和幻灯片各自的快捷键窗口，以及绘图和视频编辑中的快捷键说明，现在都改用这个窗口",
+      "文件窗口底部新增显示设置：文字大小（正常、大、特大）和高对比度会同时应用到所有工具"
+     ]
+    },
+    "pt": {
+     "title": "Ajuda de atalhos e configurações de exibição em todas as ferramentas",
+     "items": [
+      "Em qualquer ferramenta, pressione ? (Ctrl+/ ao digitar) para ver os atalhos dela numa janela igual em todas. Esc fecha",
+      "As janelas de atalhos próprias da Planilha e dos Slides e o texto de atalhos do Desenho e do Vídeo agora usam esta janela",
+      "Configurações de exibição no fim da janela Arquivo: tamanho do texto (normal, grande, muito grande) e alto contraste valem para todas as ferramentas de uma vez"
+     ]
+    },
+    "ru": {
+     "title": "Справка по сочетаниям клавиш и настройки вида во всех инструментах",
+     "items": [
+      "В любом инструменте нажми ? (при наборе текста Ctrl+/), чтобы увидеть его сочетания клавиш в окне, которое везде выглядит одинаково. Esc закрывает его",
+      "Отдельные окна сочетаний в Таблице и Слайдах и текст сочетаний в Рисовании и Видео теперь заменены этим окном",
+      "Настройки вида внизу окна «Файл»: размер текста (обычный, крупный, очень крупный) и высокая контрастность сразу действуют во всех инструментах"
+     ]
+    },
+    "tr": {
+     "title": "Tüm araçlarda ortak kısayol yardımı ve görünüm ayarları",
+     "items": [
+      "Herhangi bir araçta ? tuşuna (yazarken Ctrl+/) basınca o aracın kısayolları her yerde aynı görünen tek bir pencerede listelenir. Esc ile kapanır",
+      "Tablo ve Slaytlar'ın ayrı kısayol pencereleri ile Çizim ve Video'daki kısayol yazıları artık bu pencereyi kullanıyor",
+      "Dosya penceresinin altına görünüm ayarları eklendi: yazı boyutu (normal, büyük, çok büyük) ve yüksek karşıtlık tüm araçlara birden uygulanır"
+     ]
+    },
+    "nw": {
+     "title": "Shortcut help and view settings shared by every tool",
+     "items": [
+      "In any tool, press ? (Ctrl+/ while typing) to see that tool's shortcuts in one window that looks the same everywhere. Esc closes it",
+      "The separate shortcut windows of Sheet and Slides and the shortcut text in Draw and Video now use this window",
+      "View settings at the bottom of the File window: text size (Normal, Large, Extra large) and high contrast apply to every tool at once"
+     ]
+    },
+    "gk": {
+     "title": "단축키 도움말과 보기 설정을 모든 도구에서 같이",
+     "items": [
+      "어느 도구에서든 ? 키(글 쓰는 중에는 Ctrl+/)를 누르면 그 도구의 단축키가 같은 모양의 창 하나에 모여 보여요. Esc로 닫혀요",
+      "시트·슬라이드에 따로 있던 단축키 창과 그림판·영상 편집의 단축키 글도 이 창으로 합쳤어요",
+      "파일 창 아래에 보기 설정을 넣었어요. 글자 크기(보통·크게·아주 크게)와 고대비를 고르면 모든 도구에 한 번에 적용돼요"
+     ]
+    },
+    "it": {
+     "title": "Guida alle scorciatoie e impostazioni di visualizzazione comuni a tutti gli strumenti",
+     "items": [
+      "In qualsiasi strumento premi ? (Ctrl+/ mentre scrivi) per vederne le scorciatoie in una finestra uguale ovunque. Esc la chiude",
+      "Le finestre delle scorciatoie di Foglio e Diapositive e il testo delle scorciatoie di Disegno e Video ora usano questa finestra",
+      "Impostazioni di visualizzazione in fondo alla finestra File: dimensione del testo (normale, grande, molto grande) e contrasto elevato valgono per tutti gli strumenti insieme"
+     ]
+    },
+    "pl": {
+     "title": "Pomoc skrótów i ustawienia widoku wspólne dla wszystkich narzędzi",
+     "items": [
+      "W każdym narzędziu ? (podczas pisania Ctrl+/) pokazuje jego skróty w oknie, które wszędzie wygląda tak samo. Esc je zamyka",
+      "Osobne okna skrótów Arkusza i Slajdów oraz opis skrótów w Rysowaniu i Wideo korzystają teraz z tego okna",
+      "Ustawienia widoku na dole okna Plik: rozmiar tekstu (normalny, duży, bardzo duży) i wysoki kontrast działają od razu we wszystkich narzędziach"
+     ]
+    },
+    "ar": {
+     "title": "مساعدة الاختصارات وإعدادات العرض مشتركة في كل الأدوات",
+     "items": [
+      "في أي أداة اضغط ? (أو Ctrl+/ أثناء الكتابة) لترى اختصاراتها في نافذة واحدة بالشكل نفسه في كل مكان. يغلقها Esc",
+      "نوافذ الاختصارات الخاصة بالجدول والشرائح ونص الاختصارات في الرسم والفيديو صارت تستخدم هذه النافذة",
+      "إعدادات العرض أسفل نافذة الملف: حجم النص (عادي، كبير، كبير جدًا) والتباين العالي يُطبَّقان على كل الأدوات مرة واحدة"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v70",
    "title": "다른 언어 번역 채우기",
    "items": [

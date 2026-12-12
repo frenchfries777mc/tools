@@ -2,6 +2,7 @@
    FFFile.BTN        the top-bar button markup (same in every tool)
    FFFile.open(o)    o = {items:()=>[{id,name,sub,current}], onOpen, onNew, onRename, onDup, onDel,
                           actions:[{label,sub,run,danger}], foot:[{label,run}], title, newLabel, empty}
+   (the window also shows the shared 보기 설정 row from ff-a11y.js: text size, high contrast, shortcuts)
    FFFile.store(o)   saves several projects for a tool that keeps one working project in a single storage key:
                           o = {key, read(), write(raw), clear(), getName(), setName(n), flush(), def, tool}
                      returns {items, onOpen, onNew, onRename, onDup, onDel, applyName, adopt(name)}  (pass them to open()); adopt makes a new file current without a reload */
@@ -75,6 +76,7 @@
       var a=el('div','ffa');
       o.actions.forEach(function(ac){ var k=btn(ac.danger?'dang':'',null,function(){ close(); ac.run(); }); k.appendChild(el('span','',ac.label)); if(ac.sub) k.appendChild(el('small','',ac.sub)); a.appendChild(k); });
       b.appendChild(a); }
+    if(window.FFA11y&&FFA11y.controls) try{ b.appendChild(FFA11y.controls()); }catch(e){}   // 보기 설정 (글자 크기 · 고대비 · 단축키), the same in every tool: ../ff-a11y.js
     (o.foot||[]).forEach(function(x){ f.appendChild(btn('tbtn',x.label,function(){ close(); x.run(); })); });
     f.appendChild(el('span','sp'));
     if(o.onNew) f.appendChild(btn('tbtn pri',T(o.newLabel||'＋ 새로 만들기'),function(){ close(); o.onNew(); }));
