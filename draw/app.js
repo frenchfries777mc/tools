@@ -1421,7 +1421,13 @@ desk.addEventListener('scroll',drawRulers); $('rh').addEventListener('pointerdow
       before:function(){ persist(); },
       mount:function(b){ var f=$('fileBtn'); f.parentNode.insertBefore(b,f); } });
   }
-  $('fileBtn').onclick=function(){ FFFile.open({items:FS.items,onOpen:FS.onOpen,onNew:FS.onNew,onRename:FS.onRename,onDup:FS.onDup,onDel:FS.onDel,trash:FS.trash,actions:[{label:'열기',sub:'.fdraw · .svg',run:function(){ $('fileIn').click(); }}]}); };
+  /* 도구 사이 보내기: the whole canvas as a picture goes to Fry Slides or Fry Docs (smaller if it is too big to carry) */
+  function sendPic(to){
+    if(!doc.objs.length){ FFFile.note('보낼 내용이 없어요'); return; }
+    var tries=0; function go(k){ rasterBlob(docSvg(true),Math.max(1,Math.round(doc.w*k)),Math.max(1,Math.round(doc.h*k)),'png',1).then(function(b){ var fr=new FileReader();
+      fr.onload=function(){ var d=String(fr.result); if(d.length>4.2e6&&tries<4){ tries++; go(k*.6); return; } FFFile.send(to,{kind:'image',src:d,name:doc.name}); }; fr.readAsDataURL(b); },function(){ toast('그림으로 바꾸지 못했어요'); }); }
+    go(Math.min(2,2000/Math.max(doc.w,doc.h))); }
+  $('fileBtn').onclick=function(){ FFFile.open({items:FS.items,onOpen:FS.onOpen,onNew:FS.onNew,onRename:FS.onRename,onDup:FS.onDup,onDel:FS.onDel,trash:FS.trash,actions:[{label:'열기',sub:'.fdraw · .svg',run:function(){ $('fileIn').click(); }},{label:'그림을 Fry Slides로 보내기',run:function(){ sendPic('slides'); }},{label:'그림을 Fry Docs로 보내기',run:function(){ sendPic('docs'); }}]}); };
   window.FDRAW={snapSave:snapSave,snapLoad:snapLoad,tplApply:tplApply,textArc:textArc,harmony:harmony,extractColors:extractColors,FXP:FXP,smoothPts:smoothPts,imgRemoveBg:imgRemoveBg,imgFit:imgFit,imgDown:imgDown,zipBlob:zipBlob,crc32:crc32,exportEach:exportEach,EX:EX,roundCorners:roundCorners,breakApartSel:breakApartSel,blendGo:blendGo,zoomSel:zoomSel,wrapLines:wrapLines,fxApply:fxApply,scatterGo:scatterGo,boolOp:boolOp,copySel:copySel,pasteSel:pasteSel,align:align,spaceSel:spaceSel,matchSize:matchSize,importSvgRoot:importSvgRoot,parseXform:parseXform,symMake:symMake,symPut:symPut,symEdit:symEdit,symDone:symDone,gradPts:gradPts,textOutline:textOutline,traceImage:traceImage,SHAPES:SHAPES,flat:flat,rdp:rdp,strokePieces:strokePieces,pbUnionAll:pbUnionAll,getSel:function(){ return sel; },groupSel:groupSel,ungroupSel:ungroupSel,boolOp:boolOp,align:align,toPath:toPath,select:function(a){ sel=a; drawOv(); panel(); },addNode:addNode,mat:mat,doc:doc,importSvg:importSvg,drawPattern:drawPattern,setTool:setTool,st:st,PATS:PATS,svg:docSvg,buildSvg:buildSvg,openExport:openExport,exArea:exArea};
 })();
 /* start hint (empty drawing) */

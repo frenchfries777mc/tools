@@ -1417,6 +1417,13 @@ function putPictures(files){ files=[].slice.call(files||[]).filter(function(f){ 
     else if(!addPicEl(s,r)) throw new Error('pic');
     n++; changed(true); }); });
   p.then(function(){ toast(T('그림을 넣었어요')); },function(){ if(n) changed(true); toast(T('그림을 읽지 못했어요')); }); }
+/* 도구 사이 보내기 (../ffile.js FFFile.send): a drawing from Fry Draw becomes a picture slide (or a free picture on the slide you are on) */
+if(window.FFFile&&FFFile.onHand) FFFile.onHand(function(h){
+  if(h.kind!=='image'||!h.src) return;
+  fetch(h.src).then(function(r){ return r.blob(); }).then(function(b){ var f=new File([b],'draw.png',{type:b.type||'image/png'}); f.ffObj=true;
+    if(!deck.slides.length){ addSlide('image'); }
+    else if(!blankSlide(deck.slides[cur])){ addSlide('image'); }
+    putPictures([f]); },function(){ FFFile.note('열려는 파일을 찾지 못했어요'); }); });
 function pickImage(rep){ var i=document.createElement('input'); i.type='file'; i.accept='image/*'; i.multiple=!rep; i.onchange=function(){ if(rep&&rep.k==='pic'){ var id=rep.id; readImg(i.files[0]).then(function(r){ var x=deck.slides[cur], t=x&&shapeOf(x,id); if(!t) return; pushUndo(); t.src=r.d; t.iw=r.w; t.ih=r.h; changed(); },function(){ toast(T('그림을 읽지 못했어요')); }); } else putPictures(i.files); }; i.click(); }
 $('picBtn').onclick=function(){ pickImage(); };
 host.addEventListener('click',function(e){ if(gen||busyOn||noClick()) return;

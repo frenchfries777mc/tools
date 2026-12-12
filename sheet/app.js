@@ -1227,6 +1227,17 @@ function exportCSV(){
   var lines=[]; for(var r=0;r<=mr;r++){ var a=[]; for(var c=0;c<=mc;c++){ var cell=sh.cells[K(r,c)], v=eng.value(doc.active,r,c); a.push(csvCell(cell||v!=null?E.formatValue(v,null):'')); } lines.push(a.join(',')); }
   download(new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}),(doc.name||'sheet')+' - '+sh.name+'.csv');
 }
+/* 도구 사이 보내기: the selected cells (one cell = the whole filled area of the sheet) go to Fry Docs as a table */
+function sendTable(){
+  commitEdit(); var r1=sel.r1,c1=sel.c1,r2=sel.r2,c2=sel.c2;
+  if(r1===r2&&c1===c2){ var mr=-1, mc=-1; for(var k in sh.cells){ var rc=E.RC(k), cl=sh.cells[k]; if(cl.v==null||cl.v==='') continue; if(rc[0]>mr) mr=rc[0]; if(rc[1]>mc) mc=rc[1]; } r1=0; c1=0; r2=mr; c2=mc; }
+  if(r2<r1||c2<c1){ toast(T('보낼 내용이 없어요')); return; }
+  r2=Math.min(r2,r1+199); c2=Math.min(c2,c1+29);
+  var rows=[]; for(var r=r1;r<=r2;r++){ var a=[]; for(var c=c1;c<=c2;c++) a.push(cellText(r,c)); rows.push(a); }
+  if(!rows.some(function(a){ return a.some(function(x){ return x!==''; }); })){ toast(T('보낼 내용이 없어요')); return; }
+  var head=rows.length>1&&rows[0].every(function(x){ return x!==''; });
+  saveNow(); FFFile.send('docs',{kind:'table',rows:rows,head:head,name:sh.name});
+}
 function importFile(file){
   toast(T('파일을 여는 중…'));
   Promise.all([needXLSX(),needFSX().catch(function(){ return null; })]).then(function(libs){
@@ -1329,7 +1340,7 @@ $('fileBtn').onclick=function(){ commitEdit(); saveNow(); FFFile.open({
   onNew:function(){ fileCmd('new'); toast(T('새 문서를 만들었어요')); },
   onRename:function(id,v){ renameDocTo(id,v.slice(0,80)); }, onDup:function(id){ dupDoc(id); }, onDel:function(id){ deleteDoc(id); }, trash:{tool:'sheet',restore:unDel},
   actions:[{label:'템플릿으로 새 문서…',run:function(){ fileCmd('tpl'); }},{label:'파일 열기 (엑셀, CSV)',run:function(){ fileCmd('open'); }},{label:'주소에서 표 가져오기…',run:function(){ fileCmd('url'); }},
-    {label:'엑셀 파일로 저장 (.xlsx)',run:function(){ fileCmd('xlsx'); }},{label:'이 시트를 CSV로 저장',run:function(){ fileCmd('csv'); }},{label:'인쇄 (PDF 저장)',run:function(){ fileCmd('print'); }},{label:'같이 고치기…',run:function(){ fileCmd('co'); }}],
+    {label:'엑셀 파일로 저장 (.xlsx)',run:function(){ fileCmd('xlsx'); }},{label:'이 시트를 CSV로 저장',run:function(){ fileCmd('csv'); }},{label:'선택한 표를 Fry Docs로 보내기',run:function(){ fileCmd('toDocs'); }},{label:'인쇄 (PDF 저장)',run:function(){ fileCmd('print'); }},{label:'같이 고치기…',run:function(){ fileCmd('co'); }}],
   foot:[{label:'📊 현재 사용량 보기',run:function(){ fileCmd('usage'); }}] }); };
 function renameDocTo(id,v){
   var idx=docIndex(), ent=idx.filter(function(x){ return x.id===id; })[0]; if(!ent||!v||v===ent.name) return;
@@ -1343,6 +1354,7 @@ function fileCmd(f){
   else if(f==='tpl') openTpl();
   else if(f==='xlsx') exportXLSX();
   else if(f==='csv') exportCSV();
+  else if(f==='toDocs') sendTable();
   else if(f==='print') cmd('print');
   else if(f==='docs') openDocMgr();
   else if(f==='usage'){ if(window.FFUsage) FFUsage.open(); }

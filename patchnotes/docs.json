@@ -3,6 +3,100 @@
  "name": "Fry Docs",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v28",
+   "title": "Fry Sheet 표와 Fry Draw 그림 받기",
+   "items": [
+    "Fry Sheet에서 보낸 표와 Fry Draw에서 보낸 그림이 문서 맨 끝에 들어가요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Receive Fry Sheet tables and Fry Draw drawings",
+     "items": [
+      "A table sent from Fry Sheet or a drawing sent from Fry Draw is added at the end of the document"
+     ]
+    },
+    "es": {
+     "title": "Recibir tablas de Fry Sheet y dibujos de Fry Draw",
+     "items": [
+      "Una tabla enviada desde Fry Sheet o un dibujo enviado desde Fry Draw se añade al final del documento"
+     ]
+    },
+    "fr": {
+     "title": "Recevoir des tableaux de Fry Sheet et des dessins de Fry Draw",
+     "items": [
+      "Un tableau envoyé depuis Fry Sheet ou un dessin envoyé depuis Fry Draw s'ajoute à la fin du document"
+     ]
+    },
+    "de": {
+     "title": "Tabellen aus Fry Sheet und Zeichnungen aus Fry Draw empfangen",
+     "items": [
+      "Eine aus Fry Sheet gesendete Tabelle oder eine aus Fry Draw gesendete Zeichnung wird am Ende des Dokuments eingefügt"
+     ]
+    },
+    "ja": {
+     "title": "Fry Sheetの表とFry Drawの絵を受け取れます",
+     "items": [
+      "Fry Sheetから送った表やFry Drawから送った絵が、文書の最後に入ります"
+     ]
+    },
+    "zh": {
+     "title": "接收 Fry Sheet 的表格和 Fry Draw 的图画",
+     "items": [
+      "从 Fry Sheet 发送的表格或从 Fry Draw 发送的图画会加到文档末尾"
+     ]
+    },
+    "pt": {
+     "title": "Receber tabelas do Fry Sheet e desenhos do Fry Draw",
+     "items": [
+      "Uma tabela enviada do Fry Sheet ou um desenho enviado do Fry Draw é adicionado ao final do documento"
+     ]
+    },
+    "ru": {
+     "title": "Приём таблиц из Fry Sheet и рисунков из Fry Draw",
+     "items": [
+      "Таблица, отправленная из Fry Sheet, или рисунок из Fry Draw добавляются в конец документа"
+     ]
+    },
+    "tr": {
+     "title": "Fry Sheet tablolarını ve Fry Draw çizimlerini al",
+     "items": [
+      "Fry Sheet'ten gönderilen tablo veya Fry Draw'dan gönderilen çizim belgenin sonuna eklenir"
+     ]
+    },
+    "nw": {
+     "title": "Receive Fry Sheet tables and Fry Draw drawings",
+     "items": [
+      "A table sent from Fry Sheet or a drawing sent from Fry Draw is added at the end of the document"
+     ]
+    },
+    "gk": {
+     "title": "Fry Sheet 표와 Fry Draw 그림 받기",
+     "items": [
+      "Fry Sheet에서 보낸 표와 Fry Draw에서 보낸 그림이 문서 맨 끝에 들어가요"
+     ]
+    },
+    "it": {
+     "title": "Ricevere tabelle da Fry Sheet e disegni da Fry Draw",
+     "items": [
+      "Una tabella inviata da Fry Sheet o un disegno inviato da Fry Draw viene aggiunto alla fine del documento"
+     ]
+    },
+    "pl": {
+     "title": "Odbieranie tabel z Fry Sheet i rysunków z Fry Draw",
+     "items": [
+      "Tabela wysłana z Fry Sheet lub rysunek wysłany z Fry Draw zostaje dodany na końcu dokumentu"
+     ]
+    },
+    "ar": {
+     "title": "استقبال جداول Fry Sheet ورسومات Fry Draw",
+     "items": [
+      "يُضاف الجدول المرسل من Fry Sheet أو الرسم المرسل من Fry Draw إلى نهاية المستند"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v27",
    "title": "빈 화면 시작 안내",

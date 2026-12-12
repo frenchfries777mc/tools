@@ -106,6 +106,17 @@
     "휴지통에 넣지 못해서 지우지 않았어요. 서버 연결을 확인하거나, 저장 공간이 꽉 찼다면 휴지통부터 비워 주세요":["Could not move it to the trash, so nothing was deleted. Check the server connection, or empty the trash first if storage is full","No se pudo mover a la papelera, así que no se borró nada. Revisa la conexión con el servidor o, si el espacio está lleno, vacía primero la papelera","Impossible de le mettre à la corbeille, rien n’a donc été supprimé. Vérifiez la connexion au serveur ou, si l’espace est plein, videz d’abord la corbeille","Konnte nicht in den Papierkorb verschoben werden, daher wurde nichts gelöscht. Prüfe die Serververbindung oder leere zuerst den Papierkorb, wenn der Speicher voll ist","ゴミ箱に移せなかったので削除していません。サーバーの接続を確認するか、容量がいっぱいなら先にゴミ箱を空にしてください","无法移到回收站，所以没有删除。请检查服务器连接；如果空间已满，请先清空回收站","Não foi possível mover para a lixeira, então nada foi apagado. Verifique a conexão com o servidor ou, se o espaço estiver cheio, esvazie a lixeira primeiro","Не удалось переместить в корзину, поэтому ничего не удалено. Проверь связь с сервером или, если место закончилось, сначала очисти корзину","Çöp kutusuna taşınamadığı için hiçbir şey silinmedi. Sunucu bağlantısını kontrol edin ya da alan doluysa önce çöp kutusunu boşaltın","Could not move it to the trash, so nothing was deleted. Check the server connection, or empty the trash first if storage is full","휴지통에 넣지 못해서 지우지 않았어요. 서버 연결을 확인하거나, 저장 공간이 꽉 찼다면 휴지통부터 비워 주세요","Impossibile spostarlo nel cestino, quindi non è stato eliminato nulla. Controlla la connessione al server o, se lo spazio è pieno, svuota prima il cestino","Nie udało się przenieść do kosza, więc nic nie usunięto. Sprawdź połączenie z serwerem albo, jeśli miejsce się skończyło, najpierw opróżnij kosz","تعذّر نقله إلى السلة، لذا لم يُحذف شيء. تحقّق من الاتصال بالخادم، أو أفرغ السلة أولًا إذا كانت المساحة ممتلئة"],
     "되살리지 못했어요. 서버 연결과 남은 저장 공간을 확인해 주세요":["Could not restore it. Check the server connection and the storage left","No se pudo restaurar. Revisa la conexión con el servidor y el espacio que queda","Restauration impossible. Vérifiez la connexion au serveur et l’espace restant","Wiederherstellen fehlgeschlagen. Prüfe die Serververbindung und den freien Speicher","元に戻せませんでした。サーバーの接続と残りの容量を確認してください","无法恢复。请检查服务器连接和剩余空间","Não foi possível restaurar. Verifique a conexão com o servidor e o espaço restante","Не удалось восстановить. Проверь связь с сервером и свободное место","Geri yüklenemedi. Sunucu bağlantısını ve kalan alanı kontrol edin","Could not restore it. Check the server connection and the storage left","되살리지 못했어요. 서버 연결과 남은 저장 공간을 확인해 주세요","Impossibile ripristinarlo. Controlla la connessione al server e lo spazio rimasto","Nie udało się przywrócić. Sprawdź połączenie z serwerem i wolne miejsce","تعذّرت الاستعادة. تحقّق من الاتصال بالخادم والمساحة المتبقية"]
   });
+  if(window.FFT&&FFT.add) FFT.add({
+    "모든 도구 파일":["All my files","Todos mis archivos","Tous mes fichiers","Alle meine Dateien","すべてのファイル","所有文件","Todos os meus arquivos","Все мои файлы","Tüm dosyalarım",null,null,"Tutti i miei file","Wszystkie moje pliki","كل ملفاتي"],
+    "선택한 표를 Fry Docs로 보내기":["Send the selected table to Fry Docs","Enviar la tabla seleccionada a Fry Docs","Envoyer le tableau sélectionné vers Fry Docs","Ausgewählte Tabelle an Fry Docs senden","選択した表を Fry Docs に送る","将所选表格发送到 Fry Docs","Enviar a tabela selecionada para o Fry Docs","Отправить выбранную таблицу в Fry Docs","Seçili tabloyu Fry Docs'a gönder",null,null,"Invia la tabella selezionata a Fry Docs","Wyślij zaznaczoną tabelę do Fry Docs","إرسال الجدول المحدد إلى Fry Docs"],
+    "그림을 Fry Slides로 보내기":["Send the drawing to Fry Slides","Enviar el dibujo a Fry Slides","Envoyer le dessin vers Fry Slides","Zeichnung an Fry Slides senden","絵を Fry Slides に送る","将图画发送到 Fry Slides","Enviar o desenho para o Fry Slides","Отправить рисунок в Fry Slides","Çizimi Fry Slides'a gönder",null,null,"Invia il disegno a Fry Slides","Wyślij rysunek do Fry Slides","إرسال الرسم إلى Fry Slides"],
+    "그림을 Fry Docs로 보내기":["Send the drawing to Fry Docs","Enviar el dibujo a Fry Docs","Envoyer le dessin vers Fry Docs","Zeichnung an Fry Docs senden","絵を Fry Docs に送る","将图画发送到 Fry Docs","Enviar o desenho para o Fry Docs","Отправить рисунок в Fry Docs","Çizimi Fry Docs'a gönder",null,null,"Invia il disegno a Fry Docs","Wyślij rysunek do Fry Docs","إرسال الرسم إلى Fry Docs"],
+    "표를 문서에 넣었어요":["The table is in your document","La tabla está en tu documento","Le tableau est dans votre document","Die Tabelle ist im Dokument","表を文書に入れました","表格已放入文档","A tabela está no documento","Таблица добавлена в документ","Tablo belgeye eklendi",null,null,"La tabella è nel documento","Tabela jest w dokumencie","تم إدراج الجدول في المستند"],
+    "그림을 넣었어요":["The picture is in","El dibujo está dentro","Le dessin est inséré","Das Bild ist eingefügt","絵を入れました","图画已放入","O desenho foi inserido","Рисунок добавлен","Çizim eklendi",null,null,"Il disegno è inserito","Rysunek został wstawiony","تم إدراج الرسم"],
+    "보낼 내용이 없어요":["There is nothing to send","No hay nada que enviar","Il n'y a rien à envoyer","Es gibt nichts zu senden","送る内容がありません","没有可发送的内容","Não há nada para enviar","Нечего отправлять","Gönderilecek bir şey yok",null,null,"Non c'è nulla da inviare","Nie ma nic do wysłania","لا يوجد ما يُرسل"],
+    "너무 커서 보내지 못했어요":["It is too big to send","Es demasiado grande para enviarlo","C'est trop gros pour être envoyé","Zu groß zum Senden","大きすぎて送れませんでした","太大了，无法发送","Grande demais para enviar","Слишком большое для отправки","Göndermek için çok büyük",null,null,"È troppo grande per essere inviato","Za duże, aby wysłać","كبير جدًا للإرسال"],
+    "열려는 파일을 찾지 못했어요":["Could not find that file","No se encontró ese archivo","Fichier introuvable","Datei nicht gefunden","そのファイルが見つかりません","找不到该文件","Arquivo não encontrado","Файл не найден","Dosya bulunamadı",null,null,"File non trovato","Nie znaleziono pliku","تعذر العثور على الملف"]
+  });
   var css='.ffo{position:fixed;inset:0;z-index:9000;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(0,0,0,.62)}'+
   '.ffo.open{display:flex}.ffd{background:var(--panel,var(--bg,#0f0f0f));color:var(--text,#eee);border:1px solid var(--fry,#d4af37);border-radius:16px;width:min(560px,100%);max-height:86vh;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.55);font:14px/1.45 "Noto Sans KR",system-ui,sans-serif}'+
   '.ffd .ffh{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:2px solid var(--fry,#d4af37)}'+
@@ -144,7 +155,16 @@
     var tx=el('span','',t); tx.setAttribute('data-notr',''); m.appendChild(tx);
     var bar=el('div','bar'), i=el('i'); i.style.width=Math.min(100,Math.max(used?1:0,p*100))+'%'; bar.appendChild(i); m.appendChild(bar); return m; }
 
-  function close(){ if(ov) ov.classList.remove('open'); cur=null; }
+  /* 내 파일 (../files/): each tool leaves the list of its files in 'ff.allfiles.<tool>' (this browser only, small), so one page can list the files of every tool.
+     The page opens a file with ../<tool>/#ffopen=<id>; the tool then opens it through its own 파일 window code (nothing is written twice). */
+  var TOOLID=(/\/(blocks|code|docs|draw|score|sheet|slides|video)\//.exec(location.pathname)||[])[1]||'', want=null, silent=false;
+  /* 도구 사이 보내기: FFFile.send('docs',{kind:'table',rows:[[..]]}) keeps the content in this tab (sessionStorage 'ff.handoff') and opens the other tool at #ffhand;
+     that tool registered FFFile.onHand(function(p){ ... }) and gets the content once, after it loaded. Content older than 10 minutes is dropped. */
+  var handFn=null;
+  function send(to,p){ try{ sessionStorage.setItem('ff.handoff',JSON.stringify({to:to,t:Date.now(),p:p})); }catch(e){ note('너무 커서 보내지 못했어요'); return false; } location.href='../'+to+'/#ffhand'; return true; }
+  function take(){ var h=null; try{ h=JSON.parse(sessionStorage.getItem('ff.handoff')); sessionStorage.removeItem('ff.handoff'); }catch(e){} return h&&h.to===TOOLID&&Date.now()-h.t<6e5?h.p:null; }
+  function snap(o){ if(!TOOLID||!o||o.noList||!o.items) return; try{ var a=o.items().map(function(it){ return {id:it.id,name:it.name||'',sub:it.sub||'',current:it.current?1:0}; }); localStorage.setItem('ff.allfiles.'+TOOLID,JSON.stringify({t:Date.now(),items:a})); }catch(e){} }
+  function close(){ var o=cur; if(ov) ov.classList.remove('open'); cur=null; if(o) setTimeout(function(){ snap(o); },700); }
   function build(){
     ov=el('div','ffo'); ov.setAttribute('role','dialog'); ov.innerHTML='<div class="ffd"><div class="ffh"><h3></h3></div><div class="ffb"></div><div class="fff"></div></div>';
     var x=btn('ffx','×',close); x.setAttribute('aria-label',T('닫기')); ov.querySelector('.ffh').appendChild(x);
@@ -157,7 +177,7 @@
     var o=cur, d=ov.querySelector('.ffd'), b=d.querySelector('.ffb'), f=d.querySelector('.fff');
     d.querySelector('h3').textContent=T(o.title||'내 파일');
     b.innerHTML=''; f.innerHTML='';
-    var l=el('div','ffl'), items=o.items?o.items():[];
+    var l=el('div','ffl'), items=o.items?o.items():[]; snap(o);
     if(!items.length&&!o.noList) l.appendChild(el('div','ffe',T(o.empty||'아직 아무것도 없어요')));
     items.forEach(function(it){
       var r=el('div','ffr'+(it.current?' cur':'')), nm=el('span','nm',(it.current?'● ':'')+(it.name||T('이름 없음')));
@@ -186,6 +206,7 @@
     if(window.FFA11y&&FFA11y.controls) try{ b.appendChild(FFA11y.controls()); }catch(e){}   // 보기 설정 (글자 크기 · 고대비 · 단축키), the same in every tool: ../ff-a11y.js
     if(o.trash&&TR){ var tn=TR.list(o.trash.tool).length, tb=btn('tbtn','🗑 '+T('휴지통')+(tn?' ('+tn+')':''),function(){ view='trash'; tmsg=''; draw(); }); tb.setAttribute('data-notr',''); f.appendChild(tb); }
     (o.foot||[]).forEach(function(x){ f.appendChild(btn('tbtn',x.label,function(){ close(); x.run(); })); });
+    if(TOOLID&&!o.noList) f.appendChild(btn('tbtn',T('모든 도구 파일'),function(){ location.href='../files/'; }));
     f.appendChild(el('span','sp'));
     if(o.onNew) f.appendChild(btn('tbtn pri',T(o.newLabel||'＋ 새로 만들기'),function(){ close(); o.onNew(); }));
     if(window.FFT&&FFT.walk) try{ FFT.walk(d); }catch(e){}
@@ -215,7 +236,17 @@
       TR.empty(tool); tmsg=''; draw(); }); f.appendChild(eb); }
     if(window.FFT&&FFT.walk) try{ FFT.walk(d); }catch(e){}
   }
-  function open(o){ if(!ov) build(); cur=o; view='list'; tmsg=''; draw(); ov.classList.add('open'); }
+  function open(o){
+    if(want!==null){ var id=want, it=null; want=null; try{ it=(o.items?o.items():[]).filter(function(x){ return x.id===id; })[0]; }catch(e){} snap(o);
+      if(it&&o.onOpen) o.onOpen(it.id,!!it.current); else { if(!ov) build(); note('열려는 파일을 찾지 못했어요'); } return; }
+    if(silent){ snap(o); return; }
+    if(!ov) build(); cur=o; view='list'; tmsg=''; draw(); ov.classList.add('open'); }
+  /* after the page loaded: a link from 내 파일 opens its file; otherwise the list is saved once, so the new files of the last visit show up too */
+  (function(){ var hm=/^#ffopen=([A-Za-z0-9_.-]+)$/.exec(location.hash||'');
+    window.addEventListener('load',function(){ if(!TOOLID) return; if(location.hash==='#ffhand'){ try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} setTimeout(function(){ var p=take(); if(p&&handFn){ try{ handFn(p); }catch(e){} } },900); return; }
+      setTimeout(function(){ var b=document.getElementById('fileBtn'); if(!b) return;
+      if(hm){ want=hm[1]; try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} } else silent=true;
+      try{ b.click(); }catch(e){} want=null; silent=false; },hm?800:2500); }); })();
 
   function fmt(t){ var d=new Date(t); return (d.getMonth()+1)+'/'+d.getDate()+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); }
   function store(o){
@@ -252,6 +283,6 @@
     index(); try{ window.addEventListener('pagehide',function(){ if(window.__ffSwitching) return; try{ sync(); }catch(e){} }); }catch(e){}
     return api;
   }
-  window.FFFile={open:open,close:close,store:store,trash:TR,note:note,
+  window.FFFile={open:open,close:close,store:store,trash:TR,note:note,send:send,onHand:function(f){ handFn=f; },
     BTN:'<button class="tbtn" id="fileBtn" title="파일"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg><span class="lb">파일</span></button>'};
 })();

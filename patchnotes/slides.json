@@ -4,6 +4,100 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v43",
+   "title": "Fry Draw 그림 받기",
+   "items": [
+    "Fry Draw에서 보낸 그림이 새 그림 슬라이드로 들어와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Receive Fry Draw drawings",
+     "items": [
+      "A drawing sent from Fry Draw arrives as a new picture slide"
+     ]
+    },
+    "es": {
+     "title": "Recibir dibujos de Fry Draw",
+     "items": [
+      "Un dibujo enviado desde Fry Draw llega como una diapositiva de imagen nueva"
+     ]
+    },
+    "fr": {
+     "title": "Recevoir des dessins de Fry Draw",
+     "items": [
+      "Un dessin envoyé depuis Fry Draw arrive sous forme de nouvelle diapositive image"
+     ]
+    },
+    "de": {
+     "title": "Zeichnungen aus Fry Draw empfangen",
+     "items": [
+      "Eine aus Fry Draw gesendete Zeichnung kommt als neue Bildfolie an"
+     ]
+    },
+    "ja": {
+     "title": "Fry Drawの絵を受け取れます",
+     "items": [
+      "Fry Drawから送った絵が、新しい画像スライドとして入ります"
+     ]
+    },
+    "zh": {
+     "title": "接收 Fry Draw 的图画",
+     "items": [
+      "从 Fry Draw 发送的图画会作为新的图片幻灯片加入"
+     ]
+    },
+    "pt": {
+     "title": "Receber desenhos do Fry Draw",
+     "items": [
+      "Um desenho enviado do Fry Draw chega como um novo slide de imagem"
+     ]
+    },
+    "ru": {
+     "title": "Приём рисунков из Fry Draw",
+     "items": [
+      "Рисунок, отправленный из Fry Draw, появляется как новый слайд с картинкой"
+     ]
+    },
+    "tr": {
+     "title": "Fry Draw çizimlerini al",
+     "items": [
+      "Fry Draw'dan gönderilen çizim yeni bir resim slaytı olarak gelir"
+     ]
+    },
+    "nw": {
+     "title": "Receive Fry Draw drawings",
+     "items": [
+      "A drawing sent from Fry Draw arrives as a new picture slide"
+     ]
+    },
+    "gk": {
+     "title": "Fry Draw 그림 받기",
+     "items": [
+      "Fry Draw에서 보낸 그림이 새 그림 슬라이드로 들어와요"
+     ]
+    },
+    "it": {
+     "title": "Ricevere disegni da Fry Draw",
+     "items": [
+      "Un disegno inviato da Fry Draw arriva come nuova diapositiva immagine"
+     ]
+    },
+    "pl": {
+     "title": "Odbieranie rysunków z Fry Draw",
+     "items": [
+      "Rysunek wysłany z Fry Draw trafia jako nowy slajd z obrazem"
+     ]
+    },
+    "ar": {
+     "title": "استقبال رسومات Fry Draw",
+     "items": [
+      "يصل الرسم المرسل من Fry Draw كشريحة صورة جديدة"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v42",
    "title": "빈 화면 시작 안내",
    "items": [
