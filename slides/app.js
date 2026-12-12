@@ -1287,9 +1287,16 @@ function drawDeckList(){ var l=$('deckList'); l.innerHTML='';
 function drawDeckMenu(){}
 function newDeckAction(){ saveNow(); if(!deck.slides.length&&isDefaultName(deck.name)){ deck.topic=''; deck.aud=''; refresh(); } else openDeck(newDeck()); $('topic').focus(); }
 function renameDeck(d){ ask(T('이름 바꾸기'),'',T('발표 자료 이름'),T('확인'),d.name).then(function(v){ if(!v) return; d.name=v; if(d===deck) $('deckName').value=v; saveNow(); drawMgr(); }); }
-function deleteDeck(d){ { var wasOpen=d===deck, at=store.decks.indexOf(d); store.decks=store.decks.filter(function(x){ return x!==d; });
+/* 지우기: the deck leaves the list first (that frees its room), then goes to the 휴지통 of the 파일 window (../ffile.js FFTrash) for 30 days.
+   When the trash cannot take it, it goes straight back. 되돌리기 and 되살리기 both take it out of the trash */
+function deleteDeck(d){ { var wasOpen=d===deck, at=store.decks.indexOf(d); if(wasOpen) saveNow(); var copy=JSON.parse(JSON.stringify(d)); store.decks=store.decks.filter(function(x){ return x!==d; });
   if(wasOpen){ deck=null; var rest=store.decks.slice().sort(function(a,b){ return b.t-a.t; }); openDeck(rest.length?rest[0]:newDeck()); } else saveNow();
-  drawMgr(); FFUndo.show('지웠어요',function(){ if(store.decks.indexOf(d)<0) store.decks.splice(Math.min(Math.max(at,0),store.decks.length),0,d); saveNow(); drawMgr(); }); } }
+  var tid=window.FFTrash?FFTrash.put('slides',d.name||T('이름 없음'),{},copy):'-';
+  if(!tid){ if(store.decks.indexOf(d)<0) store.decks.splice(Math.min(Math.max(at,0),store.decks.length),0,d); if(wasOpen) openDeck(d); else saveNow(); drawMgr(); toast(T('휴지통에 넣지 못해서 지우지 않았어요. 서버 연결을 확인하거나, 저장 공간이 꽉 찼다면 휴지통부터 비워 주세요')); return; }
+  drawMgr(); FFUndo.show('지웠어요',function(){ if(tid==='-'){ if(store.decks.indexOf(d)<0) store.decks.splice(Math.min(Math.max(at,0),store.decks.length),0,d); saveNow(); drawMgr(); return; }
+    if(!FFTrash.restore(tid,unDel)) toast(T('되살리지 못했어요. 서버 연결과 남은 저장 공간을 확인해 주세요')); else drawMgr(); }); } }
+function unDel(m){ if(!m||!m.id||!Array.isArray(m.slides)) return false; if(store.decks.some(function(x){ return x.id===m.id; })) return true;
+  m.t=Date.now(); store.decks.push(m); try{ localStorage.setItem(LS,JSON.stringify(store)); return true; }catch(e){ store.decks=store.decks.filter(function(x){ return x!==m; }); return false; } }
 function copyDeck(d){ saveNow(); var c=JSON.parse(JSON.stringify(d)); c.id=uid(); c.name=F('{0} 사본',d.name||T('이름 없음')); c.t=Date.now(); c.slides.forEach(function(x){ x.id=uid(); }); store.decks.unshift(c); saveNow(); drawMgr(); toast(T('복사했어요')); }
 function drawMgr(){ var l=$('mgrList'); l.innerHTML=''; saveNow();
   store.decks.slice().sort(function(a,b){ return (b===deck)-(a===deck)||b.t-a.t; }).forEach(function(d){
@@ -1307,7 +1314,7 @@ function openFiles(){ if(gen) return toast(T('AI가 다 만들 때까지 기다�
   onNew:function(){ newDeckAction(); },
   onRename:function(id,v){ var d=store.decks.filter(function(x){ return x.id===id; })[0]; if(!d) return; d.name=v; if(d===deck) $('deckName').value=v; saveNow(); },
   onDup:function(id){ var d=store.decks.filter(function(x){ return x.id===id; })[0]; if(d) copyDeck(d); },
-  onDel:function(id){ var d=store.decks.filter(function(x){ return x.id===id; })[0]; if(d) deleteDeck(d); },
+  onDel:function(id){ var d=store.decks.filter(function(x){ return x.id===id; })[0]; if(d) deleteDeck(d); }, trash:{tool:'slides',restore:unDel},
   actions:[{label:'PPTX 받기',sub:'파워포인트 파일',run:function(){ $('pptxBtn').click(); }},{label:'PDF·인쇄',sub:'PDF로 저장 · 인쇄',run:function(){ deckAct('print'); }},{label:'Markdown',sub:'글 파일로 저장',run:function(){ deckAct('md'); }},{label:'공유',sub:'링크나 QR로 (읽기 전용)',run:function(){ openShare(); }}],
   foot:[{label:'📊 현재 사용량 보기',run:function(){ deckAct('usage'); }}] }); }
 window.FSLOpenFiles=openFiles;

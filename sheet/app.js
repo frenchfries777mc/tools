@@ -1327,7 +1327,7 @@ $('fileBtn').onclick=function(){ commitEdit(); saveNow(); FFFile.open({
   items:function(){ return docIndex().map(function(x){ return {id:x.id,name:x.name,sub:fmtWhen(x.t),current:x.id===docId}; }); },
   onOpen:function(id,cur){ if(!cur){ saveNow(); loadDoc(id); } },
   onNew:function(){ fileCmd('new'); toast(T('새 문서를 만들었어요')); },
-  onRename:function(id,v){ renameDocTo(id,v.slice(0,80)); }, onDup:function(id){ dupDoc(id); }, onDel:function(id){ deleteDoc(id); },
+  onRename:function(id,v){ renameDocTo(id,v.slice(0,80)); }, onDup:function(id){ dupDoc(id); }, onDel:function(id){ deleteDoc(id); }, trash:{tool:'sheet',restore:unDel},
   actions:[{label:'템플릿으로 새 문서…',run:function(){ fileCmd('tpl'); }},{label:'파일 열기 (엑셀, CSV)',run:function(){ fileCmd('open'); }},{label:'주소에서 표 가져오기…',run:function(){ fileCmd('url'); }},
     {label:'엑셀 파일로 저장 (.xlsx)',run:function(){ fileCmd('xlsx'); }},{label:'이 시트를 CSV로 저장',run:function(){ fileCmd('csv'); }},{label:'인쇄 (PDF 저장)',run:function(){ fileCmd('print'); }},{label:'같이 고치기…',run:function(){ fileCmd('co'); }}],
   foot:[{label:'📊 현재 사용량 보기',run:function(){ fileCmd('usage'); }}] }); };
@@ -1472,8 +1472,12 @@ $('acBox').addEventListener('pointerdown',function(e){ e.preventDefault(); });
 $('acBox').addEventListener('click',function(e){ var b=e.target.closest('[data-i]'); if(b) acPick(+b.dataset.i); });
 
 /* ---------- document manager ---------- */
+/* 지운 문서는 파일 창의 휴지통 (../ffile.js FFTrash, server storage, 30 days); the old browser-only list (ffsheet.trash, 5 documents) moves there once */
 var LST='ffsheet.trash';
-function trashGet(){ try{ return JSON.parse(lsGet(LST)||'[]'); }catch(e){ return []; } }
+function trashGet(){ return window.FFTrash?FFTrash.list('sheet'):[]; }
+(function(){ var old=null; try{ old=JSON.parse(localStorage.getItem(LST)||'null'); }catch(e){} if(!old||!window.FFTrash||(window.FFSrv&&FFSrv.down)) return;
+  var left=(Array.isArray(old)?old:[]).filter(function(x){ return !(x&&x.id&&x.data&&FFTrash.put('sheet',x.name||'',(function(){ var v={}; v[LSD+x.id]=x.data; return v; })(),{id:x.id,name:x.name||''},x.t)); });
+  try{ if(left.length) localStorage.setItem(LST,JSON.stringify(left)); else localStorage.removeItem(LST); }catch(e){} })();
 function fmtWhen(t){ var d=new Date(t); return (d.getMonth()+1)+'/'+d.getDate()+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); }
 function openDocMgr(){ saveNow(); drawDocMgr(); openDlg('docDlg'); }
 function drawDocMgr(){
@@ -1506,17 +1510,16 @@ function dupDoc(id){
 }
 function deleteDoc(id){
   saveNow(); var ent=docIndex().filter(function(x){ return x.id===id; })[0]; var nm=(ent&&ent.name)||(id===docId?doc.name:'')||T('이름 없음');
-  { var raw=lsGet(LSD+id); if(raw){ var tr=trashGet().filter(function(x){ return x.id!==id; }); tr.unshift({id:id,name:nm,t:Date.now(),data:raw}); tr=tr.slice(0,5);
-      while(tr.length&&!lsSet(LST,JSON.stringify(tr))) tr.pop(); }
-    lsDel(LSD+id); lsSet(LSI,JSON.stringify(docIndex().filter(function(x){ return x.id!==id; })));
+  { var tid=window.FFTrash?FFTrash.move('sheet',nm,[LSD+id],{id:id,name:nm}):'-'; if(!tid) return toast(T('휴지통에 넣지 못해서 지우지 않았어요. 서버 연결을 확인하거나, 저장 공간이 꽉 찼다면 휴지통부터 비워 주세요'));
+    if(!window.FFTrash) lsDel(LSD+id); lsSet(LSI,JSON.stringify(docIndex().filter(function(x){ return x.id!==id; })));
     if(id===docId){ var rest=docIndex(); loadDoc(rest.length?rest[0].id:null); saveNow(); }
-    if($('docDlg').classList.contains('open')) drawDocMgr(); FFUndo.show('문서를 지웠어요',function(){ restoreDoc(id); }); }
+    if($('docDlg').classList.contains('open')) drawDocMgr(); if(window.FFTrash) FFUndo.show('문서를 지웠어요',function(){ restoreDoc(tid); }); }
 }
-function restoreDoc(id){
-  var tr=trashGet(), x=tr.filter(function(y){ return y.id===id; })[0]; if(!x) return;
-  if(!lsSet(LSD+id,x.data)) return toast(T(window.FFSrv&&FFSrv.down?'서버에 연결할 수 없어요. 저장하려면 연결부터 확인해 주세요':'저장 공간이 가득 찼어요'));
-  var idx=docIndex().filter(function(y){ return y.id!==id; }); idx.unshift({id:id,name:x.name,t:Date.now()}); lsSet(LSI,JSON.stringify(idx.slice(0,50)));
-  lsSet(LST,JSON.stringify(tr.filter(function(y){ return y.id!==id; }))); drawDocMgr(); toast(T('되살렸어요'));
+/* back from the 휴지통 into the document list (the 파일 window's 휴지통 uses unDel too) */
+function unDel(m){ if(!m||!m.id) return false; var idx=docIndex().filter(function(y){ return y.id!==m.id; }); idx.unshift({id:m.id,name:m.name||T('이름 없음'),t:Date.now()}); return lsSet(LSI,JSON.stringify(idx.slice(0,50))); }
+function restoreDoc(tid){
+  if(!window.FFTrash) return; if(!FFTrash.restore(tid,unDel)) return toast(T('되살리지 못했어요. 서버 연결과 남은 저장 공간을 확인해 주세요'));
+  if($('docDlg').classList.contains('open')) drawDocMgr(); toast(T('되살렸어요'));
 }
 $('dmNew').onclick=function(){ saveNow(); loadDoc(null); saveNow(); closeDlgs(); toast(T('새 문서를 만들었어요')); };
 

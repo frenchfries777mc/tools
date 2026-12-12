@@ -297,14 +297,15 @@ function switchTo(id){ if(id===P.cur||coBlock()) return; saveNow(); var d=readPr
   if(!d||!d.ws){ P.list=P.list.filter(function(x){ return x.id!==id; }); writeIdx(); renderProjs(); toast(T('이 프로젝트는 열 수 없어요')); return; }
   P.cur=id; $('projName').value=d.name||(e&&e.name)||T('나의 웹페이지'); setImgs(d.imgs); setSnds(d.snds); BX.setLang(d.lang||'html'); try{ loadJSON(d.ws); }catch(err){ console.error(err); if(BX.lang==='html') blank(); else BX.blank(BX.lang); } ws.clearUndo(); writeIdx(); syncBar(); renderProjs(); }
 function deleteProject(id){ var e=entry(id); if(!e) return; if(id===P.cur&&window.FFCo&&FFCo.active()){ toast(T('같이 고치는 동안에는 이 프로젝트를 지울 수 없어요')); return; } saveNow();   // 확인 창 없이 바로 지우고, 되돌리기 안내를 보여 줘요
-  { var keys=[PK+id,STK+id,'ffblocks.ai.'+id], kept={}, at=P.list.indexOf(e);
-    try{ keys.forEach(function(k){ kept[k]=localStorage.getItem(k); }); }catch(err){}
-    try{ keys.forEach(function(k){ localStorage.removeItem(k); }); }catch(err){} P.list=P.list.filter(function(x){ return x.id!==id; });
+  { var keys=[PK+id,STK+id,'ffblocks.ai.'+id];   // into the 휴지통 of the 파일 window (../ffile.js FFTrash) for 30 days; 되돌리기 takes it back out
+    var tid=window.FFTrash?FFTrash.move('blocks',e.name,keys,e):'-'; if(!tid){ toast(T('휴지통에 넣지 못해서 지우지 않았어요. 서버 연결을 확인하거나, 저장 공간이 꽉 찼다면 휴지통부터 비워 주세요')); return; }
+    if(!window.FFTrash) try{ keys.forEach(function(k){ localStorage.removeItem(k); }); }catch(err){}
+    P.list=P.list.filter(function(x){ return x.id!==id; });
     if(id===P.cur){ P.cur=null; var nx=P.list.slice().sort(function(a,b){ return b.t-a.t; })[0];
       if(nx){ writeIdx(); switchTo(nx.id); } else createProject(T('나의 웹페이지'),blank); }
     writeIdx(); renderProjs();
-    FFUndo.show('프로젝트를 삭제했어요',function(){ try{ keys.forEach(function(k){ if(kept[k]!=null) localStorage.setItem(k,kept[k]); }); }catch(err){}
-      P.list.splice(Math.min(Math.max(at,0),P.list.length),0,e); writeIdx(); renderProjs(); }); } }
+    if(window.FFTrash) FFUndo.show('프로젝트를 삭제했어요',function(){ if(!FFTrash.restore(tid,unDel)) toast(T('되살리지 못했어요. 서버 연결과 남은 저장 공간을 확인해 주세요')); }); } }
+function unDel(m){ if(!m||!m.id) return false; var add=!entry(m.id); if(add){ m.t=Date.now(); P.list.push(m); } var ok=writeIdx(); if(!ok&&add) P.list=P.list.filter(function(x){ return x!==m; }); renderProjs(); return ok; }
 window.BHASK=function(m,o,d){ return ask(m,o,d); };
 function ask(msg,okText,danger,opt){ opt=opt||{}; return new Promise(function(res){ var dlg=$('askDlg'), ok=$('askOk'), no=$('askNo'), inp=$('askIn'), text=opt.input!==undefined; $('askMsg').textContent=msg; ok.textContent=okText||T('확인'); ok.className='tbtn '+(danger?'dang':'pri');
   inp.hidden=!text; no.hidden=!!opt.notice; if(text) inp.value=opt.input||''; dlg.classList.add('open');
@@ -332,7 +333,7 @@ $('fileBtn').onclick=function(){ saveNow(); FFFile.open({
   onOpen:function(id,cur){ if(!cur) switchTo(id); },
   onNew:function(){ newIn(BX.lang); toast(T('새 프로젝트를 만들었어요')); },
   onRename:function(id,n){ var e=P.list.filter(function(x){ return x.id===id; })[0]; if(!e) return; var v=n.slice(0,40); e.name=v; if(id===P.cur){ $('projName').value=v; saveNow(); } else { var dd=readProj(id); if(dd){ dd.name=v; lsSet(PK+id,JSON.stringify(dd)); } writeIdx(); } },
-  onDel:function(id){ deleteProject(id); },
+  onDel:function(id){ deleteProject(id); }, trash:{tool:'blocks',restore:unDel},
   actions:BX.acts([{label:'프로젝트 파일로 저장',sub:'블록을 .json 파일로 받아요',run:function(){ download(new Blob([JSON.stringify({app:'block-html',v:1,name:$('projName').value,lang:BX.lang,ws:Blockly.serialization.workspaces.save(ws),imgs:BH.IMGS,snds:BH.SNDS},null,1)],{type:'application/json'}),fname('.json')); }},
     {label:'프로젝트 파일 열기',sub:'저장해 둔 .json 파일',run:function(){ $('fileIn').click(); }},
     {label:'HTML 파일 가져오기',sub:'만들어 둔 .html 파일을 블록으로 바꿔요',run:function(){ $('htmlIn').click(); }},

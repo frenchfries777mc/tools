@@ -2,7 +2,7 @@
 if(location.hostname==='frenchfries777mc.github.io'&&!window.__ffRedir){var s=document.createElement('script');s.src='https://frenchfries777.com/games/ff-redirect.js';(document.head||document.documentElement).appendChild(s);}
 /* Frenchfries777 Tools 서버 전용 저장 (FFSrv): the documents of Fry Docs, Sheet, Slides, Block HTML, Python, Draw, Score and Video are kept ONLY on the Oracle
    server (server/fry-store), not in this browser. Load this file first on each program page. It makes localStorage send the document keys
-   (ffdocs.* ffsheet.* ffslides.v1 ffblocks.* ffpy.* ffdraw.v1 ffscore.v2 ffscore.lib2 ffvideo.v1 ffver.v1.*) to the server and read them from there; every other key stays in the browser.
+   (ffdocs.* ffsheet.* ffslides.v1 ffblocks.* ffpy.* ffdraw.v1 ffscore.v2 ffscore.lib2 ffvideo.v1 ffver.v1.*, and fftrash.* = the 휴지통 of the 파일 window in ../ffile.js) to the server and read them from there; every other key stays in the browser.
    Reads are synchronous (the list of keys is fetched once when the page starts; a document is fetched the first time it is read), writes are sent
    a moment later. Old copies still in this browser are moved to the server once, then removed. When the server cannot be reached nothing is
    written (so the real documents on the server can never be overwritten by an empty list) and a red bar says so. */
@@ -10,7 +10,7 @@ if(location.hostname==='frenchfries777mc.github.io'&&!window.__ffRedir){var s=do
 'use strict';
 if(!root.document||!root.Storage||root.FFSrv) return;
 var BASE=root.FFSRV_URL||'https://ff-store.frenchfries777mc.workers.dev', MAXK=4e6, MAXO=16e6, DELAY=400;
-var ROUTE=/^(ffdocs\.v1|ffdocs\.doc\.[A-Za-z0-9_-]+|ffsheet\.docs|ffsheet\.doc\.[A-Za-z0-9_-]+|ffslides\.v1|ffblocks\.projects|ffblocks\.(p|store|ai)\.[A-Za-z0-9_-]+|ffpy\.v1|ffpy\.file\.[A-Za-z0-9_-]+|ffver\.v1\.[A-Za-z0-9._-]+|ffdraw\.v1|ffscore\.(v2|lib2)|ffvideo\.v1|ff\.(draw|score|video)\.(docs|d\.[A-Za-z0-9_-]+))$/;
+var ROUTE=/^(ffdocs\.v1|ffdocs\.doc\.[A-Za-z0-9_-]+|ffsheet\.docs|ffsheet\.doc\.[A-Za-z0-9_-]+|ffslides\.v1|ffblocks\.projects|ffblocks\.(p|store|ai)\.[A-Za-z0-9_-]+|ffpy\.v1|ffpy\.file\.[A-Za-z0-9_-]+|ffver\.v1\.[A-Za-z0-9._-]+|ffdraw\.v1|ffscore\.(v2|lib2)|ffvideo\.v1|ff\.(draw|score|video)\.(docs|d\.[A-Za-z0-9_-]+)|fftrash\.(ix|[A-Za-z0-9_-]+\.(m|\d+)))$/;
 var P=Storage.prototype, oGet=P.getItem, oSet=P.setItem, oDel=P.removeItem, oKey=P.key, oLen=Object.getOwnPropertyDescriptor(P,'length').get;
 var real=root.localStorage;
 function isLS(s){ return s===real; }
@@ -40,7 +40,7 @@ var T=function(s){ return root.FFT&&root.FFT.T?root.FFT.T(s):s; };
   function rotate(){ var o=fresh(); try{ oSet.call(real,'ffstore.owner',o); }catch(e){} OWN=o; return o; }
   /* another account (or a guest) is now using this browser: remove what the previous one left here (document caches, video/slide media, templates, versions) */
   try{ var cur=uid||'guest', prev=oGet.call(real,'ffstore.last');
-    if(prev&&prev!==cur){ var dead=[]; for(var wi=0;wi<oLen.call(real);wi++){ var wk=oKey.call(real,wi); if(wk&&/^(ffdocs|ffsheet|ffslides|ffblocks|ffpy|ffver|ffdraw|ffscore|ffvideo|fd|fc)[._]|^ff\.(draw|score|video)\./.test(wk)) dead.push(wk); }
+    if(prev&&prev!==cur){ var dead=[]; for(var wi=0;wi<oLen.call(real);wi++){ var wk=oKey.call(real,wi); if(wk&&/^(ffdocs|ffsheet|ffslides|ffblocks|ffpy|ffver|ffdraw|ffscore|ffvideo|fftrash|fd|fc)[._]|^ff\.(draw|score|video)\./.test(wk)) dead.push(wk); }
       dead.forEach(function(wk){ oDel.call(real,wk); });
       ['ffvideo-media','ffslides-media'].forEach(function(n){ try{ indexedDB.deleteDatabase(n); }catch(e){} }); }
     if(prev!==cur) oSet.call(real,'ffstore.last',cur); }catch(e){}
@@ -85,7 +85,7 @@ function flush(sync){
   fetch(url(k),v==null?{method:'DELETE'}:{method:'PUT',headers:{'content-type':'text/plain; charset=utf-8'},body:v}).then(function(rs){
     busy=false;
     if(rs.ok||rs.status===404){ if(queue[k]===snapv) delete queue[k]; failed=0; say(''); }
-    else if(rs.status===413||rs.status===507){ if(queue[k]===snapv) delete queue[k]; failed++; say(T(rs.status===507?'서버 저장 공간이 가득 차서 저장하지 못했어요':'문서가 너무 커서 저장하지 못했어요')); }
+    else if(rs.status===413||rs.status===507){ if(queue[k]===snapv) delete queue[k]; failed++; say(rs.status===507?full():T('문서가 너무 커서 저장하지 못했어요')); }
     else { failed++; if(failed>=3) say(T('서버에 저장하지 못했어요. 다시 시도하고 있어요')); }
     if(Object.keys(queue).length) schedule(rs.ok||rs.status===404?30:(failed<3?700:4000));
   },function(){ busy=false; failed++; if(failed>=3) say(T('서버에 연결할 수 없어요. 다시 시도하고 있어요')); schedule(failed<3?700:4000); });
@@ -96,8 +96,9 @@ P.setItem=function(k,v){
   if(isLS(this)&&ROUTE.test(String(k))){
     if(!up) throw new DOMException('server not reachable','QuotaExceededError');
     k=String(k); v=String(v); var old=sizes[k]||0;
-    if(v.length>MAXK||total()-old+v.length>MAXO) throw new DOMException('server storage full','QuotaExceededError');
-    cache[k]=v; sizes[k]=v.length; queue[k]=v; dirty=true; try{ oDel.call(real,k); }catch(e){} schedule(); return; }
+    if(v.length>MAXK) throw new DOMException('document too big','QuotaExceededError');
+    if(total()-old+v.length>MAXO){ say(full()); throw new DOMException('server storage full','QuotaExceededError'); }
+    cache[k]=v; sizes[k]=v.length; queue[k]=v; dirty=true; try{ oDel.call(real,k); }catch(e){} schedule(); warnSoon(); return; }
   return oSet.apply(this,arguments); };
 P.removeItem=function(k){
   if(isLS(this)&&routed(k)){ k=String(k); delete cache[k]; delete sizes[k]; queue[k]=null; dirty=true; try{ oDel.call(real,k); }catch(e){} schedule(); return; }
@@ -110,5 +111,27 @@ var oClear=P.clear; P.clear=function(){ if(isLS(this)){ Object.keys(sizes).forEa
 root.addEventListener('beforeunload',function(){ if(Object.keys(queue).length) flush(true); });
 root.addEventListener('pagehide',function(){ if(Object.keys(queue).length) flush(true); });
 document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden'&&Object.keys(queue).length){ if(timer){ clearTimeout(timer); timer=0; } flush(); } });
-root.FFSrv={up:up,down:!up,size:function(k){ return sizes[k]||0; },keys:function(){ return Object.keys(sizes); },total:total,max:MAXO,pending:function(){ return Object.keys(queue).length; },flush:function(){ return flush(true); },route:ROUTE};
+/* 3) 저장 공간 알림: once when the store passes 80% and once more at 95% of the limit (MAXO: 16 MB, or the x-cap the server sends for a bigger
+   account), so nobody meets the "full" bar without warning. Shown again only after usage went back under 75%. Remembered per store key in this browser. */
+function mb(n,whole){ if(!whole&&n<1e6) return Math.max(n>0?1:0,Math.round(n/1e3))+'KB'; var s=(n/1e6).toFixed(1); return (whole?s.replace(/\.0$/,''):s)+'MB'; }
+function full(){ return T('서버 저장 공간({0})이 가득 차서 저장하지 못했어요. 파일 창에서 안 쓰는 파일을 지우고 휴지통을 비워 주세요').replace('{0}',mb(MAXO,1)); }
+var warnT=0, note=null;
+function warnSoon(){ if(!warnT) warnT=setTimeout(function(){ warnT=0; warn(); },1500); }
+function warn(){
+  if(!up) return; var p=total()/MAXO, lv=p>=.95?95:p>=.8?80:0, w=null;
+  try{ w=JSON.parse(oGet.call(real,'ffstore.warn')||'null'); }catch(e){} if(!w||w.o!==OWN) w={o:OWN,l:0};
+  if(p<.75&&w.l){ w.l=0; try{ oSet.call(real,'ffstore.warn',JSON.stringify(w)); }catch(e){} return; }
+  if(lv<=w.l) return; w.l=lv; try{ oSet.call(real,'ffstore.warn',JSON.stringify(w)); }catch(e){}
+  show(lv===95?T('서버 저장 공간이 거의 다 찼어요 ({0} / {1}). 다 차면 더 저장되지 않으니 안 쓰는 파일을 지우고 휴지통을 비워 주세요'):T('서버 저장 공간을 {2}% 썼어요 ({0} / {1}). 안 쓰는 파일을 지우고 휴지통을 비우면 공간이 생겨요'),lv);
+  function show(msg,lv){ try{ msg=msg.replace('{0}',mb(total())).replace('{1}',mb(MAXO,1)).replace('{2}',Math.floor(p*100));
+    if(note) note.remove(); note=document.createElement('div'); note.setAttribute('role','status');
+    note.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483500;display:flex;align-items:center;gap:10px;max-width:min(560px,calc(100vw - 24px));padding:10px 10px 10px 16px;border-radius:14px;font:600 14px/1.4 sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.45);'+(lv===95?'background:#c0392b;color:#fff':'background:#ffc93c;color:#1c1405');
+    var tx=document.createElement('span'); tx.textContent=msg; note.appendChild(tx);
+    function b(t,f){ var k=document.createElement('button'); k.type='button'; k.textContent=t; k.style.cssText='flex:0 0 auto;border:0;border-radius:99px;padding:6px 12px;font:inherit;cursor:pointer;background:rgba(0,0,0,.18);color:inherit'; k.onclick=function(){ if(note){ note.remove(); note=null; } if(f) f(); }; note.appendChild(k); }
+    var fb=document.getElementById('fileBtn'); if(fb) b(T('파일 정리하기'),function(){ fb.click(); }); b('×'); 
+    document.body.appendChild(note); var me=note; setTimeout(function(){ if(note===me){ me.remove(); note=null; } },20000); }catch(e){} }
+}
+if(up){ var go=function(){ setTimeout(warn,1200); }; if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',go); else go(); }
+root.FFSrv={up:up,down:!up,size:function(k){ return sizes[k]||0; },keys:function(){ return Object.keys(sizes); },total:total,max:MAXO,mb:mb,
+  pending:function(k){ return k==null?Object.keys(queue).length:Object.prototype.hasOwnProperty.call(queue,k); },flush:function(){ return flush(true); },route:ROUTE};
 })(window);
