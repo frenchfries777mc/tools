@@ -4,6 +4,145 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v72",
+   "title": "서버 저장 공간 알림과 30일 휴지통",
+   "items": [
+    "파일 창 아래에 서버 저장 공간을 얼마나 썼는지 막대로 보여요 (예: 12.3MB / 16MB). 80%를 넘으면 노란색, 95%를 넘으면 빨간색이에요",
+    "저장 공간을 80% 넘게 쓰면 한 번, 95%를 넘으면 한 번 더 알려 줘요. 가득 차서 저장이 안 되면 무엇을 하면 되는지 같이 알려 줘요",
+    "파일 창에서 지운 파일은 휴지통에 30일 동안 있다가 저절로 사라져요. 파일 창의 휴지통에서 되살리거나 영구 삭제하거나 휴지통을 비울 수 있어요",
+    "휴지통에 있는 파일도 서버 저장 공간에 들어가요. 비우면 그만큼 공간이 생겨요. Fry Sheet의 최근 삭제한 문서(5개)도 이 휴지통으로 옮겼어요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Server storage alerts and a 30-day trash",
+     "items": [
+      "The File window shows how much server storage you use, with a bar (e.g. 12.3 MB / 16 MB). It turns amber past 80% and red past 95%",
+      "You get a notice once when storage passes 80% and once more past 95%. When it is full and a save fails, the message says what to do",
+      "Files deleted in the File window stay in the trash for 30 days, then disappear by themselves. From the trash in the File window you can restore them, delete them forever or empty the trash",
+      "Files in the trash still count toward server storage, so emptying it frees space. Fry Sheet's recently deleted documents (5) moved into this trash too"
+     ]
+    },
+    "es": {
+     "title": "Avisos de almacenamiento en el servidor y papelera de 30 días",
+     "items": [
+      "La ventana Archivo muestra con una barra cuánto almacenamiento del servidor usas (p. ej., 12,3 MB / 16 MB). Se pone ámbar al pasar del 80% y roja al pasar del 95%",
+      "Recibes un aviso al pasar del 80% y otro al pasar del 95%. Si se llena y no se puede guardar, el mensaje dice qué hacer",
+      "Los archivos borrados en la ventana Archivo se quedan en la papelera 30 días y luego desaparecen solos. Desde la papelera puedes restaurarlos, borrarlos para siempre o vaciarla",
+      "Los archivos de la papelera siguen contando en el almacenamiento del servidor; al vaciarla se libera espacio. Los documentos eliminados recientemente de Fry Sheet (5) también pasaron a esta papelera"
+     ]
+    },
+    "fr": {
+     "title": "Alertes de stockage sur le serveur et corbeille de 30 jours",
+     "items": [
+      "La fenêtre Fichier affiche avec une barre l’espace serveur utilisé (ex. 12,3 Mo / 16 Mo). Elle passe à l’orange au-delà de 80 % et au rouge au-delà de 95 %",
+      "Un avis apparaît une fois au-delà de 80 % et une autre au-delà de 95 %. Quand l’espace est plein et qu’un enregistrement échoue, le message indique quoi faire",
+      "Les fichiers supprimés dans la fenêtre Fichier restent 30 jours dans la corbeille, puis disparaissent d’eux-mêmes. Depuis la corbeille, on peut les restaurer, les supprimer définitivement ou la vider",
+      "Les fichiers de la corbeille comptent toujours dans l’espace serveur : la vider libère de la place. Les documents supprimés récemment de Fry Sheet (5) ont aussi rejoint cette corbeille"
+     ]
+    },
+    "de": {
+     "title": "Hinweise zum Serverspeicher und 30-Tage-Papierkorb",
+     "items": [
+      "Das Datei-Fenster zeigt mit einem Balken, wie viel Serverspeicher belegt ist (z. B. 12,3 MB / 16 MB). Über 80 % wird er gelb, über 95 % rot",
+      "Ein Hinweis erscheint einmal über 80 % und noch einmal über 95 %. Ist der Speicher voll und das Speichern scheitert, sagt die Meldung, was zu tun ist",
+      "Im Datei-Fenster gelöschte Dateien bleiben 30 Tage im Papierkorb und verschwinden dann von selbst. Im Papierkorb kannst du sie wiederherstellen, endgültig löschen oder ihn leeren",
+      "Dateien im Papierkorb zählen weiter zum Serverspeicher, Leeren schafft Platz. Die zuletzt gelöschten Dokumente von Fry Sheet (5) sind ebenfalls in diesen Papierkorb gewandert"
+     ]
+    },
+    "ja": {
+     "title": "サーバー保存容量のお知らせと30日間のゴミ箱",
+     "items": [
+      "ファイル窓の下に、サーバーの保存容量をどれだけ使ったかをバーで表示します（例：12.3MB / 16MB）。80%を超えると黄色、95%を超えると赤になります",
+      "保存容量が80%を超えたときに1回、95%を超えたときにもう1回お知らせします。いっぱいで保存できないときは、どうすればいいかも表示します",
+      "ファイル窓で削除したファイルはゴミ箱に30日間残り、その後自動で消えます。ファイル窓のゴミ箱から元に戻す・完全に削除する・ゴミ箱を空にすることができます",
+      "ゴミ箱のファイルもサーバーの保存容量に含まれ、空にするとその分の空きができます。Fry Sheet の「最近削除した文書（5件）」もこのゴミ箱に移しました"
+     ]
+    },
+    "zh": {
+     "title": "服务器存储提醒和 30 天回收站",
+     "items": [
+      "文件窗口底部用条形图显示已使用的服务器存储空间（例如 12.3MB / 16MB）。超过 80% 变黄，超过 95% 变红",
+      "存储超过 80% 时提醒一次，超过 95% 时再提醒一次。空间已满无法保存时，会告诉你该怎么做",
+      "在文件窗口删除的文件会在回收站保留 30 天，之后自动消失。可以在文件窗口的回收站中恢复、永久删除或清空回收站",
+      "回收站里的文件也计入服务器存储空间，清空后即可腾出空间。Fry Sheet 的最近删除文档（5 个）也移到了这个回收站"
+     ]
+    },
+    "pt": {
+     "title": "Avisos de armazenamento no servidor e lixeira de 30 dias",
+     "items": [
+      "A janela Arquivo mostra com uma barra quanto do armazenamento no servidor você usa (ex.: 12,3 MB / 16 MB). Fica âmbar acima de 80% e vermelha acima de 95%",
+      "Você recebe um aviso ao passar de 80% e outro ao passar de 95%. Quando enche e um salvamento falha, a mensagem diz o que fazer",
+      "Os arquivos apagados na janela Arquivo ficam na lixeira por 30 dias e depois somem sozinhos. Na lixeira você pode restaurá-los, apagá-los de vez ou esvaziá-la",
+      "Os arquivos da lixeira continuam contando no armazenamento do servidor; esvaziá-la libera espaço. Os documentos excluídos recentemente do Fry Sheet (5) também foram para esta lixeira"
+     ]
+    },
+    "ru": {
+     "title": "Предупреждения о месте на сервере и корзина на 30 дней",
+     "items": [
+      "Окно «Файл» показывает полосой, сколько места на сервере занято (например, 12,3 МБ / 16 МБ). После 80% она становится жёлтой, после 95% — красной",
+      "Предупреждение появляется один раз после 80% и ещё раз после 95%. Если место закончилось и сохранить не удалось, сообщение подскажет, что делать",
+      "Файлы, удалённые в окне «Файл», 30 дней лежат в корзине, потом исчезают сами. Из корзины их можно восстановить, удалить навсегда или очистить корзину",
+      "Файлы в корзине тоже занимают место на сервере, поэтому её очистка освобождает место. Недавно удалённые документы Fry Sheet (5) тоже перенесены в эту корзину"
+     ]
+    },
+    "tr": {
+     "title": "Sunucu depolama uyarıları ve 30 günlük çöp kutusu",
+     "items": [
+      "Dosya penceresi, sunucu depolama alanının ne kadarını kullandığınızı bir çubukla gösterir (ör. 12,3 MB / 16 MB). %80'i geçince sarı, %95'i geçince kırmızı olur",
+      "Depolama %80'i geçince bir kez, %95'i geçince bir kez daha uyarı gelir. Alan dolup kayıt başarısız olursa mesaj ne yapılacağını söyler",
+      "Dosya penceresinde silinen dosyalar 30 gün çöp kutusunda kalır, sonra kendiliğinden kaybolur. Çöp kutusundan geri yükleyebilir, kalıcı olarak silebilir ya da çöp kutusunu boşaltabilirsiniz",
+      "Çöp kutusundaki dosyalar da sunucu alanına sayılır; boşaltınca yer açılır. Fry Sheet'in son silinen belgeleri (5) de bu çöp kutusuna taşındı"
+     ]
+    },
+    "nw": {
+     "title": "Server storage alerts and a 30-day trash",
+     "items": [
+      "The File window shows how much server storage you use, with a bar (e.g. 12.3 MB / 16 MB). It turns amber past 80% and red past 95%",
+      "You get a notice once when storage passes 80% and once more past 95%. When it is full and a save fails, the message says what to do",
+      "Files deleted in the File window stay in the trash for 30 days, then disappear by themselves. From the trash in the File window you can restore them, delete them forever or empty the trash",
+      "Files in the trash still count toward server storage, so emptying it frees space. Fry Sheet's recently deleted documents (5) moved into this trash too"
+     ]
+    },
+    "gk": {
+     "title": "서버 저장 공간 알림과 30일 휴지통",
+     "items": [
+      "파일 창 아래에 서버 저장 공간을 얼마나 썼는지 막대로 보여요 (예: 12.3MB / 16MB). 80%를 넘으면 노란색, 95%를 넘으면 빨간색이에요",
+      "저장 공간을 80% 넘게 쓰면 한 번, 95%를 넘으면 한 번 더 알려 줘요. 가득 차서 저장이 안 되면 무엇을 하면 되는지 같이 알려 줘요",
+      "파일 창에서 지운 파일은 휴지통에 30일 동안 있다가 저절로 사라져요. 파일 창의 휴지통에서 되살리거나 영구 삭제하거나 휴지통을 비울 수 있어요",
+      "휴지통에 있는 파일도 서버 저장 공간에 들어가요. 비우면 그만큼 공간이 생겨요. Fry Sheet의 최근 삭제한 문서(5개)도 이 휴지통으로 옮겼어요"
+     ]
+    },
+    "it": {
+     "title": "Avvisi sullo spazio sul server e cestino di 30 giorni",
+     "items": [
+      "La finestra File mostra con una barra quanto spazio sul server usi (es. 12,3 MB / 16 MB). Diventa ambra oltre l’80% e rossa oltre il 95%",
+      "Ricevi un avviso una volta oltre l’80% e un’altra oltre il 95%. Quando è pieno e un salvataggio non riesce, il messaggio dice cosa fare",
+      "I file eliminati nella finestra File restano nel cestino 30 giorni, poi spariscono da soli. Dal cestino puoi ripristinarli, eliminarli per sempre o svuotarlo",
+      "I file nel cestino contano ancora nello spazio sul server: svuotarlo libera spazio. Anche i documenti eliminati di recente di Fry Sheet (5) sono passati in questo cestino"
+     ]
+    },
+    "pl": {
+     "title": "Powiadomienia o miejscu na serwerze i kosz na 30 dni",
+     "items": [
+      "Okno Plik pokazuje paskiem, ile miejsca na serwerze zajmujesz (np. 12,3 MB / 16 MB). Powyżej 80% robi się żółty, powyżej 95% czerwony",
+      "Powiadomienie pojawia się raz po przekroczeniu 80% i jeszcze raz po 95%. Gdy miejsce się skończy i zapis się nie uda, komunikat mówi, co zrobić",
+      "Pliki usunięte w oknie Plik zostają w koszu przez 30 dni, potem znikają same. Z kosza możesz je przywrócić, usunąć na zawsze albo opróżnić kosz",
+      "Pliki w koszu nadal liczą się do miejsca na serwerze, więc opróżnienie go zwalnia miejsce. Ostatnio usunięte dokumenty Fry Sheet (5) też trafiły do tego kosza"
+     ]
+    },
+    "ar": {
+     "title": "تنبيهات مساحة الخادم وسلة محذوفات لمدة 30 يومًا",
+     "items": [
+      "تعرض نافذة الملف بشريط مقدار ما استخدمته من مساحة الخادم (مثل 12.3 ميغابايت / 16 ميغابايت). يصبح كهرمانيًا بعد 80% وأحمر بعد 95%",
+      "يظهر تنبيه مرة عند تجاوز 80% ومرة أخرى عند تجاوز 95%. وعندما تمتلئ المساحة ويفشل الحفظ، توضّح الرسالة ما يجب فعله",
+      "تبقى الملفات المحذوفة من نافذة الملف في السلة 30 يومًا ثم تختفي تلقائيًا. يمكنك من السلة استعادتها أو حذفها نهائيًا أو إفراغ السلة",
+      "ملفات السلة ما زالت تُحسب من مساحة الخادم، لذا يحرّر إفراغها مساحة. ونُقلت أيضًا المستندات المحذوفة مؤخرًا في Fry Sheet (5) إلى هذه السلة"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v71",
    "title": "단축키 도움말과 보기 설정을 모든 도구에서 같이",
    "items": [

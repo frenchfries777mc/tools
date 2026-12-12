@@ -211,9 +211,7 @@ function drawMgr(){ var ul=$('fileList'); ul.innerHTML='';
       function done(){ var v=inp.value.trim(); if(v){ f.name=v; if(f===file) $('fileName').value=v; writeIdx(); } drawMgr(); }
       inp.onkeydown=function(e){ if(e.key==='Enter') done(); if(e.key==='Escape'){ e.stopPropagation(); drawMgr(); } }; inp.onblur=done; };
     var del=document.createElement('button'); del.className='ib'; del.title=T('지우기'); del.setAttribute('aria-label',T('지우기')); del.textContent='🗑️';
-    del.onclick=function(){ if(f===file&&window.FFCo&&FFCo.active()){ toast('같이 고치는 동안에는 이 파일을 지울 수 없어요'); return; } var src=readFile(f.id), pos=idx.files.indexOf(f); idx.files.splice(pos,1); try{ localStorage.removeItem(FILE+f.id); }catch(e){}
-      if(f===file){ file=null; if(idx.files.length) openFile(idx.files[0]); else newFile(); } writeIdx(); drawMgr();
-      if(window.FFUndo) FFUndo.show(F('"{0}" 파일을 지웠어요',f.name),function(){ try{ localStorage.setItem(FILE+f.id,src||''); }catch(e){} idx.files.splice(Math.min(pos,idx.files.length),0,f); writeIdx(); openFile(f); drawMgr(); }); };
+    del.onclick=function(){ if(delFile(f)) drawMgr(); };
     li.appendChild(nm); li.appendChild(rn); li.appendChild(del); ul.appendChild(li); }); }
 $('newBtn').onclick=function(){ var L=LG(); newFile(T('새 파일'),curLang==='python'?'':(L.starter||''),'',curLang); closeDlg('mgrDlg'); code.focus(); };
 $('verBtn').onclick=function(){ if(!window.FFVer||!file) return; saveNow(); FFVer.open({key:'python.'+file.id,title:'버전 기록',get:snap,toast:toast,
@@ -233,14 +231,21 @@ function buildEx(){ var m=$('exMenu'); m.innerHTML=''; var h=document.createElem
     m.appendChild(b); }); }
 $('exBtn').onclick=function(){ popMenu($('exMenu'),this); };
 function fm(k){ document.querySelector('#fileMenu [data-f="'+k+'"]').click(); }
+/* 지우기: the file goes to the 휴지통 of the 파일 window (../ffile.js FFTrash) for 30 days; 되돌리기 and 되살리기 both take it out of there */
+function delFile(f){ if(f===file&&window.FFCo&&FFCo.active()){ toast('같이 고치는 동안에는 이 파일을 지울 수 없어요'); return false; } if(f===file) saveNow();
+  var tid=window.FFTrash?FFTrash.move('code',f.name,[FILE+f.id],f):'-'; if(!tid){ toast('휴지통에 넣지 못해서 지우지 않았어요. 서버 연결을 확인하거나, 저장 공간이 꽉 찼다면 휴지통부터 비워 주세요'); return false; }
+  if(!window.FFTrash) try{ localStorage.removeItem(FILE+f.id); }catch(e){}
+  idx.files.splice(idx.files.indexOf(f),1);
+  if(f===file){ file=null; if(idx.files.length) openFile(idx.files[0]); else newFile(); } writeIdx();
+  if(window.FFUndo&&window.FFTrash) FFUndo.show(F('"{0}" 파일을 지웠어요',f.name),function(){ var back=null; if(FFTrash.restore(tid,function(m){ back=unDel(m); return !!back; })){ openFile(back); if($('mgrDlg').classList.contains('open')) drawMgr(); } else toast('되살리지 못했어요. 서버 연결과 남은 저장 공간을 확인해 주세요'); });
+  return true; }
+function unDel(m){ if(!m||!m.id) return false; var f=idx.files.filter(function(x){ return x.id===m.id; })[0], add=!f; if(add){ f=m; f.t=Date.now(); idx.files.push(f); } try{ localStorage.setItem(LS,JSON.stringify(idx)); }catch(e){ if(add) idx.files.splice(idx.files.indexOf(f),1); return false; } return f; }
 $('fileBtn').onclick=function(){ saveNow(); FFFile.open({
   items:function(){ return idx.files.slice().sort(function(a,b){ return (b.t||0)-(a.t||0); }).map(function(f){ return {id:f.id,name:f.name,sub:ago(f.t||Date.now()),current:f===file}; }); },
   onOpen:function(id,cur){ var f=idx.files.filter(function(x){ return x.id===id; })[0]; if(f&&!cur) openFile(f); },
   onNew:function(){ var L=LG(); newFile(T('새 파일'),curLang==='python'?'':(L.starter||''),'',curLang); code.focus(); },
   onRename:function(id,v){ var f=idx.files.filter(function(x){ return x.id===id; })[0]; if(!f) return; f.name=v; if(f===file) $('fileName').value=v; writeIdx(); },
-  onDel:function(id){ var f=idx.files.filter(function(x){ return x.id===id; })[0]; if(!f) return; if(f===file&&window.FFCo&&FFCo.active()){ toast('같이 고치는 동안에는 이 파일을 지울 수 없어요'); return; } var src=readFile(f.id), pos=idx.files.indexOf(f); idx.files.splice(pos,1); try{ localStorage.removeItem(FILE+f.id); }catch(e){}
-    if(f===file){ file=null; if(idx.files.length) openFile(idx.files[0]); else newFile(); } writeIdx();
-    if(window.FFUndo) FFUndo.show(F('"{0}" 파일을 지웠어요',f.name),function(){ try{ localStorage.setItem(FILE+f.id,src||''); }catch(e){} idx.files.splice(Math.min(pos,idx.files.length),0,f); writeIdx(); openFile(f); }); },
+  onDel:function(id){ var f=idx.files.filter(function(x){ return x.id===id; })[0]; if(f) delFile(f); }, trash:{tool:'code',restore:unDel},
   actions:[{label:'파일 열기',sub:'내 컴퓨터의 코드 파일',run:function(){ fm('open'); }},{label:'파일로 받기',sub:'지금 코드를 파일로 저장해요',run:function(){ fm('save'); }},{label:'AI 설정',run:function(){ fm('ai'); }}],
   foot:[{label:'📊 현재 사용량 보기',run:function(){ fm('usage'); }}] }); };
 Array.prototype.forEach.call(document.querySelectorAll('[data-f]'),function(b){ b.onclick=function(){ closeMenus(); var k=b.dataset.f;
