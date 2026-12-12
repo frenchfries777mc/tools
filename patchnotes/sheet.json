@@ -3,6 +3,100 @@
  "name": "Fry Sheet",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v53",
+   "title": "표를 Fry Docs로 보내기",
+   "items": [
+    "파일 창의 '선택한 표를 Fry Docs로 보내기'를 누르면 고른 칸(한 칸만 골랐으면 채워진 전체)이 Fry Docs의 표로 들어가요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Send a table to Fry Docs",
+     "items": [
+      "'Send the selected table to Fry Docs' in the File window puts the selected cells (or everything filled, if one cell is selected) into Fry Docs as a table"
+     ]
+    },
+    "es": {
+     "title": "Enviar una tabla a Fry Docs",
+     "items": [
+      "«Enviar la tabla seleccionada a Fry Docs» en la ventana de archivos pasa las celdas elegidas (o todo lo relleno, si hay una sola celda) a Fry Docs como tabla"
+     ]
+    },
+    "fr": {
+     "title": "Envoyer un tableau vers Fry Docs",
+     "items": [
+      "« Envoyer le tableau sélectionné vers Fry Docs » dans la fenêtre Fichier place les cellules choisies (ou tout le contenu si une seule cellule est choisie) dans Fry Docs sous forme de tableau"
+     ]
+    },
+    "de": {
+     "title": "Tabelle an Fry Docs senden",
+     "items": [
+      "„Ausgewählte Tabelle an Fry Docs senden“ im Dateifenster übernimmt die gewählten Zellen (bei nur einer Zelle alles Ausgefüllte) als Tabelle in Fry Docs"
+     ]
+    },
+    "ja": {
+     "title": "表をFry Docsへ送る",
+     "items": [
+      "ファイル窓の「選択した表をFry Docsに送る」で、選んだセル（1つだけ選んだ場合は入力済みの全体）がFry Docsの表として入ります"
+     ]
+    },
+    "zh": {
+     "title": "将表格发送到 Fry Docs",
+     "items": [
+      "在文件窗口点“将所选表格发送到 Fry Docs”，所选单元格（只选了一格时为全部已填内容）会作为表格放入 Fry Docs"
+     ]
+    },
+    "pt": {
+     "title": "Enviar uma tabela para o Fry Docs",
+     "items": [
+      "«Enviar a tabela selecionada para o Fry Docs» na janela de arquivos coloca as células escolhidas (ou tudo o que está preenchido, se for só uma célula) no Fry Docs como tabela"
+     ]
+    },
+    "ru": {
+     "title": "Отправка таблицы в Fry Docs",
+     "items": [
+      "Пункт «Отправить выбранную таблицу в Fry Docs» в окне файлов вставляет выбранные ячейки (или всё заполненное, если выбрана одна ячейка) в Fry Docs в виде таблицы"
+     ]
+    },
+    "tr": {
+     "title": "Tabloyu Fry Docs'a gönder",
+     "items": [
+      "Dosya penceresindeki «Seçili tabloyu Fry Docs'a gönder» seçili hücreleri (tek hücre seçiliyse dolu olan her şeyi) Fry Docs'a tablo olarak koyar"
+     ]
+    },
+    "nw": {
+     "title": "Send a table to Fry Docs",
+     "items": [
+      "'Send the selected table to Fry Docs' in the File window puts the selected cells (or everything filled, if one cell is selected) into Fry Docs as a table"
+     ]
+    },
+    "gk": {
+     "title": "표를 Fry Docs로 보내기",
+     "items": [
+      "파일 창의 '선택한 표를 Fry Docs로 보내기'를 누르면 고른 칸(한 칸만 골랐으면 채워진 전체)이 Fry Docs의 표로 들어가요"
+     ]
+    },
+    "it": {
+     "title": "Inviare una tabella a Fry Docs",
+     "items": [
+      "«Invia la tabella selezionata a Fry Docs» nella finestra dei file inserisce le celle scelte (o tutto il contenuto, se è scelta una sola cella) in Fry Docs come tabella"
+     ]
+    },
+    "pl": {
+     "title": "Wysyłanie tabeli do Fry Docs",
+     "items": [
+      "„Wyślij zaznaczoną tabelę do Fry Docs” w oknie plików wstawia zaznaczone komórki (lub całą wypełnioną zawartość, gdy zaznaczono jedną komórkę) do Fry Docs jako tabelę"
+     ]
+    },
+    "ar": {
+     "title": "إرسال جدول إلى Fry Docs",
+     "items": [
+      "عند اختيار «إرسال الجدول المحدد إلى Fry Docs» في نافذة الملفات تُدرج الخلايا المحددة (أو كل المحتوى المملوء إذا حُددت خلية واحدة) في Fry Docs كجدول"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v52",
    "title": "빈 화면 시작 안내",

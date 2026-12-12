@@ -3,6 +3,100 @@
  "name": "Fry Draw",
  "notes": [
   {
+   "date": "2026-12-12",
+   "build": "v31",
+   "title": "그림을 Fry Slides · Fry Docs로 보내기",
+   "items": [
+    "파일 창에서 지금 그림 전체를 그림 한 장으로 만들어 Fry Slides의 새 그림 슬라이드나 Fry Docs 문서 끝으로 보내요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Send a drawing to Fry Slides or Fry Docs",
+     "items": [
+      "In the File window, turn the whole drawing into one picture and send it to a new picture slide in Fry Slides or to the end of a Fry Docs document"
+     ]
+    },
+    "es": {
+     "title": "Enviar un dibujo a Fry Slides o Fry Docs",
+     "items": [
+      "En la ventana de archivos, convierte todo el dibujo en una imagen y envíala a una diapositiva nueva de Fry Slides o al final de un documento de Fry Docs"
+     ]
+    },
+    "fr": {
+     "title": "Envoyer un dessin vers Fry Slides ou Fry Docs",
+     "items": [
+      "Dans la fenêtre Fichier, transformez tout le dessin en une image et envoyez-la vers une nouvelle diapositive de Fry Slides ou à la fin d'un document Fry Docs"
+     ]
+    },
+    "de": {
+     "title": "Zeichnung an Fry Slides oder Fry Docs senden",
+     "items": [
+      "Im Dateifenster wird die ganze Zeichnung zu einem Bild und an eine neue Bildfolie in Fry Slides oder ans Ende eines Fry-Docs-Dokuments gesendet"
+     ]
+    },
+    "ja": {
+     "title": "絵をFry SlidesやFry Docsへ送る",
+     "items": [
+      "ファイル窓から、今の絵全体を1枚の画像にして、Fry Slidesの新しい画像スライドやFry Docs文書の最後へ送れます"
+     ]
+    },
+    "zh": {
+     "title": "将图画发送到 Fry Slides 或 Fry Docs",
+     "items": [
+      "在文件窗口中可把当前整幅图画变成一张图片，发送到 Fry Slides 的新图片幻灯片或 Fry Docs 文档末尾"
+     ]
+    },
+    "pt": {
+     "title": "Enviar um desenho para o Fry Slides ou o Fry Docs",
+     "items": [
+      "Na janela de arquivos, transforme o desenho inteiro em uma imagem e envie-a para um novo slide de imagem no Fry Slides ou para o final de um documento do Fry Docs"
+     ]
+    },
+    "ru": {
+     "title": "Отправка рисунка в Fry Slides или Fry Docs",
+     "items": [
+      "В окне файлов весь рисунок превращается в одну картинку и отправляется на новый слайд с картинкой в Fry Slides или в конец документа Fry Docs"
+     ]
+    },
+    "tr": {
+     "title": "Çizimi Fry Slides veya Fry Docs'a gönder",
+     "items": [
+      "Dosya penceresinde çizimin tamamı tek bir resme dönüştürülüp Fry Slides'ta yeni bir resim slaytına veya Fry Docs belgesinin sonuna gönderilir"
+     ]
+    },
+    "nw": {
+     "title": "Send a drawing to Fry Slides or Fry Docs",
+     "items": [
+      "In the File window, turn the whole drawing into one picture and send it to a new picture slide in Fry Slides or to the end of a Fry Docs document"
+     ]
+    },
+    "gk": {
+     "title": "그림을 Fry Slides · Fry Docs로 보내기",
+     "items": [
+      "파일 창에서 지금 그림 전체를 그림 한 장으로 만들어 Fry Slides의 새 그림 슬라이드나 Fry Docs 문서 끝으로 보내요"
+     ]
+    },
+    "it": {
+     "title": "Inviare un disegno a Fry Slides o Fry Docs",
+     "items": [
+      "Dalla finestra dei file, trasforma l'intero disegno in un'immagine e inviala a una nuova diapositiva immagine di Fry Slides o alla fine di un documento Fry Docs"
+     ]
+    },
+    "pl": {
+     "title": "Wysyłanie rysunku do Fry Slides lub Fry Docs",
+     "items": [
+      "W oknie plików cały rysunek zamienia się w jeden obraz i trafia na nowy slajd z obrazem w Fry Slides albo na koniec dokumentu Fry Docs"
+     ]
+    },
+    "ar": {
+     "title": "إرسال رسم إلى Fry Slides أو Fry Docs",
+     "items": [
+      "من نافذة الملفات يتحول الرسم كاملًا إلى صورة واحدة تُرسل إلى شريحة صورة جديدة في Fry Slides أو إلى نهاية مستند في Fry Docs"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "build": "v30",
    "title": "빈 화면 시작 안내",

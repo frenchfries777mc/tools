@@ -1,0 +1,31 @@
+name: tools-smoke
+
+# Opens every Tools page on a phone and a desktop size and runs the small unit tests,
+# so a change that breaks another tool shows up on the pull request.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests
+        run: |
+          for t in trash.test.js usage.test.js versions.test.js sheet/engine.test.js sheet/explain.test.js sheet/diary.test.js; do node "$t"; done
+      - name: Install Playwright
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1 >/dev/null
+          npx playwright install --with-deps chromium
+      - name: Page smoke test
+        run: |
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          NODE_PATH=/tmp/pw/node_modules node tests/smoke.js http://localhost:8765

@@ -4,6 +4,115 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v73",
+   "title": "내 파일을 한 곳에서 보고, 도구 사이로 보내요",
+   "items": [
+    "Tools 첫 화면의 '내 파일 모아 보기'와 파일 창의 '모든 도구 파일'에서 모든 도구의 파일을 한 곳에서 찾아요. 이름으로 검색하고, 파일을 누르면 그 도구에서 바로 열려요",
+    "Fry Sheet의 표를 Fry Docs로, Fry Draw의 그림을 Fry Slides나 Fry Docs로 바로 보낼 수 있어요. 파일 창의 '보내기' 항목을 눌러요"
+   ],
+   "tr": {
+    "en": {
+     "title": "See all your files in one place, and send things between tools",
+     "items": [
+      "From 'See all my files' on the Tools home page or 'All my files' in a File window, find the files of every tool in one place. Search by name, and tap a file to open it in its tool",
+      "Send a Fry Sheet table to Fry Docs, or a Fry Draw drawing to Fry Slides or Fry Docs. Use the send items in the File window"
+     ]
+    },
+    "es": {
+     "title": "Ve todos tus archivos en un solo lugar y envía contenido entre herramientas",
+     "items": [
+      "Desde «Ver todos mis archivos» en la portada de Tools o «Todos mis archivos» en la ventana de archivos, encuentra los archivos de todas las herramientas en un solo lugar. Busca por nombre y toca un archivo para abrirlo en su herramienta",
+      "Envía una tabla de Fry Sheet a Fry Docs, o un dibujo de Fry Draw a Fry Slides o Fry Docs. Usa las opciones de envío de la ventana de archivos"
+     ]
+    },
+    "fr": {
+     "title": "Tous vos fichiers au même endroit, et envoi de contenu entre outils",
+     "items": [
+      "Depuis « Voir tous mes fichiers » sur la page d'accueil de Tools ou « Tous mes fichiers » dans la fenêtre Fichier, retrouvez les fichiers de tous les outils au même endroit. Cherchez par nom et touchez un fichier pour l'ouvrir dans son outil",
+      "Envoyez un tableau de Fry Sheet vers Fry Docs, ou un dessin de Fry Draw vers Fry Slides ou Fry Docs. Utilisez les entrées d'envoi de la fenêtre Fichier"
+     ]
+    },
+    "de": {
+     "title": "Alle Dateien an einem Ort sehen und Inhalte zwischen Werkzeugen senden",
+     "items": [
+      "Über „Alle meine Dateien ansehen“ auf der Tools-Startseite oder „Alle meine Dateien“ im Dateifenster findest du die Dateien aller Werkzeuge an einem Ort. Suche nach dem Namen und tippe auf eine Datei, um sie im zugehörigen Werkzeug zu öffnen",
+      "Sende eine Fry-Sheet-Tabelle an Fry Docs oder eine Fry-Draw-Zeichnung an Fry Slides oder Fry Docs. Nutze dafür die Senden-Einträge im Dateifenster"
+     ]
+    },
+    "ja": {
+     "title": "すべてのファイルを一か所で見て、ツール間で送れるように",
+     "items": [
+      "Toolsのトップページの「すべてのファイルを見る」や、ファイル窓の「すべてのファイル」から、全ツールのファイルを一か所で探せます。名前で検索でき、ファイルをタップするとそのツールで開きます",
+      "Fry Sheetの表をFry Docsへ、Fry Drawの絵をFry SlidesやFry Docsへ送れます。ファイル窓の「送る」項目を使います"
+     ]
+    },
+    "zh": {
+     "title": "在一处查看所有文件，并在工具之间发送内容",
+     "items": [
+      "在 Tools 首页的“查看我的所有文件”或文件窗口的“所有文件”中，可以在一处找到所有工具的文件。支持按名称搜索，点按文件即可在对应工具中打开",
+      "可以把 Fry Sheet 的表格发送到 Fry Docs，把 Fry Draw 的图画发送到 Fry Slides 或 Fry Docs。使用文件窗口中的“发送”项即可"
+     ]
+    },
+    "pt": {
+     "title": "Veja todos os arquivos em um só lugar e envie conteúdo entre ferramentas",
+     "items": [
+      "Em «Ver todos os meus arquivos» na página inicial do Tools ou «Todos os meus arquivos» na janela de arquivos, encontre os arquivos de todas as ferramentas em um só lugar. Pesquise pelo nome e toque em um arquivo para abri-lo na ferramenta dele",
+      "Envie uma tabela do Fry Sheet para o Fry Docs, ou um desenho do Fry Draw para o Fry Slides ou o Fry Docs. Use os itens de envio na janela de arquivos"
+     ]
+    },
+    "ru": {
+     "title": "Все файлы в одном месте и отправка содержимого между инструментами",
+     "items": [
+      "В «Все мои файлы» на главной странице Tools или в окне файлов можно найти файлы всех инструментов в одном месте. Ищите по имени и нажимайте на файл, чтобы открыть его в нужном инструменте",
+      "Отправляйте таблицу из Fry Sheet в Fry Docs, а рисунок из Fry Draw — в Fry Slides или Fry Docs. Пункты отправки находятся в окне файлов"
+     ]
+    },
+    "tr": {
+     "title": "Tüm dosyaları tek yerde gör ve araçlar arasında içerik gönder",
+     "items": [
+      "Tools ana sayfasındaki «Tüm dosyalarımı gör» veya dosya penceresindeki «Tüm dosyalarım» ile tüm araçların dosyalarını tek yerde bul. Ada göre ara ve bir dosyaya dokunarak kendi aracında aç",
+      "Fry Sheet tablosunu Fry Docs'a, Fry Draw çizimini Fry Slides veya Fry Docs'a gönderebilirsin. Dosya penceresindeki gönderme öğelerini kullan"
+     ]
+    },
+    "nw": {
+     "title": "See all your files in one place, and send things between tools",
+     "items": [
+      "From 'See all my files' on the Tools home page or 'All my files' in a File window, find the files of every tool in one place. Search by name, and tap a file to open it in its tool",
+      "Send a Fry Sheet table to Fry Docs, or a Fry Draw drawing to Fry Slides or Fry Docs. Use the send items in the File window"
+     ]
+    },
+    "gk": {
+     "title": "내 파일을 한 곳에서 보고, 도구 사이로 보내요",
+     "items": [
+      "Tools 첫 화면의 '내 파일 모아 보기'와 파일 창의 '모든 도구 파일'에서 모든 도구의 파일을 한 곳에서 찾아요. 이름으로 검색하고, 파일을 누르면 그 도구에서 바로 열려요",
+      "Fry Sheet의 표를 Fry Docs로, Fry Draw의 그림을 Fry Slides나 Fry Docs로 바로 보낼 수 있어요. 파일 창의 '보내기' 항목을 눌러요"
+     ]
+    },
+    "it": {
+     "title": "Tutti i file in un posto solo e invio di contenuti tra gli strumenti",
+     "items": [
+      "Da «Vedi tutti i miei file» nella home di Tools o «Tutti i miei file» nella finestra dei file trovi i file di tutti gli strumenti in un posto solo. Cerca per nome e tocca un file per aprirlo nel suo strumento",
+      "Invia una tabella di Fry Sheet a Fry Docs, o un disegno di Fry Draw a Fry Slides o Fry Docs. Usa le voci di invio nella finestra dei file"
+     ]
+    },
+    "pl": {
+     "title": "Wszystkie pliki w jednym miejscu i wysyłanie treści między narzędziami",
+     "items": [
+      "W „Zobacz wszystkie moje pliki” na stronie głównej Tools lub „Wszystkie moje pliki” w oknie plików znajdziesz pliki wszystkich narzędzi w jednym miejscu. Szukaj po nazwie i dotknij pliku, aby otworzyć go w jego narzędziu",
+      "Wyślij tabelę z Fry Sheet do Fry Docs albo rysunek z Fry Draw do Fry Slides lub Fry Docs. Skorzystaj z pozycji wysyłania w oknie plików"
+     ]
+    },
+    "ar": {
+     "title": "كل ملفاتك في مكان واحد وإرسال المحتوى بين الأدوات",
+     "items": [
+      "من «عرض كل ملفاتي» في الصفحة الرئيسية لـ Tools أو «كل ملفاتي» في نافذة الملفات، ابحث عن ملفات كل الأدوات في مكان واحد. ابحث بالاسم والمس ملفًا لفتحه في أداته",
+      "أرسل جدولًا من Fry Sheet إلى Fry Docs، أو رسمًا من Fry Draw إلى Fry Slides أو Fry Docs. استخدم عناصر الإرسال في نافذة الملفات"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v72",
    "title": "서버 저장 공간 알림과 30일 휴지통",
    "items": [

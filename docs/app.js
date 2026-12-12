@@ -402,6 +402,14 @@ $('tOk').onclick=function(){ var r=Math.max(1,Math.min(40,parseInt($('tRows').va
   for(var i=0;i<r;i++){ h+='<tr>'; for(var j=0;j<c;j++) h+=(i===0&&$('tHead').checked?'<th><br></th>':'<td><br></td>'); h+='</tr>'; }
   closeDlg('tblDlg'); var box=document.createElement('div'); box.innerHTML=h+'</tbody></table>'; var tb=box.firstChild; putBlock(tb);
   var r=document.createRange(); r.selectNodeContents(tb.rows[0].cells[0]); r.collapse(true); var s=getSelection(); s.removeAllRanges(); s.addRange(r); sync(); };
+/* 도구 사이 보내기 (../ffile.js FFFile.send): a table from Fry Sheet or a drawing from Fry Draw arrives at the end of the document */
+function caretEnd(){ page.focus(); var r=document.createRange(); r.selectNodeContents(page); r.collapse(false); var sl=getSelection(); sl.removeAllRanges(); sl.addRange(r); }
+if(window.FFFile&&FFFile.onHand) FFFile.onHand(function(h){
+  if(h.kind==='table'&&h.rows&&h.rows.length){ var t='<table><tbody>'; h.rows.forEach(function(row,i){ t+='<tr>'+row.map(function(x){ var c=esc(x)||'<br>'; return h.head&&i===0?'<th>'+c+'</th>':'<td>'+c+'</td>'; }).join('')+'</tr>'; });
+    var box=document.createElement('div'); box.innerHTML=t+'</tbody></table>'; var tb=box.firstChild; caretEnd(); putBlock(tb); sync(); FFFile.note('표를 문서에 넣었어요'); }
+  else if(h.kind==='image'&&h.src){ fetch(h.src).then(function(r){ return r.blob(); }).then(function(b){ return shrink(new File([b],'draw.png',{type:b.type||'image/png'})); })
+    .then(function(o){ caretEnd(); exec('insertHTML','<img src="'+o.src+'" width="'+Math.min(o.w,602)+'">'); FFFile.note('그림을 넣었어요'); },function(){ FFFile.note('열려는 파일을 찾지 못했어요'); }); }
+});
 /* a block (table, line) goes after the paragraph with the caret; an empty paragraph is replaced. A paragraph follows so there is somewhere to type */
 function putBlock(el){ backSel(); mark(true); var s=getSelection(), n=s.rangeCount?s.anchorNode:null; while(n&&n.parentNode!==page) n=n.parentNode;
   if(n&&n.nodeType===1&&/^(P|H1|H2|H3)$/.test(n.tagName)&&!n.textContent.trim()&&!n.querySelector('img')) page.replaceChild(el,n); else page.insertBefore(el,n?n.nextSibling:null);

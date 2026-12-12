@@ -64,3 +64,5 @@ code/index.html·app.js, score/js/text.js, video/app.js, lab/report.js, ai-chat/
 code/app.js, blocks/app.js, draw/app.js, score/js/ui.js·coedit.js, lab/app.js | 같이 고치는 동안 다른 파일·프로젝트·그림·악보·실험으로 못 바꾼다는 문구, 되돌리기 안내 문구 | tools v65 | 2026-11-13
 lang-js.js·lang-py.js·lang-bs.js·multi.js, blocks/index.html·app.js | 언어 버튼(HTML·JavaScript·Python·BeaconScript), 새 블록 이름·설명·예제 이름, 결과 칸·오류·바로 적용 문구 전체 (한국어만) | site v66 | 2026-11-15
 2026-12-12 정리: 한국어·영어로만 있던 최근 문구(ai-chat 15, code/strings 5, ffile 5, ff-polish 1)와 Fry Code 줄 설명 뜻 272개, 패치노트 92개를 14칸 전부 채움 | 남은 것: 예전 9칸 문구(it·pl·ar·nw·gk 없음, lab/tpl-m1.js·blocks/strings.js·lab/strings-tpl.js·slides·lab/strings.js·sheet 등 약 3,200개), video/strings.js(it·pl·ar 없음 약 650개)는 영어로 보임 | site v70 | 2026-12-12
+ffile.js, files/index.html, index.html | 내 파일 모아 보기 · 도구 사이 보내기 문구 14칸 전부 채움 | site v73 | 2026-12-12
+patchnotes/site·docs·sheet·draw·slides.json | 내 파일 · 보내기 패치노트 14칸 전부 채움 | site v73, docs v28, sheet v53, draw v31, slides v43 | 2026-12-12
