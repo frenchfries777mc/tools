@@ -4,6 +4,145 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v44",
+   "title": "키프레임으로 투명도와 글자·도형 움직이기",
+   "items": [
+    "키프레임에 투명도가 생겼어요. 지점마다 투명도를 정하면 그 사이가 자연스럽게 바뀌어요",
+    "글자와 도형 클립에도 키프레임이 생겼어요. 위치·크기 배율·돌리기·투명도를 시간에 따라 움직일 수 있어요",
+    "키프레임이 있는 글자·도형을 화면에서 끌면 모든 지점이 같이 움직여요",
+    "예전에 만든 키프레임은 클립의 투명도를 그대로 써서 전과 똑같이 보여요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Keyframes for opacity, text and shapes",
+     "items": [
+      "Keyframes now have opacity. Set it at each point and it changes smoothly in between",
+      "Text and shape clips get keyframes too. Move their position, scale, rotation and opacity over time",
+      "Dragging a text or shape with keyframes on the screen moves every point together",
+      "Keyframes made earlier keep using the clip's opacity, so they look the same as before"
+     ]
+    },
+    "es": {
+     "title": "Fotogramas clave para opacidad, texto y formas",
+     "items": [
+      "Los fotogramas clave ahora tienen opacidad. Ponla en cada punto y cambia suavemente entre ellos",
+      "Los clips de texto y de forma también tienen fotogramas clave. Mueve su posición, escala, rotación y opacidad con el tiempo",
+      "Al arrastrar en pantalla un texto o una forma con fotogramas clave, todos los puntos se mueven juntos",
+      "Los fotogramas clave hechos antes siguen usando la opacidad del clip, así que se ven igual que antes"
+     ]
+    },
+    "fr": {
+     "title": "Images clés pour l’opacité, le texte et les formes",
+     "items": [
+      "Les images clés ont maintenant une opacité. Réglez-la à chaque point et elle change en douceur entre eux",
+      "Les clips de texte et de forme ont aussi des images clés. Animez leur position, échelle, rotation et opacité dans le temps",
+      "Faire glisser à l’écran un texte ou une forme avec des images clés déplace tous les points ensemble",
+      "Les images clés faites avant gardent l’opacité du clip, elles s’affichent donc comme avant"
+     ]
+    },
+    "de": {
+     "title": "Keyframes für Deckkraft, Text und Formen",
+     "items": [
+      "Keyframes haben jetzt Deckkraft. An jedem Punkt einstellen, dazwischen ändert sie sich weich",
+      "Auch Text- und Form-Clips bekommen Keyframes. Position, Skalierung, Drehung und Deckkraft lassen sich über die Zeit bewegen",
+      "Wird ein Text oder eine Form mit Keyframes auf dem Bild gezogen, bewegen sich alle Punkte mit",
+      "Früher erstellte Keyframes nutzen weiter die Deckkraft des Clips und sehen aus wie vorher"
+     ]
+    },
+    "ja": {
+     "title": "キーフレームで透明度と文字・図形を動かす",
+     "items": [
+      "キーフレームに透明度が付きました。ポイントごとに透明度を決めると、その間がなめらかに変わります",
+      "文字と図形のクリップにもキーフレームが付きました。位置・倍率・回転・透明度を時間に合わせて動かせます",
+      "キーフレームのある文字・図形を画面でドラッグすると、すべてのポイントが一緒に動きます",
+      "以前に作ったキーフレームはクリップの透明度をそのまま使うので、前と同じに見えます"
+     ]
+    },
+    "zh": {
+     "title": "用关键帧控制透明度、文字和图形",
+     "items": [
+      "关键帧现在有透明度了。在每个点设置透明度，中间会平滑变化",
+      "文字和图形片段也有关键帧了。可以随时间移动位置、缩放、旋转和透明度",
+      "在画面上拖动带关键帧的文字或图形时，所有点会一起移动",
+      "以前做的关键帧继续使用片段的透明度，看起来和以前一样"
+     ]
+    },
+    "pt": {
+     "title": "Quadros-chave para opacidade, texto e formas",
+     "items": [
+      "Os quadros-chave agora têm opacidade. Defina em cada ponto e ela muda suavemente entre eles",
+      "Clipes de texto e de forma também ganham quadros-chave. Mova posição, escala, rotação e opacidade ao longo do tempo",
+      "Arrastar na tela um texto ou forma com quadros-chave move todos os pontos juntos",
+      "Quadros-chave feitos antes continuam usando a opacidade do clipe, então ficam iguais a antes"
+     ]
+    },
+    "ru": {
+     "title": "Ключевые кадры для прозрачности, текста и фигур",
+     "items": [
+      "У ключевых кадров появилась прозрачность. Задайте её в каждой точке, и между ними она будет меняться плавно",
+      "У клипов текста и фигур тоже появились ключевые кадры. Меняйте положение, масштаб, поворот и прозрачность во времени",
+      "Если перетащить на экране текст или фигуру с ключевыми кадрами, все точки сдвинутся вместе",
+      "Ранее созданные ключевые кадры по-прежнему используют прозрачность клипа и выглядят как раньше"
+     ]
+    },
+    "tr": {
+     "title": "Opaklık, metin ve şekiller için anahtar kareler",
+     "items": [
+      "Anahtar karelerde artık opaklık var. Her noktada ayarlayın, aradaki geçiş yumuşak olur",
+      "Metin ve şekil kliplerinde de anahtar kare var. Konum, ölçek, döndürme ve opaklığı zamanla hareket ettirin",
+      "Anahtar kareli bir metni veya şekli ekranda sürüklemek tüm noktaları birlikte taşır",
+      "Önceden yapılan anahtar kareler klibin opaklığını kullanmaya devam eder, yani eskisi gibi görünür"
+     ]
+    },
+    "nw": {
+     "title": "Keyframes for opacity, text and shapes",
+     "items": [
+      "Keyframes now have opacity. Set it at each point and it changes smoothly in between",
+      "Text and shape clips get keyframes too. Move their position, scale, rotation and opacity over time",
+      "Dragging a text or shape with keyframes on the screen moves every point together",
+      "Keyframes made earlier keep using the clip's opacity, so they look the same as before"
+     ]
+    },
+    "gk": {
+     "title": "키프레임으로 투명도와 글자·도형 움직이기",
+     "items": [
+      "키프레임에 투명도가 생겼어요. 지점마다 투명도를 정하면 그 사이가 자연스럽게 바뀌어요",
+      "글자와 도형 클립에도 키프레임이 생겼어요. 위치·크기 배율·돌리기·투명도를 시간에 따라 움직일 수 있어요",
+      "키프레임이 있는 글자·도형을 화면에서 끌면 모든 지점이 같이 움직여요",
+      "예전에 만든 키프레임은 클립의 투명도를 그대로 써서 전과 똑같이 보여요"
+     ]
+    },
+    "it": {
+     "title": "Fotogrammi chiave per opacità, testo e forme",
+     "items": [
+      "I fotogrammi chiave ora hanno l’opacità. Impostala in ogni punto e cambia in modo graduale tra uno e l’altro",
+      "Anche le clip di testo e di forma hanno i fotogrammi chiave. Muovi posizione, scala, rotazione e opacità nel tempo",
+      "Trascinare sullo schermo un testo o una forma con fotogrammi chiave sposta tutti i punti insieme",
+      "I fotogrammi chiave creati prima continuano a usare l’opacità della clip, quindi appaiono come prima"
+     ]
+    },
+    "pl": {
+     "title": "Klatki kluczowe dla przezroczystości, tekstu i kształtów",
+     "items": [
+      "Klatki kluczowe mają teraz przezroczystość. Ustaw ją w każdym punkcie, a pomiędzy nimi zmieni się płynnie",
+      "Klipy tekstu i kształtów też mają klatki kluczowe. Zmieniaj w czasie położenie, skalę, obrót i przezroczystość",
+      "Przeciągnięcie na ekranie tekstu lub kształtu z klatkami kluczowymi przesuwa wszystkie punkty razem",
+      "Wcześniej zrobione klatki kluczowe nadal używają przezroczystości klipu, więc wyglądają jak dawniej"
+     ]
+    },
+    "ar": {
+     "title": "إطارات مفتاحية للشفافية والنصوص والأشكال",
+     "items": [
+      "أصبحت للإطارات المفتاحية شفافية. اضبطها عند كل نقطة فتتغير بسلاسة بينها",
+      "مقاطع النص والأشكال لها إطارات مفتاحية أيضًا. حرّك موضعها وحجمها ودورانها وشفافيتها مع الوقت",
+      "سحب نص أو شكل له إطارات مفتاحية على الشاشة يحرّك كل النقاط معًا",
+      "الإطارات المفتاحية المصنوعة سابقًا تبقى تستخدم شفافية المقطع، فتبدو كما كانت"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v43",
    "title": "자막 여러 개 저장 고침",
    "items": [

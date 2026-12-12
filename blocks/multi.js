@@ -9,7 +9,7 @@ var $=function(id){ return document.getElementById(id); }, T=FFT.T, F=FFT.F;
 var BX=window.BX={lang:'html',A:null};
 var NAME={html:'HTML',js:'JavaScript',py:'Python',bs:'BeaconScript'}, EXT={html:'.html',js:'.js',py:'.py',bs:'.bs'};
 var DEFN={html:'나의 웹페이지',js:'나의 자바스크립트',py:'나의 파이썬',bs:'나의 모드'};
-var FCID={js:'javascript',py:'python',bs:'beaconscript'};
+var FCID={html:'html',js:'javascript',py:'python',bs:'beaconscript'};   // every block language has a Fry Code language
 var ws=null, A=null;
 BX.ext=function(){ return EXT[BX.lang]||'.html'; };
 BX.defName=function(l){ return T(DEFN[l||BX.lang]||DEFN.html); };
@@ -49,7 +49,7 @@ BX.setLang=function(l){ if(l!=='html'&&!BL.has(l)) l='html'; var was=BX.lang; BX
   $('dlBtn').querySelector('.lb').textContent=T(oth?'코드 받기':'HTML 받기');
   $('outPane').hidden=!oth; $('outTabs').querySelector('[data-t="wd"]').hidden=l!=='bs'; $('outWorld').hidden=l!=='bs'; $('outStdin').hidden=l!=='py';
   var tl={js:['결과','화면'],py:['결과',''],bs:['검사','구조']}[l]; if(tl){ var tb=$('outTabs'), pvb=tb.querySelector('[data-t="pv"]'); tb.querySelector('[data-t="out"]').textContent=T(tl[0]); pvb.textContent=T(tl[1]||'화면'); pvb.hidden=!tl[1]; }
-  $('codeOpen').hidden=!oth; $('codeNote').hidden=false; $('codeNote').textContent=T(oth?'블록으로 만든 코드예요 · 고치려면 "Fry Code에서 열기"':'여기서 바로 고칠 수 있어요 · 블록을 바꾸면 블록 코드로 돌아와요');
+  $('codeOpen').hidden=false; $('codeNote').hidden=false; $('codeNote').textContent=T(oth?'블록으로 만든 코드예요 · 고치려면 "Fry Code에서 열기"':'여기서 바로 고칠 수 있어요 · 블록을 바꾸면 블록 코드로 돌아와요');
   $('codeEdit').readOnly=oth; if(oth){ clearOut(); sys(T('▶ 실행하기를 누르면 여기에 결과가 나와요')); }
   if(l==='py'&&!worker) setTimeout(function(){ if(BX.lang==='py'&&!worker) mkWorker(); },600);
   showTab('out'); };
@@ -66,9 +66,9 @@ BX.run=function(){ var l=BX.lang; stopAll(false); clearOut(); clearWarn();
   if(l==='js') code='self.__lc=3e6; '+code;
   loadFry(function(ok){ if(!ok){ write(T('실행 도구를 불러오지 못했어요. 인터넷 연결을 확인해 주세요')+'\n','err'); return; } runFry(l,code,false); }); };
 BX.stop=function(){ var was=running; stopAll(false); if(was) sys(T('■ 멈췄어요'),'err'); };
-BX.acts=function(list){ if(BX.lang==='html') return list;
-  return list.slice(0,2).concat([{label:'코드 파일로 받기',sub:'이 프로젝트의 코드를 '+BX.ext()+' 파일로 받아요',run:function(){ BX.download(); }},
-    {label:'Fry Code에서 열기',sub:'코드를 Fry Code로 보내서 고쳐요',run:function(){ BX.openInCode(); }}]); };
+BX.acts=function(list){ var toCode={label:'Fry Code에서 열기',sub:'코드를 Fry Code로 보내서 고쳐요',run:function(){ BX.openInCode(); }};
+  if(BX.lang==='html'){ var at=list.length; list.forEach(function(it,i){ if(it.label==='HTML 파일로 받기') at=i+1; }); return list.slice(0,at).concat([toCode],list.slice(at)); }
+  return list.slice(0,2).concat([{label:'코드 파일로 받기',sub:'이 프로젝트의 코드를 '+BX.ext()+' 파일로 받아요',run:function(){ BX.download(); }},toCode]); };
 BX.download=function(){ var t=BX.code(); A.download(new Blob([t],{type:'text/plain;charset=utf-8'}),A.fname(BX.ext())); A.toast(T('코드 파일을 만들었어요')); };
 BX.fillEx=function(menu){ var l=BX.lang, list=BL.examples(l)||[];
   list.forEach(function(ex){ var b=document.createElement('button'); b.innerHTML='<span></span><small></small>'; b.firstChild.textContent=T(ex.name); b.lastChild.textContent=T(ex.desc||'');
@@ -123,13 +123,16 @@ function runFry(l,code,live){ var L=FC().langs[FCID[l]], g=++gen; if(!live){ sto
 
 /* ---------- Python: the Fry Code worker ---------- */
 var worker=null, ready=false, runId=0, pendingDone=null, tur=null, TW=600, TH=500;
-function mkWorker(){ try{ worker=new Worker('../code/worker.js?v=p1'); }catch(e){ worker=null; return; } ready=false; var w=worker;
+function mkWorker(){ try{ worker=new Worker('../code/worker.js?v=p2'); }catch(e){ worker=null; return; } ready=false; var w=worker;
   w.onmessage=function(e){ if(w!==worker) return; var m=e.data;
     if(m.loading!=null){ if(running||!ready) state(m.loading||(running?T('실행 중…'):'')); }
     else if(m.ready){ ready=true; state(running?T('실행 중…'):''); }
     else if(m.fail){ running=false; runUi(); state(''); write(T('파이썬을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 실행해 주세요.')+'\n','err'); try{ w.terminate(); }catch(x){} worker=null; }
     else if(m.out!=null) write(m.out,m.err?'err':'');
     else if(m.turtle) onTurtle(m.turtle);
+    else if(m.image) onImage(m.image);
+    else if(m.pkgFail){ var f=m.pkgFail; if(f.net&&f.net.length) write(F('{0}: 패키지를 내려받지 못했어요. 인터넷 연결을 확인하고 다시 실행해 주세요.',f.net.join(', '))+'\n','err');
+      if(f.pip&&f.pip.length) write(F('{0}: 브라우저에서 설치하지 못한 패키지예요. 파이썬만으로 된 패키지(PyPI)만 설치할 수 있어요. 이름이 맞는지, 인터넷이 연결됐는지 확인해 주세요.',f.pip.join(', '))+'\n','err'); }
     else if(m.done&&m.done.id===runId){ pendingDone=m.done; checkDone(); } };
   w.onerror=function(e){ console.error(e); };
   w.postMessage({boot:true}); }
@@ -140,6 +143,7 @@ function runPy(code){ if(!worker) mkWorker(); if(!worker){ write(T('이 브라�
 function checkDone(){ var d=pendingDone; if(!d||(tur&&tur.q.length)) return; pendingDone=null; running=false; runUi(); state('');
   if(d.ok){ sys(F('✔ 끝났어요 ({0}초)',((Date.now()-t0)/1000).toFixed(1)),'ok'); return; }
   write(String(d.error||'')+'\n','err'); if(d.line) errLine(d.line,String(d.error||'').split('\n').pop()); }
+function onImage(u){ if(!/^data:image\/png;base64,/.test(u)) return; var box=$('outBox'), im=new Image(); im.src=u; im.alt=T('그래프'); im.style.cssText='display:block;max-width:100%;background:#fff;margin:6px 0'; im.onload=function(){ box.scrollTop=box.scrollHeight; }; box.appendChild(im); }
 /* turtle drawing (same as Fry Code) */
 function turtleCanvas(){ if(tur) return tur;
   var cv=document.createElement('canvas'), dpr=Math.min(2,window.devicePixelRatio||1); cv.width=TW*dpr; cv.height=TH*dpr; cv.style.width='min(100%,'+TW+'px)'; cv.style.display='block'; cv.style.background='#fff';
@@ -187,7 +191,7 @@ window.addEventListener('message',function(e){ if(!wdFrame||e.source!==wdFrame.c
   else if(d.type==='bs-error') write(T('월드')+': '+String(d.msg||'')+'\n','err'); });
 
 /* ---------- Fry Code에서 열기 ---------- */
-BX.openInCode=function(){ var l=BX.lang; if(l==='html') return; var src=BL.genCode(l,ws,{trap:false}).code, id='b'+Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36), idx;
+BX.openInCode=function(){ var l=BX.lang, src=l==='html'?(A&&A.html?A.html():''):BL.genCode(l,ws,{trap:false}).code, id='b'+Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36), idx;
   try{ idx=JSON.parse(localStorage.getItem('ffpy.v1')||'null'); }catch(e){ idx=null; } if(!idx||!Array.isArray(idx.files)) idx={files:[],last:null};
   try{ localStorage.setItem('ffpy.file.'+id,src);
     idx.files.unshift({id:id,name:($('projName').value||'').trim()||BX.defName(l),t:Date.now(),stdin:l==='py'?$('outIn').value:'',lang:FCID[l]}); idx.last=id; localStorage.setItem('ffpy.v1',JSON.stringify(idx)); }

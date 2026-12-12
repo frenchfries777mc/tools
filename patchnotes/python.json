@@ -4,6 +4,145 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v49",
+   "title": "파이썬 패키지 불러오기",
+   "items": [
+    "import한 패키지가 파이썬(Pyodide)에 들어 있으면 실행 전에 알아서 불러와요. numpy, pandas, scipy, scikit-learn, Pillow 등을 쓸 수 있어요",
+    "들어 있지 않은 패키지는 PyPI에서 찾아 설치해요. 파이썬만으로 된 패키지만 되고, 설치할 수 없으면 결과 칸에 이유를 알려 줘요",
+    "matplotlib으로 더 많은 그래프를 그릴 수 있어요. 여러 칸 subplots, imshow, seaborn, pandas의 .plot()은 결과 칸에 그림으로 보여 줘요",
+    "간단한 그래프는 지금처럼 바로 그려지고 한글도 잘 보여요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Import Python packages",
+     "items": [
+      "Packages you import that come with Python (Pyodide) load by themselves before the run. numpy, pandas, scipy, scikit-learn, Pillow and more work",
+      "Other packages are looked up and installed from PyPI. Only pure-Python packages work, and if one can't be installed the output says why",
+      "matplotlib draws many more graphs. Multi-panel subplots, imshow, seaborn and pandas .plot() show up in the output as pictures",
+      "Simple graphs still draw right away, with Korean text shown properly"
+     ]
+    },
+    "es": {
+     "title": "Importar paquetes de Python",
+     "items": [
+      "Los paquetes que importas y que vienen con Python (Pyodide) se cargan solos antes de ejecutar. Funcionan numpy, pandas, scipy, scikit-learn, Pillow y más",
+      "Los demás paquetes se buscan e instalan desde PyPI. Solo funcionan los paquetes de Python puro y, si uno no se puede instalar, el resultado explica por qué",
+      "matplotlib dibuja muchos más gráficos. subplots con varios paneles, imshow, seaborn y .plot() de pandas aparecen en el resultado como imágenes",
+      "Los gráficos sencillos se siguen dibujando al instante, con el texto coreano bien mostrado"
+     ]
+    },
+    "fr": {
+     "title": "Importer des paquets Python",
+     "items": [
+      "Les paquets importés fournis avec Python (Pyodide) se chargent tout seuls avant l’exécution. numpy, pandas, scipy, scikit-learn, Pillow et d’autres fonctionnent",
+      "Les autres paquets sont cherchés et installés depuis PyPI. Seuls les paquets en Python pur fonctionnent, et si l’un ne peut pas être installé, le résultat explique pourquoi",
+      "matplotlib dessine bien plus de graphiques. Les subplots à plusieurs cases, imshow, seaborn et .plot() de pandas s’affichent dans le résultat en images",
+      "Les graphiques simples se dessinent toujours tout de suite, avec le texte coréen bien affiché"
+     ]
+    },
+    "de": {
+     "title": "Python-Pakete importieren",
+     "items": [
+      "Importierte Pakete, die bei Python (Pyodide) dabei sind, werden vor dem Start von selbst geladen. numpy, pandas, scipy, scikit-learn, Pillow und mehr funktionieren",
+      "Andere Pakete werden auf PyPI gesucht und installiert. Nur reine Python-Pakete gehen, und wenn eines nicht installiert werden kann, steht der Grund in der Ausgabe",
+      "matplotlib zeichnet viel mehr Diagramme. subplots mit mehreren Feldern, imshow, seaborn und pandas .plot() erscheinen in der Ausgabe als Bilder",
+      "Einfache Diagramme werden weiter sofort gezeichnet, koreanischer Text wird richtig angezeigt"
+     ]
+    },
+    "ja": {
+     "title": "Pythonパッケージの読み込み",
+     "items": [
+      "importしたパッケージがPython（Pyodide）に入っていれば、実行前に自動で読み込みます。numpy、pandas、scipy、scikit-learn、Pillowなどが使えます",
+      "入っていないパッケージはPyPIから探してインストールします。Pythonだけで書かれたパッケージのみ対応で、インストールできないときは結果欄に理由を表示します",
+      "matplotlibで描けるグラフが増えました。複数マスのsubplots、imshow、seaborn、pandasの.plot()は結果欄に画像で表示します",
+      "簡単なグラフはこれまでどおりすぐに描かれ、ハングルもきちんと表示されます"
+     ]
+    },
+    "zh": {
+     "title": "导入 Python 软件包",
+     "items": [
+      "导入的软件包如果是 Python（Pyodide）自带的，运行前会自动加载。可以使用 numpy、pandas、scipy、scikit-learn、Pillow 等",
+      "其他软件包会从 PyPI 查找并安装。只支持纯 Python 软件包，无法安装时会在结果区说明原因",
+      "matplotlib 能画更多图表了。多格 subplots、imshow、seaborn 和 pandas 的 .plot() 会以图片形式显示在结果区",
+      "简单的图表仍会立即绘制，韩文也能正常显示"
+     ]
+    },
+    "pt": {
+     "title": "Importar pacotes Python",
+     "items": [
+      "Pacotes importados que vêm com o Python (Pyodide) carregam sozinhos antes de executar. numpy, pandas, scipy, scikit-learn, Pillow e outros funcionam",
+      "Os outros pacotes são procurados e instalados do PyPI. Só funcionam pacotes em Python puro e, se um não puder ser instalado, o resultado diz o motivo",
+      "O matplotlib desenha muito mais gráficos. subplots com vários painéis, imshow, seaborn e .plot() do pandas aparecem no resultado como imagens",
+      "Gráficos simples continuam sendo desenhados na hora, com o texto em coreano bem exibido"
+     ]
+    },
+    "ru": {
+     "title": "Импорт пакетов Python",
+     "items": [
+      "Импортированные пакеты, которые входят в Python (Pyodide), загружаются сами перед запуском. Работают numpy, pandas, scipy, scikit-learn, Pillow и другие",
+      "Остальные пакеты ищутся и устанавливаются из PyPI. Подходят только пакеты на чистом Python, а если пакет не устанавливается, в выводе объясняется почему",
+      "matplotlib рисует гораздо больше графиков. subplots из нескольких полей, imshow, seaborn и .plot() из pandas показываются в выводе картинками",
+      "Простые графики по-прежнему рисуются сразу, корейский текст отображается правильно"
+     ]
+    },
+    "tr": {
+     "title": "Python paketlerini içe aktarma",
+     "items": [
+      "İçe aktardığınız paketler Python (Pyodide) ile geliyorsa çalıştırmadan önce kendiliğinden yüklenir. numpy, pandas, scipy, scikit-learn, Pillow ve daha fazlası çalışır",
+      "Diğer paketler PyPI'de aranıp kurulur. Yalnızca saf Python paketleri çalışır ve kurulamayan olursa çıktı nedenini söyler",
+      "matplotlib çok daha fazla grafik çizer. Çok panelli subplots, imshow, seaborn ve pandas .plot() çıktıda resim olarak görünür",
+      "Basit grafikler yine hemen çizilir ve Korece metin düzgün görünür"
+     ]
+    },
+    "nw": {
+     "title": "Import Python packages",
+     "items": [
+      "Packages you import that come with Python (Pyodide) load by themselves before the run. numpy, pandas, scipy, scikit-learn, Pillow and more work",
+      "Other packages are looked up and installed from PyPI. Only pure-Python packages work, and if one can't be installed the output says why",
+      "matplotlib draws many more graphs. Multi-panel subplots, imshow, seaborn and pandas .plot() show up in the output as pictures",
+      "Simple graphs still draw right away, with Korean text shown properly"
+     ]
+    },
+    "gk": {
+     "title": "파이썬 패키지 불러오기",
+     "items": [
+      "import한 패키지가 파이썬(Pyodide)에 들어 있으면 실행 전에 알아서 불러와요. numpy, pandas, scipy, scikit-learn, Pillow 등을 쓸 수 있어요",
+      "들어 있지 않은 패키지는 PyPI에서 찾아 설치해요. 파이썬만으로 된 패키지만 되고, 설치할 수 없으면 결과 칸에 이유를 알려 줘요",
+      "matplotlib으로 더 많은 그래프를 그릴 수 있어요. 여러 칸 subplots, imshow, seaborn, pandas의 .plot()은 결과 칸에 그림으로 보여 줘요",
+      "간단한 그래프는 지금처럼 바로 그려지고 한글도 잘 보여요"
+     ]
+    },
+    "it": {
+     "title": "Importare pacchetti Python",
+     "items": [
+      "I pacchetti importati che fanno parte di Python (Pyodide) si caricano da soli prima dell’esecuzione. Funzionano numpy, pandas, scipy, scikit-learn, Pillow e altri",
+      "Gli altri pacchetti vengono cercati e installati da PyPI. Funzionano solo i pacchetti in puro Python e, se uno non si può installare, il risultato spiega perché",
+      "matplotlib disegna molti più grafici. subplots a più riquadri, imshow, seaborn e .plot() di pandas compaiono nel risultato come immagini",
+      "I grafici semplici si disegnano ancora subito, con il testo coreano mostrato bene"
+     ]
+    },
+    "pl": {
+     "title": "Importowanie pakietów Pythona",
+     "items": [
+      "Importowane pakiety dołączone do Pythona (Pyodide) wczytują się same przed uruchomieniem. Działają numpy, pandas, scipy, scikit-learn, Pillow i inne",
+      "Pozostałe pakiety są wyszukiwane i instalowane z PyPI. Działają tylko pakiety w czystym Pythonie, a gdy któregoś nie da się zainstalować, wynik podaje powód",
+      "matplotlib rysuje znacznie więcej wykresów. subplots z wieloma polami, imshow, seaborn i .plot() z pandas pojawiają się w wyniku jako obrazki",
+      "Proste wykresy nadal rysują się od razu, a koreański tekst wyświetla się poprawnie"
+     ]
+    },
+    "ar": {
+     "title": "استيراد حزم بايثون",
+     "items": [
+      "الحزم التي تستوردها وتأتي مع بايثون (Pyodide) تُحمَّل تلقائيًا قبل التشغيل. تعمل numpy وpandas وscipy وscikit-learn وPillow وغيرها",
+      "الحزم الأخرى يُبحث عنها وتُثبَّت من PyPI. تعمل حزم بايثون الخالصة فقط، وإن تعذّر تثبيت إحداها يوضح الناتج السبب",
+      "يرسم matplotlib رسومًا أكثر بكثير. تظهر subplots متعددة الخانات وimshow وseaborn و‎.plot()‎ في pandas في الناتج كصور",
+      "الرسوم البسيطة ما زالت تُرسم فورًا مع ظهور النص الكوري بشكل سليم"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v48",
    "title": "줄 설명과 알아서 하는 AI",
    "items": [

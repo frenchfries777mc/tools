@@ -701,7 +701,7 @@ $('playRerun').onclick=function(){ var d=PLAY&&PLAY.data; if(!d) return; var h=l
 
 /* ---------- start ---------- */
 /* old single autosave (ffblocks.v1) becomes the first entry of the project list; the old key is left untouched as a backup */
-BX.attach({ws:ws,toast:toast,closeMenus:closeMenus,openMenu:openMenu,coBlock:coBlock,newIn:newIn,resetCat:function(){ CAT=null; },buildEx:buildEx,loadJSON:loadJSON,replaceHere:replaceHere,download:download,fname:fname,glow:glowBlock});
+BX.attach({ws:ws,html:finalHTML,toast:toast,closeMenus:closeMenus,openMenu:openMenu,coBlock:coBlock,newIn:newIn,resetCat:function(){ CAT=null; },buildEx:buildEx,loadJSON:loadJSON,replaceHere:replaceHere,download:download,fname:fname,glow:glowBlock});
 P=readIdx(); if(!P){ P={cur:null,list:[]}; var old=null; try{ old=JSON.parse(lsGet(LS)||'null'); }catch(e){}
   if(old&&old.ws){ var oid=pid(); lsSet(PK+oid,JSON.stringify(old)); P.list.push({id:oid,name:old.name||T('나의 웹페이지'),t:Date.now()}); P.cur=oid; writeIdx(); } }
 P.list=P.list.filter(function(e){ return e&&e.id; });

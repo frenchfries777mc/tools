@@ -4,6 +4,130 @@
  "notes": [
   {
    "date": "2026-12-12",
+   "build": "v74",
+   "title": "Fry Code로 보내기",
+   "items": [
+    "웹페이지(HTML) 블록도 \"Fry Code에서 열기\"로 보내서 코드를 직접 보고 고칠 수 있어요",
+    "\"Fry Code에서 열기\" 버튼이 모든 언어의 코드 칸 위와 파일 창에 있어요",
+    "파이썬 블록에서도 numpy 같은 패키지를 불러오고, matplotlib 그림이 결과 칸에 나와요"
+   ],
+   "tr": {
+    "en": {
+     "title": "Send to Fry Code",
+     "items": [
+      "Web page (HTML) blocks can now go to Fry Code with \"Open in Fry Code\" too, so you can see and edit the code yourself",
+      "The \"Open in Fry Code\" button is above the code view and in the File window for every language",
+      "Python blocks can load packages like numpy too, and matplotlib pictures show up in the output"
+     ]
+    },
+    "es": {
+     "title": "Enviar a Fry Code",
+     "items": [
+      "Los bloques de página web (HTML) también se pueden enviar a Fry Code con \"Abrir en Fry Code\" para ver y editar el código tú mismo",
+      "El botón \"Abrir en Fry Code\" está sobre la vista de código y en la ventana Archivo en todos los lenguajes",
+      "Los bloques de Python también pueden cargar paquetes como numpy, y las imágenes de matplotlib aparecen en el resultado"
+     ]
+    },
+    "fr": {
+     "title": "Envoyer vers Fry Code",
+     "items": [
+      "Les blocs de page web (HTML) peuvent aussi aller dans Fry Code avec « Ouvrir dans Fry Code », pour voir et modifier le code vous-même",
+      "Le bouton « Ouvrir dans Fry Code » est au-dessus de la vue du code et dans la fenêtre Fichier pour tous les langages",
+      "Les blocs Python peuvent aussi charger des paquets comme numpy, et les images matplotlib s’affichent dans le résultat"
+     ]
+    },
+    "de": {
+     "title": "An Fry Code senden",
+     "items": [
+      "Auch Webseiten-Blöcke (HTML) lassen sich jetzt mit „In Fry Code öffnen“ senden, um den Code selbst zu sehen und zu bearbeiten",
+      "Die Schaltfläche „In Fry Code öffnen“ steht in jeder Sprache über der Codeansicht und im Datei-Fenster",
+      "Python-Blöcke können auch Pakete wie numpy laden, und matplotlib-Bilder erscheinen in der Ausgabe"
+     ]
+    },
+    "ja": {
+     "title": "Fry Codeに送る",
+     "items": [
+      "ウェブページ（HTML）のブロックも「Fry Codeで開く」で送って、コードを自分で見て直せるようになりました",
+      "「Fry Codeで開く」ボタンは、すべての言語でコード欄の上とファイル画面にあります",
+      "Pythonブロックでもnumpyなどのパッケージを読み込め、matplotlibの画像が結果欄に出ます"
+     ]
+    },
+    "zh": {
+     "title": "发送到 Fry Code",
+     "items": [
+      "网页（HTML）积木现在也能用“在 Fry Code 中打开”发送过去，自己查看和修改代码",
+      "“在 Fry Code 中打开”按钮在所有语言的代码区上方和文件窗口里",
+      "Python 积木也能加载 numpy 等软件包，matplotlib 图片会显示在结果区"
+     ]
+    },
+    "pt": {
+     "title": "Enviar para o Fry Code",
+     "items": [
+      "Blocos de página web (HTML) agora também vão para o Fry Code com \"Abrir no Fry Code\", para você ver e editar o código",
+      "O botão \"Abrir no Fry Code\" fica acima da visão do código e na janela Arquivo em todas as linguagens",
+      "Blocos Python também podem carregar pacotes como numpy, e as imagens do matplotlib aparecem no resultado"
+     ]
+    },
+    "ru": {
+     "title": "Отправить в Fry Code",
+     "items": [
+      "Блоки веб-страницы (HTML) теперь тоже можно отправить в Fry Code кнопкой «Открыть в Fry Code», чтобы самому смотреть и править код",
+      "Кнопка «Открыть в Fry Code» есть над окном кода и в окне «Файл» для всех языков",
+      "Блоки Python тоже могут загружать пакеты вроде numpy, а картинки matplotlib появляются в выводе"
+     ]
+    },
+    "tr": {
+     "title": "Fry Code'a gönder",
+     "items": [
+      "Web sayfası (HTML) blokları da artık \"Fry Code'da aç\" ile gönderilebilir; kodu kendiniz görüp düzenleyebilirsiniz",
+      "\"Fry Code'da aç\" düğmesi her dilde kod görünümünün üstünde ve Dosya penceresinde",
+      "Python blokları da numpy gibi paketleri yükleyebilir ve matplotlib resimleri çıktıda görünür"
+     ]
+    },
+    "nw": {
+     "title": "Send to Fry Code",
+     "items": [
+      "Web page (HTML) blocks can now go to Fry Code with \"Open in Fry Code\" too, so you can see and edit the code yourself",
+      "The \"Open in Fry Code\" button is above the code view and in the File window for every language",
+      "Python blocks can load packages like numpy too, and matplotlib pictures show up in the output"
+     ]
+    },
+    "gk": {
+     "title": "Fry Code로 보내기",
+     "items": [
+      "웹페이지(HTML) 블록도 \"Fry Code에서 열기\"로 보내서 코드를 직접 보고 고칠 수 있어요",
+      "\"Fry Code에서 열기\" 버튼이 모든 언어의 코드 칸 위와 파일 창에 있어요",
+      "파이썬 블록에서도 numpy 같은 패키지를 불러오고, matplotlib 그림이 결과 칸에 나와요"
+     ]
+    },
+    "it": {
+     "title": "Inviare a Fry Code",
+     "items": [
+      "Anche i blocchi pagina web (HTML) ora vanno in Fry Code con \"Apri in Fry Code\", per vedere e modificare il codice da soli",
+      "Il pulsante \"Apri in Fry Code\" è sopra la vista del codice e nella finestra File per ogni linguaggio",
+      "Anche i blocchi Python possono caricare pacchetti come numpy, e le immagini di matplotlib compaiono nel risultato"
+     ]
+    },
+    "pl": {
+     "title": "Wyślij do Fry Code",
+     "items": [
+      "Bloki strony internetowej (HTML) też można teraz wysłać do Fry Code przyciskiem „Otwórz w Fry Code”, by samemu oglądać i poprawiać kod",
+      "Przycisk „Otwórz w Fry Code” jest nad widokiem kodu i w oknie Plik dla każdego języka",
+      "Bloki Pythona też mogą wczytywać pakiety takie jak numpy, a obrazki z matplotlib pojawiają się w wyniku"
+     ]
+    },
+    "ar": {
+     "title": "إرسال إلى Fry Code",
+     "items": [
+      "يمكن الآن إرسال كتل صفحة الويب (HTML) أيضًا إلى Fry Code عبر \"افتح في Fry Code\" لترى الشيفرة وتعدّلها بنفسك",
+      "زر \"افتح في Fry Code\" موجود فوق عرض الشيفرة وفي نافذة الملف لكل اللغات",
+      "كتل بايثون يمكنها أيضًا تحميل حزم مثل numpy، وتظهر صور matplotlib في الناتج"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
    "build": "v73",
    "title": "빈 화면 시작 안내",
    "items": [
