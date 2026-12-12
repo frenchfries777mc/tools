@@ -67,3 +67,4 @@ lang-js.js·lang-py.js·lang-bs.js·multi.js, blocks/index.html·app.js | 언어
 ffile.js, files/index.html, index.html | 내 파일 모아 보기 · 도구 사이 보내기 문구 14칸 전부 채움 | site v73 | 2026-12-12
 patchnotes/site·docs·sheet·draw·slides.json | 내 파일 · 보내기 패치노트 14칸 전부 채움 | site v73, docs v28, sheet v53, draw v31, slides v43 | 2026-12-12
 ping.js, i18n.js, claude-key/ | 탈로릭 단추 제거 패치노트 14칸 전부 채움 | site v74 | 2026-12-12
+code/app.js, code/strings.js | AI 도우미 Taloric 연결 문구 14칸 채움 | 패치노트 v75는 한국어·영어만(나머지 칸은 영어) | 2026-12-12
