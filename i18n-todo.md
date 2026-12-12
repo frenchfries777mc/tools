@@ -66,3 +66,4 @@ lang-js.js·lang-py.js·lang-bs.js·multi.js, blocks/index.html·app.js | 언어
 2026-12-12 정리: 한국어·영어로만 있던 최근 문구(ai-chat 15, code/strings 5, ffile 5, ff-polish 1)와 Fry Code 줄 설명 뜻 272개, 패치노트 92개를 14칸 전부 채움 | 남은 것: 예전 9칸 문구(it·pl·ar·nw·gk 없음, lab/tpl-m1.js·blocks/strings.js·lab/strings-tpl.js·slides·lab/strings.js·sheet 등 약 3,200개), video/strings.js(it·pl·ar 없음 약 650개)는 영어로 보임 | site v70 | 2026-12-12
 ffile.js, files/index.html, index.html | 내 파일 모아 보기 · 도구 사이 보내기 문구 14칸 전부 채움 | site v73 | 2026-12-12
 patchnotes/site·docs·sheet·draw·slides.json | 내 파일 · 보내기 패치노트 14칸 전부 채움 | site v73, docs v28, sheet v53, draw v31, slides v43 | 2026-12-12
+ping.js, i18n.js, claude-key/ | 탈로릭 단추 제거 패치노트 14칸 전부 채움 | site v74 | 2026-12-12
