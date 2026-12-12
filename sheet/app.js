@@ -440,7 +440,7 @@ document.addEventListener('keydown',function(e){
     if(l==='l'&&e.shiftKey){ e.preventDefault(); if(sh.flt) openFilter(act.c); else cmd('filter'); return; }
     if(l==='s'){ e.preventDefault(); saveNow(); toast(T('저장됨')); return; }
     if(l==='p'){ e.preventDefault(); cmd('print'); return; }
-    if(k==='/'){ e.preventDefault(); openDlg('keyDlg'); return; }
+    if(k==='/'){ e.preventDefault(); if(window.FFKeys) FFKeys.open(); return; }
     return;
   }
   if(k===' '&&cur_cb()){ e.preventDefault(); if(guard(sel)) return; pushUndo(); var on2=null; forSel(function(r,c){ var x=sh.cells[K(r,c)]; if(!x||!x.cb||String(x.v||'')[0]==='=') return; if(on2===null) on2=eng.value(doc.active,r,c)!==true; x.v=on2?'TRUE':'FALSE'; }); changed(); return; }
@@ -460,6 +460,11 @@ function fillDown(){ if(sel.r2<=sel.r1) return toast(T('채울 범위를 아래�
 function clearSel(){ if(guard(sel)) return; pushUndo(); forSel(function(r,c){ setRaw(r,c,''); }); changed(); }
 function forSel(fn){ for(var r=sel.r1;r<=sel.r2;r++) for(var c=sel.c1;c<=sel.c2;c++) fn(r,c); }
 
+/* ---------- shortcut list: the shared ? / Ctrl+/ window (../ff-a11y.js), from the key handler above ---------- */
+if(window.FFKeys) FFKeys.set(['이동과 선택',['← ↑ → ↓','한 칸 이동 (Shift: 범위 넓히기)'],['Ctrl + 방향키','데이터 끝으로 이동'],['Home / PageUp / PageDown','줄 맨 앞 / 한 화면 위 / 한 화면 아래'],['Ctrl + Home','A1로 이동'],['Ctrl + A','모두 선택'],
+  '칸 편집과 복사',['F2 · 더블클릭','칸 고치기'],['Enter · Tab','입력 확정 후 아래 · 오른쪽으로'],['Esc','입력 취소'],['Delete','선택한 칸 지우기'],['Ctrl + Z / Y','실행 취소 / 다시 실행'],['Ctrl + C / X / V','복사 / 잘라내기 / 붙여넣기'],['Ctrl + D','위 칸 내용을 아래로 채우기'],['Ctrl + B / I','굵게 / 기울임'],['Ctrl + U','밑줄'],['Ctrl + 5','취소선'],['Ctrl + F · Ctrl + H','찾기와 바꾸기'],['Ctrl + ;','오늘 날짜 넣기 (Shift: 날짜와 시각)'],['Alt + =','자동 합계'],['Ctrl + Shift + L','필터 켜기 · 열 필터 열기'],
+  '파일',['Ctrl + S','지금 저장'],['Ctrl + P','인쇄 (PDF 저장)'],['? · Ctrl + /','이 창 열기'],['Ctrl + K','기능 찾기'],
+  '수식 쓰기',['=SU…','함수 이름을 치면 후보가 떠요. Tab으로 고르기']]);
 /* ---------- pointer ---------- */
 var drag=null, down=null;
 function cellFromEl(el){ var td=el&&el.closest&&el.closest('#gbody td'); if(!td) return null; return {r:td.parentNode.sectionRowIndex,c:td.cellIndex-1,td:td}; }
@@ -690,7 +695,7 @@ function cmd(n){
     case 'sortD': return sortSel(false);
     case 'find': return fOpen();
     case 'print': closeMenus(); return setTimeout(function(){ window.print(); },60);
-    case 'keys': return openDlg('keyDlg');
+    case 'keys': if(window.FFKeys) FFKeys.open(); return;
     case 'viz': if(window.FSViz) window.FSViz.open(); return;
     case 'ai': if(window.FSAI) window.FSAI.open(); return;
     case 'chart': openDrawer(); if(!(sel.r1===sel.r2&&sel.c1===sel.c2)||(!sh.charts.length&&region(act.r,act.c))) addChart(); return;

@@ -482,6 +482,8 @@ document.addEventListener('keydown',function(e){
   else if((e.key==='r'||e.key==='R')&&cur){ $('resetBtn').click(); }
   else if((e.key==='Enter'&&!(t&&t.tagName==='BUTTON'))&&cur){ record(); }
 });
+/* the shared shortcut window (? or Ctrl+/, ../ff-a11y.js): the same keys as the handler above */
+if(window.FFKeys) FFKeys.set([['스페이스','실험 재생 · 멈춤'],['R','처음으로 되돌리기'],['Enter','지금 값 기록하기'],['Esc','열린 창 닫기'],['? · Ctrl+/','이 단축키 목록']]);
 
 /* ---------- start ---------- */
 function start(){

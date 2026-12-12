@@ -383,6 +383,10 @@
       else if (kl === 'r') { e.preventDefault(); UI.enterRest(); }
       else if (/^[a-g]$/.test(kl)) { e.preventDefault(); UI.enterLetter(kl, e.shiftKey); }
     });
+    /* the shared shortcut window (? or Ctrl+/, ../ff-a11y.js): the same keys as the handler above */
+    if (window.FFKeys) FFKeys.set(['음표 넣기', ['A–G', '그 음 넣기 (Shift: 화음에 쌓기)'], ['1–7', '음표 길이 (1 = 64분음표 … 7 = 온음표)'], ['.', '점음표'], ['R', '쉼표'], ['T', '붙임줄'], ['↑ ↓', '반음 올리기 · 내리기'], ['Ctrl+↑ · Ctrl+↓', '한 옥타브 올리기 · 내리기'],
+      '고르기와 이동', ['← →', '이전 · 다음 음표 (Shift: 고르는 범위 넓히기)'], ['PageUp · PageDown', '위 · 아래 파트로'], ['Esc', '고르기 해제'], ['스페이스', '재생 · 멈춤'],
+      '편집', ['Ctrl+Z · Ctrl+Shift+Z · Ctrl+Y', '되돌리기 · 다시 하기'], ['Ctrl+C · Ctrl+X · Ctrl+V', '복사 · 잘라내기 · 붙이기'], ['Delete · Backspace', '고른 음표 지우기'], ['? · Ctrl+/', '이 단축키 목록']]);
   }
 
   /* ================= playback ================= */

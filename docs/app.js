@@ -456,6 +456,9 @@ document.addEventListener('keydown',function(e){ var k=e.key.toLowerCase(), m=e.
   else if((e.key===']'||e.key==='[')&&document.activeElement===page){ e.preventDefault(); stepSize(e.key===']'?1:-1); }
   else if(document.activeElement===page&&(k==='b'||k==='i'||k==='u')){ e.preventDefault(); exec({b:'bold',i:'italic',u:'underline'}[k]); }
   else if(document.activeElement===page&&e.altKey&&/^[123]$/.test(e.key)){ e.preventDefault(); exec('formatBlock','<h'+e.key+'>'); } });
+/* the shared shortcut window (Ctrl+/ anywhere, ? outside the page; ../ff-a11y.js): the same keys as the handlers above */
+if(window.FFKeys) FFKeys.set(['글자',['Ctrl+B · Ctrl+I · Ctrl+U','굵게 · 기울임 · 밑줄'],['Ctrl+] · Ctrl+[','글자 크게 · 작게'],['Ctrl+Alt+1 · 2 · 3','제목 1 · 2 · 3'],['Ctrl+K','링크 넣기'],['Tab · Shift+Tab','들여쓰기 · 내어쓰기 (표에서는 다음 · 이전 칸)'],['Ctrl+Enter','쪽 나누기'],
+  '문서',['Ctrl+Z · Ctrl+Shift+Z · Ctrl+Y','되돌리기 · 다시 하기'],['Ctrl+F','찾기'],['Ctrl+H','찾아 바꾸기'],['Ctrl+S','지금 저장'],['Ctrl+P','PDF로 내보내기'],['Delete','고른 그림 지우기'],['Esc','메뉴 · 창 닫기'],['? · Ctrl+/','이 단축키 목록 (글 쓰는 중에는 Ctrl+/)']]);
 
 /* ---------- counts ---------- */
 /* a page is as tall as the paper; when the text fills it, the editor grows by one more page and a line marks where each page ends */

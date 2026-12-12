@@ -386,6 +386,10 @@ function ui(){ $('runBtn').hidden=running; $('stopBtn').hidden=!running; }
 $('runBtn').onclick=run; $('stopBtn').onclick=stop;
 document.addEventListener('keydown',function(e){ if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){ e.preventDefault(); run(); } else if(e.key==='Escape'){ closeMenus(); if(running) stop(); }
   else if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){ e.preventDefault(); saveNow(); toast('저장했어요'); } });
+/* the shared shortcut window (Ctrl+/ anywhere, ? outside the editor; ../ff-a11y.js): the same keys as the handlers in this file */
+if(window.FFKeys) FFKeys.set(['실행',['Ctrl+Enter','코드 실행'],['Esc','실행 멈추기 · 메뉴 닫기'],['Ctrl+S','지금 저장'],
+  '편집',['Tab · Shift+Tab','들여쓰기 · 내어쓰기 (자동 완성 목록이 떠 있으면 Tab은 후보 넣기)'],['Ctrl+Space','자동 완성 보기'],['Enter','줄 바꾸고 들여쓰기 맞추기'],['( [ { " \'','짝 괄호 · 따옴표 같이 넣기'],
+  '찾기',['Ctrl+F','찾기'],['Enter · Shift+Enter','(찾기 칸) 다음 · 이전'],['F3 · Shift+F3','다음 · 이전 찾기'],['? · Ctrl+/','이 단축키 목록 (글 쓰는 중에는 Ctrl+/)']]);
 
 /* ---------- AI: what does this error mean? ---------- */
 var LANGN={ko:'Korean',en:'English',es:'Spanish',fr:'French',de:'German',ja:'Japanese',zh:'Chinese',pt:'Portuguese',ru:'Russian',tr:'Turkish',it:'Italian',pl:'Polish',ar:'Arabic'};

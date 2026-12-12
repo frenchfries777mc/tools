@@ -1176,7 +1176,7 @@ function panel(){ symBar(); stage.classList.toggle('ol',!!st.outline);
       +(doc.guides||[]).map(function(q,i){ return '<div class="row"><label>'+(q.v==='x'?'세로 선 X':'가로 선 Y')+'</label><input type="number" step="1" data-gi="'+i+'" value="'+f(q.p)+'"><button class="tbtn" data-gdel="'+i+'">✕</button></div>'; }).join('')
       +'<div class="btns"><button class="tbtn" data-a="gaddv">세로 가이드 추가</button><button class="tbtn" data-a="gaddh">가로 가이드 추가</button><button class="tbtn" data-a="gsel">고른 도형 가장자리에</button><button class="tbtn" data-a="gclr">가이드 모두 지우기</button></div><div class="note">도형을 옮길 때 가이드에도 달라붙어요.</div></div>';
     h+=tplUI()+snapUI();
-    h+='<div class="sec"><h4>보기</h4><div class="btns"><button class="tbtn" data-a="zsel">고른 도형에 맞춤</button><button class="tbtn" data-a="zfit">화면에 맞춤</button><button class="tbtn" data-a="z100">100%</button></div><label class="chk"><input type="checkbox" data-k="outline"'+(st.outline?' checked':'')+'> 윤곽선만 보기 (색 없이 선만, 그림은 흐리게)</label><div class="note">보기만 바뀌고 그림이나 내보내기에는 영향이 없어요.</div></div><div class="sec"><h4>단축키</h4><div class="note" style="line-height:1.7">Ctrl+Z 되돌리기 · Ctrl+Y 다시 · Ctrl+C/X/V 복사·잘라내기·붙이기 (Shift+V 제자리) · Ctrl+D 복제 · Ctrl+A 모두 · Ctrl+G 묶기 · Ctrl+[ ] 한 칸 뒤·앞 (Shift: 맨 뒤·앞) · Ctrl+0 화면에 맞춤 · Ctrl+1 100% · Ctrl +/− 확대·축소 · 스페이스 누르고 끌기 화면 옮기기 · 방향키 1px (Shift 10px) · V 고르기 · B 붓 · P 자유 선 · L 직선 · R 네모 · O 원 · T 글자 · Delete 지우기</div></div><div class="sec"><div class="btns"><button class="tbtn" id="cvCrop">캔버스를 그림 크기에 맞추기</button></div><button class="tbtn" id="bClear">모두 지우고 새로 시작</button></div>';
+    h+='<div class="sec"><h4>보기</h4><div class="btns"><button class="tbtn" data-a="zsel">고른 도형에 맞춤</button><button class="tbtn" data-a="zfit">화면에 맞춤</button><button class="tbtn" data-a="z100">100%</button></div><label class="chk"><input type="checkbox" data-k="outline"'+(st.outline?' checked':'')+'> 윤곽선만 보기 (색 없이 선만, 그림은 흐리게)</label><div class="note">보기만 바뀌고 그림이나 내보내기에는 영향이 없어요.</div></div><div class="sec"><h4>단축키</h4><button class="tbtn" type="button" data-ffkeys>단축키 모두 보기 (?)</button></div><div class="sec"><div class="btns"><button class="tbtn" id="cvCrop">캔버스를 그림 크기에 맞추기</button></div><button class="tbtn" id="bClear">모두 지우고 새로 시작</button></div>';
   }
   b.innerHTML=h;
 }
@@ -1355,6 +1355,10 @@ document.addEventListener('keydown',function(e){
   var map={b:'brush',n:'node',v:'sel',h:'hand',p:'pen',l:'line',r:'rect',o:'ellipse',g:'poly',s:'star',t:'text',e:'erase'};
   if(!ctrl&&map[k]) setTool(map[k]);
 });
+/* the shared shortcut window (? or Ctrl+/, ../ff-a11y.js): the same keys as the handler above */
+if(window.FFKeys) FFKeys.set(['도구',['V','고르기'],['H','화면 옮기기'],['P','자유 선'],['L','직선'],['B','붓'],['R','네모'],['O','원'],['G','다각형'],['S','별'],['N','점 고치기'],['T','글자'],['E','지우개'],
+  '편집',['Ctrl+Z · Ctrl+Shift+Z · Ctrl+Y','되돌리기 · 다시 하기'],['Ctrl+C · Ctrl+X · Ctrl+V','복사 · 잘라내기 · 붙이기 (Ctrl+Shift+V: 제자리)'],['Ctrl+D','복제'],['Ctrl+A','모두 고르기'],['Ctrl+G · Ctrl+Shift+G','묶기 · 풀기'],['Ctrl+] · Ctrl+[','한 칸 앞으로 · 뒤로 (Shift: 맨 앞 · 맨 뒤)'],['← ↑ → ↓','고른 도형 1px 옮기기 (Shift: 10px)'],['Delete · Backspace','고른 도형 지우기'],['Esc','고르기 해제'],['Enter','곡선 · 펜 그리기 끝내기'],['Ctrl+Enter','글자 입력 끝내기'],
+  '보기',['Ctrl+0','화면에 맞춤'],['Ctrl+1','100%로 보기'],['Ctrl+= · Ctrl+-','확대 · 축소'],['스페이스 + 끌기','화면 옮기기'],['? · Ctrl+/','이 단축키 목록']]);
 window.addEventListener('resize',function(){ drawOv(); drawRulers(); });
 desk.addEventListener('scroll',drawRulers); $('rh').addEventListener('pointerdown',function(e){ rulerDrag(e,'y'); }); $('rv').addEventListener('pointerdown',function(e){ rulerDrag(e,'x'); });
 
