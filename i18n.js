@@ -121,9 +121,3 @@ add({"서버에 연결할 수 없어요. 저장하려면 연결부터 확인해 
   window.FFT={lang:lang, add:add, T:T, F:F, walk:walk};
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
 })();
-/* Taloric에게 묻기: 글을 고르면 버튼이 떠요 (games/ff-lang.js 와 같은 규칙). 키 입력(claude-key)·로그인 화면과 액자(iframe) 안에서는 안 붙어요. 끄기: TaloricAskButton.setEnabled(false) */
-(function(){ try{
-  if(window.__ffTaloric||window.top!==window||!/^(.+\.)?frenchfries777\.com$/.test(location.hostname)||/^apps\./.test(location.hostname)) return;
-  if(/(^|\/)(log-in|oauth|claude-key|play)(\/|$)/.test(location.pathname)) return;
-  window.__ffTaloric=1; var s=document.createElement('script'); s.src='https://taloric.frenchfries777.com/embed/ask-taloric.js'; s.defer=true; (document.head||document.documentElement).appendChild(s);
-}catch(e){} })();
