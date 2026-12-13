@@ -48,3 +48,12 @@
 2. 변수는 안 넣어도 돼요. 바꾸고 싶을 때만 Worker 설정의 변수로 넣어요(위 목록은 `worker.js` 맨 위 주석).
 3. `worker.js`를 ff-ai Worker에 올려요(대시보드에 붙여 넣기, 또는 `wrangler deploy`).
 4. 시험: `node server/ff-ai/worker.test.mjs`
+
+## 사진 읽기 (photo.read)
+
+Taloric 이 붙인 사진을 Haiku 가 글로 옮겨 주는 작업이에요(사진을 못 보는 모델과 이어 묻기에 글을 넘겨요).
+
+- 요청: `{ "task": "photo.read", "prompt": "사용자 질문(선택)", "images": [{ "media_type": "image/jpeg", "data": "<base64>" }] }` 사진 1~4장, JPEG/PNG/WebP/GIF, 한 장 base64 100만 글자 이하, 본문 4.5MB 이하.
+- 사진은 저장하지 않아요. 비용은 다른 작업과 같은 사람별 몫에서 깎이고, 사진 한 장을 1,600토큰으로 쳐서 먼저 잡아 둬요. 답은 1,500토큰까지(생각 없음).
+- 한도: **계정당 30분에 10번**(로그인 안 했으면 IP 기준, D1 표 `ai_photo`를 처음 쓸 때 스스로 만들어요), IP 당 분당 6번. 넘으면 429 `photo`예요. agent.step 의 이미지 거절은 그대로예요(사진은 이 작업으로만 받아요).
+- 시험: `photoCheck` 는 `node server/ff-ai/worker.test.mjs`.
