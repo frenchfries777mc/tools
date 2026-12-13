@@ -1,5 +1,5 @@
 // node server/ff-ai/worker.test.mjs  (할당량 계산 시험. 네트워크·D1 없이 순수 함수만 봐요)
-import { config, daysLeft, pool, share, plan, verdict } from './worker.js';
+import { config, daysLeft, pool, share, plan, verdict, photoCheck } from './worker.js';
 let ok = 0, bad = 0; const t = (n, c) => { if (c) ok++; else { bad++; console.log('FAIL', n); } };
 const near = (a, b, e = 1e-6) => Math.abs(a - b) <= e;
 const c = config({}), D = 1e6;
@@ -50,4 +50,14 @@ t('sybil dilution floor', plan(c, S({ nu: 5000 }), 0).share === c.floor);
 // 환경 변수로 조절
 const c2 = config({ DAILY_USD: '5', USER_MAX_USD: '1', ANON_WEIGHT: '0.5', SURGE: '0.5', MONTH_USD: 'x' });
 t('env', c2.dayMax === 5 * D && c2.userMax === D && c2.anonW === 0.5 && c2.surge === 1 && c2.month === 90 * D);
+// photo.read 요청 검사: 사진 1~4장, 정해진 형식과 크기만, 질문은 선택
+const B64 = 'A'.repeat(100), IMG = { media_type: 'image/jpeg', data: B64 };
+const pc = photoCheck({ task: 'photo.read', prompt: ' 이거 뭐야 ', images: [IMG, { media_type: 'image/png', data: B64 }] });
+t('photo ok', pc.ok && pc.messages.length === 1 && pc.messages[0].content.filter((x) => x.type === 'image').length === 2 && pc.chars === 5 + 2 * 3200);
+t('photo no question', photoCheck({ images: [IMG] }).ok);
+t('photo none', photoCheck({ images: [] }).status === 400 && photoCheck({}).status === 400 && photoCheck(null).status === 400);
+t('photo 5 images', photoCheck({ images: [IMG, IMG, IMG, IMG, IMG] }).status === 413);
+t('photo bad type', photoCheck({ images: [{ media_type: 'image/svg+xml', data: B64 }] }).status === 400 && photoCheck({ images: [{ media_type: 'image/png', data: '<x>' }] }).status === 400);
+t('photo too big', photoCheck({ images: [{ media_type: 'image/png', data: 'A'.repeat(1000001) }] }).status === 413);
+t('photo extra keys dropped', JSON.stringify(photoCheck({ images: [{ media_type: 'image/png', data: B64, cache_control: { type: 'ephemeral' } }] }).messages).indexOf('cache_control') < 0);
 console.log(bad ? bad + ' failed' : 'ok ' + ok); process.exit(bad ? 1 : 0);
