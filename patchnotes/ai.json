@@ -3,6 +3,28 @@
  "name": "자체 AI (FF777)",
  "notes": [
   {
+   "date": "2026-12-14",
+   "build": "v75",
+   "title": "사이트 안내가 최신 소식을 더 잘 찾아요",
+   "items": [
+    "\"최근 업데이트\" 같은 질문에 가장 새 패치노트로 답해요",
+    "\"어떤 프로그램이 있어?\" 같은 목록 질문에 빠짐없이 답해요",
+    "목록이 6시간마다 저절로 새로 만들어져요",
+    "한국어로 물으면 한국어로 답해요"
+   ],
+   "tr": {
+    "en": {
+     "title": "The site guide finds the latest news better",
+     "items": [
+      "Questions like \"latest update\" are answered from the newest patch note",
+      "List questions like \"which programs are there?\" now get the full list",
+      "The search index now rebuilds itself every 6 hours",
+      "Questions in Korean are answered in Korean"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-11-28",
    "build": "v74",
    "title": "AI 체험을 Claude 사이트 안내로",

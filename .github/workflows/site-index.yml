@@ -1,0 +1,51 @@
+# AI 체험(ai-chat/)이 사이트 질문에 답할 때 찾아보는 "사이트 자료 목록"을 스스로 새로 만들어요. 사람이 할 일은 없어요.
+# tools·games·educations 의 소개 글과 패치노트를 모아 site-index 가지의 site-index.json 으로 올려요 (main 은 건드리지 않아요).
+# ff-ai Worker(site.ask)가 이 가지의 파일과 ai-chat/site-index.json 중 더 새것을 써요. 만드는 법: ai-chat/build-site-index.mjs
+name: Refresh site index
+
+on:
+  schedule:
+    - cron: '20 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'patchnotes/**'
+      - 'patchnotes*.json'
+      - 'ai-chat/build-site-index.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-index
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Get games and educations (public repositories)
+        run: |
+          git clone -q --depth 1 https://github.com/frenchfries777mc/games.git "$RUNNER_TEMP/games"
+          git clone -q --depth 1 https://github.com/frenchfries777mc/educations.git "$RUNNER_TEMP/educations"
+      - name: Build the list
+        run: node ai-chat/build-site-index.mjs --games "$RUNNER_TEMP/games" --educations "$RUNNER_TEMP/educations"
+      - name: Check it
+        run: |
+          node -e "const j=JSON.parse(require('fs').readFileSync('ai-chat/site-index.json','utf8')); if(!(j.docs.length>1000)) { console.error('too few docs', j.docs.length); process.exit(1); } console.log('docs', j.docs.length, 'built', j.built)"
+      - name: Publish on the site-index branch
+        run: |
+          cp ai-chat/site-index.json "$RUNNER_TEMP/site-index.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan site-index
+          git rm -rf -q .
+          cp "$RUNNER_TEMP/site-index.json" site-index.json
+          git add site-index.json
+          git commit -q -m "사이트 자료 목록 $(date -u +%FT%TZ)"
+          git push -q -f origin HEAD:site-index

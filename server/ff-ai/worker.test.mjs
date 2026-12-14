@@ -1,5 +1,5 @@
 // node server/ff-ai/worker.test.mjs  (할당량 계산 시험. 네트워크·D1 없이 순수 함수만 봐요)
-import { config, daysLeft, pool, share, plan, verdict, photoCheck } from './worker.js';
+import { config, daysLeft, pool, share, plan, verdict, photoCheck, siteBuild, sitePick, siteLoad, siteReset } from './worker.js';
 let ok = 0, bad = 0; const t = (n, c) => { if (c) ok++; else { bad++; console.log('FAIL', n); } };
 const near = (a, b, e = 1e-6) => Math.abs(a - b) <= e;
 const c = config({}), D = 1e6;
@@ -60,4 +60,62 @@ t('photo 5 images', photoCheck({ images: [IMG, IMG, IMG, IMG, IMG] }).status ===
 t('photo bad type', photoCheck({ images: [{ media_type: 'image/svg+xml', data: B64 }] }).status === 400 && photoCheck({ images: [{ media_type: 'image/png', data: '<x>' }] }).status === 400);
 t('photo too big', photoCheck({ images: [{ media_type: 'image/png', data: 'A'.repeat(1000001) }] }).status === 413);
 t('photo extra keys dropped', JSON.stringify(photoCheck({ images: [{ media_type: 'image/png', data: B64, cache_control: { type: 'ephemeral' } }] }).messages).indexOf('cache_control') < 0);
+
+// ---------------------------------------------------------------------------------------------
+// 사이트 자료 찾기 (site.ask): 최근 질문은 새 날짜순, 목록은 새것 쪽을 쓰고, 못 받으면 전에 받은 걸 써요
+// ---------------------------------------------------------------------------------------------
+const note = (d, n, x) => ({ t: '비콘폴 업데이트 b' + n + ' (' + d + ') ' + x, u: '/games/beaconfall/', x: '업데이트 b' + n + ': ' + x, d, n });
+const IDX = { built: '2026-12-14', docs: [
+  { t: 'Beaconfall (비콘폴) (게임 소개)', u: '/games/beaconfall/', x: '비콘폴은 바다 위 섬을 탐험하는 멀티플레이 서바이벌 게임이에요', k: 1 },
+  note('2026-11-02', 153, '멀리 있는 컨베이어 벨트가 안 부서지던 문제를 고쳤어요'),
+  note('2026-12-06', 272, '스킨 상점에 새 스킨 12종을 더했어요'), note('2026-12-06', 273, '산 스킨이 사라지던 문제를 고쳤어요'),
+  note('2026-12-12', 274, '기차를 직접 만들어요'),
+  { t: '스틱세움 업데이트 b9 (2026-12-13) 새 캐릭터', u: '/games/stickseum/', x: '업데이트 b9: 새 캐릭터를 더했어요', d: '2026-12-13', n: 9 },
+  { t: '스틱세움 업데이트 b1 (2026-11-07) 첫 공개', u: '/games/stickseum/', x: '업데이트 b1: 스틱세움 첫 공개', d: '2026-11-07', n: 1 }
+] };
+const ix = siteBuild(IDX);
+t('recent: newest note first', sitePick(ix, '비콘폴 최근 업데이트가 뭐야?', 5).filter((x) => x.d)[0].n === 274);
+t('recent: newest first order', sitePick(ix, '비콘폴 최근 업데이트가 뭐야?', 5).filter((x) => x.u.includes('beacon') && x.d).map((x) => x.n).join() === '274,273,272,153');
+t('recent: intro stays in front', sitePick(ix, '비콘폴 최신 업데이트', 5)[0].k === 1);
+t('recent: other program not mixed in', sitePick(ix, '비콘폴 최근 업데이트가 뭐야?', 5).every((x) => !x.u.includes('stickseum')));
+t('recent: no name -> newest on the site', sitePick(ix, '최근 업데이트 알려줘', 3).filter((x) => x.d)[0].d === '2026-12-13');
+t('recent: k limit', sitePick(ix, '비콘폴 최근 업데이트가 뭐야?', 2).length === 2);
+t('not recent: plain relevance, no reorder', sitePick(ix, '컨베이어 벨트 문제', 3)[0].n === 153);
+t('recent word in english', sitePick(ix, 'beaconfall latest 업데이트', 5).filter((x) => x.d)[0].n === 274);
+// 목록 받기
+const J = (j) => new Response(JSON.stringify(j), { headers: { 'content-type': 'application/json' } });
+const real = globalThis.fetch, A = 'raw.githubusercontent.com';
+const mk = (auto, site) => async (u) => { u = String(u); const v = u.includes(A) ? auto : site; if (v === 'down') throw new Error('net'); return v === 404 ? new Response('no', { status: 404 }) : J(v); };
+siteReset(); globalThis.fetch = mk({ built: '2026-12-14', docs: [note('2026-12-12', 274, 'auto')] }, { built: '2026-11-28', docs: [note('2026-11-02', 153, 'site')] });
+t('load: newer built wins (auto)', (await siteLoad({})).docs[0].x.includes('auto'));
+siteReset(); globalThis.fetch = mk({ built: '2026-11-01', docs: [note('2026-11-02', 153, 'auto')] }, { built: '2026-12-14', docs: [note('2026-12-12', 274, 'site')] });
+t('load: newer built wins (site)', (await siteLoad({})).docs[0].x.includes('site'));
+siteReset(); globalThis.fetch = mk(404, { built: '2026-11-28', docs: [note('2026-11-02', 153, 'site')] });
+t('load: auto missing -> site', (await siteLoad({})).docs[0].x.includes('site'));
+siteReset(); globalThis.fetch = mk('down', 404);
+let threw = false; try { await siteLoad({}); } catch (e) { threw = e.message === 'index'; }
+t('load: both down and nothing before -> index error', threw);
+siteReset(); globalThis.fetch = mk({ built: '2026-12-14', docs: [note('2026-12-12', 274, 'auto')] }, 404);
+const first = await siteLoad({}); globalThis.fetch = mk('down', 'down');
+const realNow = Date.now; Date.now = () => realNow() + 40 * 60 * 1000;   // 30분이 지나서 다시 받아야 하는데 둘 다 안 될 때
+const again = await siteLoad({}); Date.now = realNow;
+t('load: keeps the old list when refresh fails', again === first);
+siteReset(); let asked = [];
+globalThis.fetch = async (u) => { asked.push(String(u)); return J({ built: '2026-12-14', docs: [note('2026-12-12', 274, 'env')] }); };
+await siteLoad({ SITE_INDEX: 'https://example.test/i.json' }); t('load: SITE_INDEX env used alone', asked.length === 1 && asked[0] === 'https://example.test/i.json');
+globalThis.fetch = real;
+
+// 실제 목록(ai-chat/site-index.json)으로도: 이름을 붙여 "최근"을 물으면 그 프로그램의 가장 새 패치노트가 들어와야 해요
+import fs from 'node:fs';
+const real2 = JSON.parse(fs.readFileSync(new URL('../../ai-chat/site-index.json', import.meta.url), 'utf8')), rix = siteBuild(real2);
+for (const [q, u] of [['비콘폴 최근 업데이트가 뭐야?', '/games/beaconfall/'], ['스틱세움 최신 업데이트', '/games/stickseum/'], ['Fry Sheet 최근 바뀐 거', '/tools/sheet/']]) {
+  const own = real2.docs.filter((d) => d.d && d.u === u).sort((a, b) => (a.d === b.d ? (b.n || 0) - (a.n || 0) : a.d < b.d ? 1 : -1));
+  const got = sitePick(rix, q, 5);
+  t('real index recent: ' + q, own.length > 0 && got.some((d) => d === own[0] || (d.t === own[0].t)));
+}
+const tl = sitePick(rix, 'Tools에 어떤 프로그램들이 있어?', 5), gl = sitePick(rix, '이 사이트에는 어떤 게임이 있어?', 5);
+t('list: Tools question gives all tool intros', tl.length >= 10 && tl.every((d) => d.k) && tl.some((d) => d.u === '/tools/sheet/') && tl.every((d) => d.x.length <= 220));
+t('list: games question gives many intros', gl.length >= 8 && gl.every((d) => d.k));
+t('list: normal question unaffected', sitePick(rix, '비콘폴에 어떤 보스가 있어?', 5).length === 5);
+t('real index has dates', real2.docs.filter((d) => d.d).length > 1000);
 console.log(bad ? bad + ' failed' : 'ok ' + ok); process.exit(bad ? 1 : 0);

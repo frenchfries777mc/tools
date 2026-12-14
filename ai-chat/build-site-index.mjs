@@ -46,10 +46,14 @@ for (const site of SITES) {
     const slug = j.program || (rel.length > 1 && rel[0] !== 'patchnotes' ? rel[0] : '');
     for (const n of notes) {
       if (!n || !n.title) continue;
-      docs.push({ t: prog + nm(slug) + ' 업데이트 ' + [n.build, n.ver].filter(Boolean).join(' ') + ' (' + (n.date || '') + ') ' + n.title, u: site.base + (slug ? slug + '/' : ''), x: clip((n.title || '') + ': ' + (n.items || []).join(' / ')) });
+      const doc = { t: prog + nm(slug) + ' 업데이트 ' + [n.build, n.ver].filter(Boolean).join(' ') + ' (' + (n.date || '') + ') ' + n.title, u: site.base + (slug ? slug + '/' : ''), x: clip((n.title || '') + ': ' + (n.items || []).join(' / ')) };
+      if (/^\d{4}-\d{2}-\d{2}$/.test(n.date || '')) { doc.d = n.date; const bn = parseInt((/(\d+)\D*$/.exec(String(n.build || '')) || [])[1], 10); if (bn) doc.n = bn; }  /* 'v0.8 b274' -> 274 */   // d: 날짜, n: 빌드 번호 (최근 것을 고를 때 써요)
+      docs.push(doc);
     }
   }
 }
 const out = path.join(here, 'site-index.json');
-fs.writeFileSync(out, JSON.stringify({ v: 1, built: new Date().toISOString().slice(0, 10), docs }));
+let built = new Date().toISOString().slice(0, 10);
+try { const old = JSON.parse(fs.readFileSync(out, 'utf8')); if (JSON.stringify(old.docs) === JSON.stringify(docs)) built = old.built; } catch (e) { /* 처음이에요 */ }   // 내용이 같으면 날짜도 그대로 (쓸데없는 변경을 안 만들어요)
+fs.writeFileSync(out, JSON.stringify({ v: 1, built, docs }));
 console.log('자료', docs.length, '개,', (fs.statSync(out).size / 1024).toFixed(0) + 'KB →', out);
