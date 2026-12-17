@@ -17,51 +17,51 @@
      ]
     },
     "es": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "El asistente de IA de Fry Code ahora responde con Taloric, y Enter envía",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "Tu pregunta sale del cuadro al enviarla y se queda en la conversación. Pulsa Shift+Enter para cambiar de línea. También lee tu código y el resultado de la ejecución"
      ]
     },
     "fr": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "L'assistant IA de Fry Code répond maintenant avec Taloric, et Entrée envoie",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "Votre question quitte la zone de saisie une fois envoyée et reste dans la conversation. Appuyez sur Maj+Entrée pour un saut de ligne. Il lit aussi votre code et le résultat de l'exécution"
      ]
     },
     "de": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "Der KI-Helfer von Fry Code antwortet jetzt mit Taloric, und Enter sendet",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "Deine Frage verschwindet nach dem Senden aus dem Eingabefeld und bleibt im Gespräch. Für einen Zeilenumbruch drücke Umschalt+Enter. Er liest auch deinen Code und die Ausgabe des Laufs"
      ]
     },
     "ja": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "Fry CodeのAIヘルパーはTaloricで答え、Enterで送信できます",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "質問は送ると入力欄から消えて、会話に残ります。改行するにはShift+Enterを押します。コードと実行結果も一緒に見て答えます"
      ]
     },
     "zh": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "Fry Code 的 AI 助手现在由 Taloric 回答，按 Enter 即可发送",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "发送后问题会从输入框消失，并留在对话中。按 Shift+Enter 换行。回答时也会参考你的代码和运行结果"
      ]
     },
     "pt": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "O assistente de IA do Fry Code agora responde com o Taloric, e Enter envia",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "Sua pergunta sai da caixa ao ser enviada e fica na conversa. Pressione Shift+Enter para quebrar a linha. Ele também lê seu código e o resultado da execução"
      ]
     },
     "ru": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "ИИ-помощник Fry Code теперь отвечает через Taloric, а Enter отправляет",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "После отправки вопрос исчезает из поля ввода и остаётся в переписке. Чтобы перенести строку, нажмите Shift+Enter. Ответ учитывает и ваш код, и результат запуска"
      ]
     },
     "tr": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "Fry Code'un yapay zekâ yardımcısı artık Taloric ile yanıtlıyor ve Enter ile gönderiliyor",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "Sorunuz gönderildiğinde kutudan çıkar ve sohbette kalır. Satır atlamak için Shift+Enter'a basın. Kodunuzu ve çalıştırma çıktısını da dikkate alarak yanıtlar"
      ]
     },
     "nw": {
@@ -77,21 +77,21 @@
      ]
     },
     "it": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "L'assistente IA di Fry Code ora risponde con Taloric, e Invio invia",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "La domanda esce dalla casella appena inviata e resta nella conversazione. Premi Maiusc+Invio per andare a capo. Legge anche il tuo codice e il risultato dell'esecuzione"
      ]
     },
     "pl": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "Asystent AI w Fry Code odpowiada teraz przez Taloric, a Enter wysyła",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "Pytanie znika z pola po wysłaniu i zostaje w rozmowie. Shift+Enter przenosi do nowej linii. Asystent czyta też twój kod i wynik uruchomienia"
      ]
     },
     "ar": {
-     "title": "Fry Code's AI helper now answers with Taloric, and Enter sends",
+     "title": "يجيب مساعد الذكاء الاصطناعي في Fry Code الآن عبر Taloric، ويُرسَل السؤال بالضغط على Enter",
      "items": [
-      "Your question leaves the box once sent and stays in the conversation. Press Shift+Enter for a new line. It reads your code and run output too"
+      "يختفي سؤالك من المربع بعد إرساله ويبقى في المحادثة. اضغط Shift+Enter لسطر جديد. ويقرأ أيضًا الكود ونتيجة التشغيل"
      ]
     }
    }
