@@ -1,5 +1,5 @@
 /* Block HTML: '모두의 그림' (v43). A drawing from '내 그림' can be shared to everyone; shared drawings are the last tab of the 🍎 오브젝트 picker.
-   Uses the shared Frenchfries777 account script (ff-auth.js, loaded only when needed) and its Supabase client, like teach/ does.
+   Uses the shared Frenchfries777 account script (ff-auth.js, loaded only when needed) and its Supabase client.
    Table: public.ff_shared_drawings, report function ff_shared_drawing_report (supabase-ff-shared-drawings.sql, run by the owner).
    Until that SQL has been run, the tab only says "준비 중이에요". */
 (function(){

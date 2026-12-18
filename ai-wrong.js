@@ -1,8 +1,7 @@
 /* "👎 틀렸어요" button for AI answers, shared by the tools.
    FFWrong.attach(host, {tool, question, answer}) puts the button at the end of `host` (one per host).
    Clicking it opens the site's own dialog (no native dialogs) where the person can type the right answer (optional).
-   The report is kept in this browser (localStorage 'ffai.wrong.v1', newest last, at most 200) and shows up on the
-   developer's teach/ page ("틀렸다고 눌린 답"). When the person is logged in (FFAuth from the games hub), the same report is also
+   The report is kept in this browser (localStorage 'ffai.wrong.v1', newest last, at most 200). When the person is logged in (FFAuth from the games hub), the same report is also
    sent to Supabase table ff_ai_wrong (supabase-ff-ai-wrong.sql); a failure there is ignored, the local copy stays.
    o.history (optional) = the turns before the answer, [{role:'user'|'assistant',content}], saved with the report (last 12 turns, 600 characters each)
    so the developer sees the whole conversation (ai-chat/). o.why (optional, set by the dialog) = why it was wrong: fact|tone|offtopic|repeat, saved as e.why / column reason (supabase-ff-ai-wrong-reason.sql). o.model (optional) = the model that wrote the answer, for pages that let people pick one (ai-chat/).

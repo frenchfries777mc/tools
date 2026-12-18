@@ -1,6 +1,6 @@
 /* Block HTML AI: describe a page in words and the AI builds (or changes) the blocks.
    It is given a catalog of every block in the toolbox, one example project and, when changing, the current blocks as XML.
-   Uses the shared ../ai.js (FFAI); the Tools-trained built-in AI gets the short prompt from ../ai-prompts.js (FFP). */
+   Uses the shared ../ai.js (FFAI); prompts come from ../ai-prompts.js (FFP). */
 (function(){
 'use strict';
 var T=FFT.T, F=FFT.F, $=function(id){ return document.getElementById(id); }, B=window.__bh, ws=B.ws;
@@ -61,10 +61,8 @@ var SYS=['You build web pages for the "Block HTML" editor (Blockly). Reply with 
 '- With PLAN: edit, return the whole changed project (all blocks), keeping what the person did not ask to change. With PLAN: new, return a fresh project.'].join('\n');
 function picList(){ var I=BH.IMGS, ids=Object.keys(I); return ids.length?ids.map(function(id){ return id+' = '+I[id].name; }).join('\n'):''; }
 function currentXML(){ var dom=Blockly.Xml.workspaceToDom(ws,true); return Blockly.Xml.domToText(dom); }
-function shortXML(){ return currentXML().replace(/ (x|y)="-?[\d.]+"/g,''); } // what the Tools-trained AI sees (no positions; blocks are arranged after loading)
 function hasWork(){ return ws.getAllBlocks(false).length>1; } // more than an empty page
 function buildPrompt(q,modify,prevErr,prevOut){
-  if(FFAI.isTuned()) return FFP.blocksPrompt(q,modify?shortXML():null)+(prevErr?'\n\nYour previous answer could not be loaded ('+prevErr+'). Previous answer:\n'+prevOut.slice(0,3000)+'\n\nFix it and reply again.':'');
   var local=FFAI.isLocal(), pics=picList(), p='Block catalog (type {shape} fields [inputs] // meaning):\n'+getCatalog(local)+'\n\n';
   if(!(local&&modify)) p+='Example project:\n'+B.examples[0].xml()+'\n\n';
   if(pics) p+='The person\'s pictures (use these ids in IMG fields):\n'+pics+'\n\n';
@@ -75,7 +73,7 @@ function buildPrompt(q,modify,prevErr,prevOut){
 }
 
 /* ---------- the AI writes a normal HTML page, which is then turned into blocks (html2blocks.js) ----------
-   The XML path below (check, repair) stays for train/check.js, which validates the training data with it. */
+   The XML path below (check, repair) is the older way and stays as it is. */
 var SYS_HTML=['You write one complete web page for a child who is learning to code. Reply with ONLY the HTML document inside one ```html code block, nothing else.',
 'Rules:',
 '- One file: <!DOCTYPE html>, <html>, <head> with <meta charset="UTF-8"> and a <title>, then <body>. No libraries, no external files, no images from the internet, no import.',
@@ -84,8 +82,7 @@ var SYS_HTML=['You write one complete web page for a child who is learning to co
 '- The page must work by itself the moment it opens, be small enough to read, and have no bugs: check that every id used in the script exists.',
 '- Write the visible text in the language of the request.',
 '- When a current page is given: if the request changes, adds to or fixes it, return the WHOLE changed page and keep everything the person did not ask to change; if the request asks for a different page, write a new one.'].join('\n');
-/* lectus 1.3 learned pages in the lean form (no helper block); the other models keep the full page */
-function currentHTML(){ var h=B.build(); return FFAI.isTuned()&&FFAI.model&&(FFAI.model()==='FF-Tools-4B'||FFAI.model()==='FF-Tools-8B')&&window.BHX&&BHX.lean?BHX.lean(h):h; }
+function currentHTML(){ var h=B.build(); return h; }
 function buildHTMLPrompt(q,modify,errText,lastOut){
   var p=modify?'Current page:\n```html\n'+currentHTML().slice(0,FFAI.isLocal()?6000:30000)+'\n```\n\nRequest: '+q:'Request: '+q;
   if(errText) p+='\n\nYour previous answer had a problem ('+errText+'). Previous answer:\n'+String(lastOut||'').slice(0,FFAI.isLocal()?3000:12000)+'\n\nReply with the whole corrected page in one ```html block.';
@@ -217,7 +214,7 @@ function runFull(q,modify,tries,errText,lastOut,fix,calm){
     }
   });
 }
-/* answers FF777 itself wrote that were run and checked (clicks, keys, results; train/eval run 39022723375): a short request for one of them gets that answer, anything else goes to the AI.
+/* stored example pages that were run and checked (clicks, keys, results): a short request for one of them gets that answer, anything else goes to the AI.
    More specific keys come first: "마우스를 올리면 색이 바뀌는 상자" must not hit 색깔 바뀌는 버튼. */
 var LIB=[['클릭 카운터',['클릭카운터','클릭 카운터','카운터','숫자올라가','숫자가올라가','clickcounter','counter']],['이름 인사',['이름인사','인사하']],
  ['숫자 맞히기',['숫자맞히','숫자맞추','업다운','updown','guessthenumber','numberguess']],['할 일 목록',['할일','투두','todo','to-do']],

@@ -1,6 +1,6 @@
 /* Fry Sheet AI: the =AI() cell function (answers cached in doc.ai by prompt) and the "AI" dialog
    (ask about a table, write a formula, make a table, make a chart). Uses the shared ../ai.js (FFAI) and the
-   short prompts in ../ai-prompts.js (FFP), which the Tools-trained built-in AI learned. */
+   short prompts in ../ai-prompts.js (FFP). */
 (function(){
 'use strict';
 var A=window.FSAPI, E=FSE, T=FFT.T, F=FFT.F, $=function(id){ return document.getElementById(id); };
@@ -132,7 +132,7 @@ function go(){
   if(mode==='calc') return calcGo(q,A.act());
   busy(true); out(''); $('aiActs').innerHTML=''; wrongFor(); rec=null;
   var t=mode==='table'?null:tableText(), a=A.act(), lang=FFT.lang||'ko', p;
-  if(mode==='ask') p=askC('sheet.ask',{onText:liveOut, facts:true, prose:true, question:q, system:FFP.askSys, prompt:FFP.askPrompt(t&&t.text,q)},{onText:liveOut, prose:true, maxTokens:900, system:FFP.askSys, prompt:FFP.askPrompt(t&&t.text,q)})
+  if(mode==='ask') p=askC('sheet.ask',{onText:liveOut, prose:true, question:q, system:FFP.askSys, prompt:FFP.askPrompt(t&&t.text,q)},{onText:liveOut, prose:true, maxTokens:900, system:FFP.askSys, prompt:FFP.askPrompt(t&&t.text,q)})
     .then(function(r){ lastAnswer=r.trim(); out('<div class="aiAns">'+esc(lastAnswer).replace(/\n/g,'<br>')+'</div>');
       $('aiActs').innerHTML='<button class="tbtn" id="aiPut">'+T('답을 칸에 넣기')+'</button>';
       $('aiPut').onclick=function(){ var g=t?t.g:null, r0=g?g.r2+2:a.r, c0=g?g.c1:a.c; A.pushUndo(); lastAnswer.split('\n').forEach(function(l,i){ A.setRaw(r0+i,c0,l); }); A.markAI(r0,c0,r0+lastAnswer.split('\n').length-1,c0); A.changed(); A.select(r0,c0); close(); }; });
@@ -141,7 +141,7 @@ function go(){
     if(tr){ busy(false); lastFormula=tr.f; out('<code class="aiF">'+esc(tr.f)+'</code><div class="aiEx">'+esc(T('번역은 수식 함수가 없어서 AI() 함수로 해요. 칸마다 AI가 번역해서 채워요.'))+'</div>');
       $('aiActs').innerHTML='<button class="tbtn pri" id="aiPut">'+F('{0}에 넣기',E.addr(a.r,a.c))+'</button>';
       $('aiPut').onclick=function(){ A.pushUndo(); A.setRaw(a.r,a.c,lastFormula); A.markAI(a.r,a.c,a.r,a.c); A.changed(); close(); }; wrongFor('sheet-formula',q,lastFormula); return; }
-    var fo={onText:liveOut, json:true, system:FFAI.isTuned()?FFP.formulaSys:FFP.formulaSys+' Use only these functions: '+fnList()+'. For translating, summarizing or classifying text use =AI("instruction", cell). If no formula can do the request, reply {"formula":"","explain":"why not, in one short sentence"}.',
+    var fo={onText:liveOut, json:true, system:FFP.formulaSys+' Use only these functions: '+fnList()+'. For translating, summarizing or classifying text use =AI("instruction", cell). If no formula can do the request, reply {"formula":"","explain":"why not, in one short sentence"}.',
       prompt:FFP.formulaPrompt(t&&t.text,E.addr(a.r,a.c),q)};
     p=askC('sheet.formula',fo,{onText:liveOut, json:true, maxTokens:500, system:FFP.formulaSys+' Use only these functions: '+fnList()+'. For translating, summarizing or classifying text use =AI("instruction", cell). If no formula can do the request, reply {"formula":"","explain":"why not, in one short sentence"}.', prompt:fo.prompt})
     .then(function(r){ var j=FFAI.parseJSON(r), f=String(j.formula||'').trim(); if(f&&f[0]!=='=') f='='+f;

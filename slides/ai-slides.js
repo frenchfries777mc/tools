@@ -65,7 +65,7 @@ function readAll(t){
 }
 
 /* ---------- prompts ---------- */
-/* the prompts live in ../ai-prompts.js (FFP), shared with the training data in train/ */
+/* the prompts live in ../ai-prompts.js (FFP) */
 function sysDeck(n){ return FFP.slidesDeckSys(n); }
 function topicText(o){ return FFP.slidesTopic(o); }
 var SYS_OUTLINE=FFP.slidesOutlineSys, SYS_FILL=FFP.slidesFillSys;

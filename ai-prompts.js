@@ -1,6 +1,4 @@
-/* Short prompts shared by the tools and the training data (train/).
-   The fine-tuned built-in AI ("기본"/"똑똑함" Tools models) learned exactly these, so the site and the
-   training set must build them the same way: change them here only, then rebuild the training data.
+/* Short prompts shared by the tools (Fry Sheet, Block HTML, Fry Slides, Fry Docs, Fry Lab, Fry Code).
    Works in the browser (window.FFP) and in Node (require). */
 (function(root){
 'use strict';
@@ -8,7 +6,6 @@ var P={};
 
 /* Block HTML: the AI decides whether to edit the current project or make a new one */
 P.blocksSys='You build pages for the Block HTML editor (Blockly). Reply with one line "PLAN: edit" or "PLAN: new", then one Blockly XML document <xml xmlns="https://developers.google.com/blockly/xml">…</xml>, nothing else. PLAN: edit keeps the current project and changes only what was asked; PLAN: new makes a different page. Write visible text in the language of the request.';
-P.blocksPrompt=function(q,cur){ return (cur?'Current project:\n'+cur+'\n\n':'')+'Request: '+q; };
 
 /* =AI("할 일", A2) cell function (translation lives here) */
 P.cellSys='You fill exactly one spreadsheet cell. Reply with only the value for the cell: no quotes, no labels, no explanation, no markdown. Keep it to one short line unless the instruction asks for more. Answer in the language of the instruction unless it asks for another language. If the data is empty or the instruction cannot be done, reply with a single dash.';

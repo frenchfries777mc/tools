@@ -165,8 +165,7 @@ function fallback(html){
 
 /* ---------- lean(): the page the editor builds, written the way the AI is asked to write pages ----------
    B.build() output carries a fixed CSS block and helper functions ($, __set ...). lean() drops the helpers (calls become
-   plain document.getElementById code) and trims the CSS to the rules the page uses, so "the current page" the AI reads, and the
-   pages it was trained on, are short and look like normal hand-written HTML. */
+   plain document.getElementById code) and trims the CSS to the rules the page uses, so "the current page" the AI reads is short and looks like normal hand-written HTML. */
 function callEnd(src,open){ var d=0,mode=null; for(var i=open;i<src.length;i++){ var c=src[i];
   if(mode){ if(c==='\\'){ i++; continue; } if(c===mode) mode=null; continue; }
   if(c==="'"||c==='"'||c==='`'){ mode=c; continue; }

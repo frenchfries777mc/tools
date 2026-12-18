@@ -38,8 +38,5 @@ The following are not Frenchfries777's works and stay under their own licenses.
   - PptxGenJS (slides/lib/): MIT (slides/lib/pptxgen.LICENSE.txt)
   - WebLLM, Anthropic SDK (lib/): 각 LICENSE.txt
   - Google Fonts, Supabase JS: 각자의 라이선스, 웹에서 불러옴
-  - AI 모델 FF777 (tarius, lectus): Qwen3(Alibaba Cloud, Apache License 2.0)를 바탕으로
-    Frenchfries777이 추가 학습했습니다. Qwen3 원본 부분은 Apache 2.0을 따르고,
-    추가 학습한 부분과 학습 자료(train/)는 CC BY-NC-ND 4.0입니다.
-    FF777 models are fine-tuned from Qwen3 (Apache 2.0); the Qwen3 base stays under
-    Apache 2.0, the fine-tuning and training data (train/) are CC BY-NC-ND 4.0.
+  - AI 모델 Qwen3(Alibaba Cloud): Apache License 2.0. 브라우저 안 자체 AI로 WebLLM을 통해 불러와 씁니다.
+    Qwen3 (Alibaba Cloud) is used under the Apache License 2.0 for the in-browser AI.

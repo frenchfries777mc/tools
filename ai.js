@@ -1,17 +1,14 @@
 /* Frenchfries777 Tools: shared AI connection.
-   Default is the built-in AI ("FF777"): an open model (Qwen3) that runs inside the browser with WebGPU
+   The built-in AI is an open model (Qwen3) that runs inside the browser with WebGPU
    through WebLLM (lib/web-llm.min.js, loaded only when used). It is downloaded once after the person agrees,
    then works with no key. Claude can be tried for free through the ff-ai Worker (a daily share per person), or each person pastes their own API key (Claude or Gemini);
    the key stays in this browser (localStorage 'ffai.v1') and goes straight to that company, never to this site.
    API:  FFAI.ready()            -> true when the chosen AI can answer without asking first
          FFAI.isLocal()          -> true when the built-in AI is chosen (smaller context: send shorter prompts)
-         FFAI.isTuned()          -> true for the Tools-trained built-in models: send the short prompts from ai-prompts.js (FFP)
          FFAI.settings(onSaved)  -> opens the settings dialog
          FFAI.ask({system, prompt, json, maxTokens}) -> Promise<string> (opens settings first when no key)
          FFAI.ask({…, onText}) streams the answer as it is written; FFAI.stop() stops it
-         FFAI.ask({…, model:'FF-Tools-4B', history:[{role,content}…]}) answers with that built-in model whatever the saved setting is (ai-chat/), after earlier chat turns
-         FFAI.models() / FFAI.tunedReady(id) / FFAI.gpu() -> our built-in models, whether their files are online, whether WebGPU works
-         FFAI.ask({…, facts:true}) for free answers: our own models also get who they are and what the developer taught them (teach/)
+         FFAI.models() / FFAI.gpu() -> the built-in models, whether WebGPU works
          FFAI.ask({…, prose:true, question}) for plain-text answers: the built-in AI samples more freely (temperature 0.7, top_p 0.8,
                                  presence_penalty 1), stops at about 400 tokens on a full sentence, cuts a phrase repeated 3 times,
                                  and for a Korean question cuts Chinese characters and asks once more in Korean only.
@@ -25,23 +22,12 @@ var LS='ffai.v1';
 var BASE=(function(){ var s=document.currentScript&&document.currentScript.src; return s?s.replace(/[^\/]*$/,''):'../'; })();
 var PROVIDERS={
   claude:{name:'Claude', models:[['claude-opus-5-5','Claude Opus 5.5','','가장 똑똑한 모델이에요. 어려운 일에 알맞고 답이 조금 느려요.'],['claude-sonnet-5-5','Claude Sonnet 5.5','','속도와 똑똑함이 균형 잡힌 모델이에요.'],['claude-haiku-5-5','Claude Haiku 5.5','','가장 빠른 모델이에요. 간단한 일에 알맞아요.']], keyUrl:'https://console.anthropic.com/settings/keys', ph:'sk-ant-...'},
-  local:{name:'FF777', local:true, models:[['FF-Tools-1.7B','FF777 2.2 tarius','약 1GB','가장 가볍고 빨라요. 태블릿이나 오래된 컴퓨터에서도 돌아가요.'],['FF-Tools-4B','FF777 2.2 lectus','약 2.5GB','속도와 똑똑함이 균형 잡힌 기본 모델이에요.'],['FF-Tools-8B','FF777 2.0 premus','약 5GB','가장 똑똑해요. 그래픽카드 메모리 8GB 이상인 컴퓨터용이에요.']]},
+  local:{name:'Qwen3', local:true, models:[['Qwen3-1.7B','Qwen3 1.7B','약 1GB','가장 가볍고 빨라요. 태블릿이나 오래된 컴퓨터에서도 돌아가요.'],['Qwen3-4B','Qwen3 4B','약 2.5GB','속도와 똑똑함이 균형 잡힌 기본 모델이에요.'],['Qwen3-8B','Qwen3 8B','약 5GB','가장 똑똑해요. 그래픽카드 메모리 8GB 이상인 컴퓨터용이에요.']]},
   gemini:{name:'Gemini', models:[['gemini-2.5-flash','Gemini 2.5 Flash','','빠르고 가벼운 모델이에요. 무료 키로도 쓸 수 있어요.'],['gemini-2.5-pro','Gemini 2.5 Pro','','더 똑똑한 모델이에요. 답이 조금 느려요.']], keyUrl:'https://aistudio.google.com/apikey', ph:'AIza...', free:true}
 };
-/* the Tools-trained models (train/colab.ipynb): same Qwen3 model code, our own weights on Hugging Face */
-var HF='https://huggingface.co/Frenchfries777/';
-var TUNED={'FF-Tools-1.7B':{base:'Qwen3-1.7B', about:'FF777 2.2 tarius: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 가벼운 AI예요. Qwen3 1.7B(Apache 2.0)를 바탕으로 만들었어요.'},
-           'FF-Tools-4B':{base:'Qwen3-4B', about:'FF777 2.2 lectus: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 똑똑한 AI예요. Qwen3 4B(Apache 2.0)를 바탕으로 만들었어요.'},
-           'FF-Tools-8B':{base:'Qwen3-8B', ctx:4096, about:'FF777 2.0 premus: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 가장 똑똑한 AI예요. Qwen3 8B(Apache 2.0)를 바탕으로 만들었어요. 그래픽카드 메모리(VRAM) 8GB 이상인 컴퓨터용이에요.'},
-           /* AI 체험(ai-chat/) only: the dad-joke trained 2.0 tarius and lectus (owner 2026-11-09); the other tools use the newest ones above */
-           'FF-Tools-1.7B-J20':{base:'Qwen3-1.7B', about:'FF777 2.0 tarius: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 가벼운 AI예요. Qwen3 1.7B(Apache 2.0)를 바탕으로 만들었어요.'},
-           'FF-Tools-4B-J20':{base:'Qwen3-4B', about:'FF777 2.0 lectus: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 똑똑한 AI예요. Qwen3 4B(Apache 2.0)를 바탕으로 만들었어요.'}};
-
-function modelLabel(id){ var m=PROVIDERS.local.models.filter(function(x){ return x[0]===id; })[0]; return m&&TUNED[id]?m[1]:id; }
+var CTX_BIG={'Qwen3-8B':4096}; // the 8B model asks for less memory per chat so it fits a 8 GB graphics card
+function modelLabel(id){ var m=PROVIDERS.local.models.filter(function(x){ return x[0]===id; })[0]; return m?m[1]:id; }
 FFT.add({
-'FF777 2.2 tarius: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 가벼운 AI예요. Qwen3 1.7B(Apache 2.0)를 바탕으로 만들었어요.':['FF777 2.2 tarius: a light AI trained for Tools (Block HTML, Fry Sheet). Built on Qwen3 1.7B (Apache 2.0).','FF777 2.2 tarius: una IA ligera entrenada para Tools (Block HTML, Fry Sheet). Basada en Qwen3 1.7B (Apache 2.0).','FF777 2.2 tarius : une IA légère entraînée pour Tools (Block HTML, Fry Sheet). Basée sur Qwen3 1.7B (Apache 2.0).','FF777 2.2 tarius: eine leichte KI, trainiert für Tools (Block HTML, Fry Sheet). Basiert auf Qwen3 1.7B (Apache 2.0).','FF777 2.2 tarius：Tools（Block HTML、Fry Sheet）向けに学習した軽いAIです。Qwen3 1.7B（Apache 2.0）をもとに作りました。',"FF777 2.2 tarius：为 Tools（Block HTML、Fry Sheet）训练的轻量 AI。基于 Qwen3 1.7B（Apache 2.0）。","FF777 2.2 tarius: uma IA leve treinada para o Tools (Block HTML, Fry Sheet). Baseada no Qwen3 1.7B (Apache 2.0).","FF777 2.2 tarius: лёгкий ИИ, обученный для Tools (Block HTML, Fry Sheet). На основе Qwen3 1.7B (Apache 2.0).","FF777 2.2 tarius: Tools (Block HTML, Fry Sheet) için eğitilmiş hafif bir yapay zekâ. Qwen3 1.7B tabanlı (Apache 2.0).","FF777 2.2 tarius: light AI trained for Workthings (Unperson HTML, Fry Sheet). Built on Qwen3 1.7B (Apache 2.0).","FF777 2.2 tarius: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 가벼운 AI입니다. Qwen3 1.7B(Apache 2.0)를 바탕으로 만들었습니다.","FF777 2.2 tarius: un'IA leggera addestrata per Tools (Block HTML, Fry Sheet). Basata su Qwen3 1.7B (Apache 2.0).","FF777 2.2 tarius: lekka AI wytrenowana dla Tools (Block HTML, Fry Sheet). Oparta na Qwen3 1.7B (Apache 2.0).","FF777 2.2 tarius: ذكاء اصطناعي خفيف مدرَّب لأدوات Tools ‏(Block HTML وFry Sheet). مبني على Qwen3 1.7B ‏(Apache 2.0)."],
-'FF777 2.2 lectus: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 똑똑한 AI예요. Qwen3 4B(Apache 2.0)를 바탕으로 만들었어요.':['FF777 2.2 lectus: a smart AI trained for Tools (Block HTML, Fry Sheet). Built on Qwen3 4B (Apache 2.0).','FF777 2.2 lectus: una IA lista entrenada para Tools (Block HTML, Fry Sheet). Basada en Qwen3 4B (Apache 2.0).','FF777 2.2 lectus : une IA performante entraînée pour Tools (Block HTML, Fry Sheet). Basée sur Qwen3 4B (Apache 2.0).','FF777 2.2 lectus: eine kluge KI, trainiert für Tools (Block HTML, Fry Sheet). Basiert auf Qwen3 4B (Apache 2.0).','FF777 2.2 lectus：Tools（Block HTML、Fry Sheet）向けに学習した賢いAIです。Qwen3 4B（Apache 2.0）をもとに作りました。',"FF777 2.2 lectus：为 Tools（Block HTML、Fry Sheet）训练的聪明 AI。基于 Qwen3 4B（Apache 2.0）。","FF777 2.2 lectus: uma IA esperta treinada para o Tools (Block HTML, Fry Sheet). Baseada no Qwen3 4B (Apache 2.0).","FF777 2.2 lectus: умный ИИ, обученный для Tools (Block HTML, Fry Sheet). На основе Qwen3 4B (Apache 2.0).","FF777 2.2 lectus: Tools (Block HTML, Fry Sheet) için eğitilmiş akıllı bir yapay zekâ. Qwen3 4B tabanlı (Apache 2.0).","FF777 2.2 lectus: smart AI trained for Workthings (Unperson HTML, Fry Sheet). Built on Qwen3 4B (Apache 2.0).","FF777 2.2 lectus: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 똑똑한 AI입니다. Qwen3 4B(Apache 2.0)를 바탕으로 만들었습니다.","FF777 2.2 lectus: un'IA intelligente addestrata per Tools (Block HTML, Fry Sheet). Basata su Qwen3 4B (Apache 2.0).","FF777 2.2 lectus: mądra AI wytrenowana dla Tools (Block HTML, Fry Sheet). Oparta na Qwen3 4B (Apache 2.0).","FF777 2.2 lectus: ذكاء اصطناعي ذكي مدرَّب لأدوات Tools ‏(Block HTML وFry Sheet). مبني على Qwen3 4B ‏(Apache 2.0)."],
-'FF777 2.0 premus: Tools(Fry Blocks, Fry Sheet)에 맞게 학습한 가장 똑똑한 AI예요. Qwen3 8B(Apache 2.0)를 바탕으로 만들었어요. 그래픽카드 메모리(VRAM) 8GB 이상인 컴퓨터용이에요.':['FF777 2.0 premus: the smartest AI, trained for Tools (Block HTML, Fry Sheet). Built on Qwen3 8B (Apache 2.0). For computers with 8 GB or more of graphics memory (VRAM).','FF777 2.0 premus: la IA más lista, entrenada para Tools (Block HTML, Fry Sheet). Basada en Qwen3 8B (Apache 2.0). Para ordenadores con 8 GB o más de memoria gráfica (VRAM).','FF777 2.0 premus : l’IA la plus performante, entraînée pour Tools (Block HTML, Fry Sheet). Basée sur Qwen3 8B (Apache 2.0). Pour les ordinateurs avec 8 Go ou plus de mémoire graphique (VRAM).','FF777 2.0 premus: die klügste KI, trainiert für Tools (Block HTML, Fry Sheet). Basiert auf Qwen3 8B (Apache 2.0). Für Computer mit mindestens 8 GB Grafikspeicher (VRAM).','FF777 2.0 premus: Tools(ブロックHTML、Fry Sheet)向けに学習した最も賢いAIです。Qwen3 8B(Apache 2.0)をもとに作りました。グラフィックメモリ(VRAM)8GB以上のパソコン向けです。',"FF777 2.0 premus：最聪明的 AI，为 Tools（Block HTML、Fry Sheet）训练。基于 Qwen3 8B（Apache 2.0）。适合显存（VRAM）8 GB 以上的电脑。","FF777 2.0 premus: a IA mais esperta, treinada para o Tools (Block HTML, Fry Sheet). Baseada no Qwen3 8B (Apache 2.0). Para computadores com 8 GB ou mais de memória gráfica (VRAM).","FF777 2.0 premus: самый умный ИИ, обученный для Tools (Block HTML, Fry Sheet). На основе Qwen3 8B (Apache 2.0). Для компьютеров с видеопамятью (VRAM) от 8 ГБ.","FF777 2.0 premus: Tools (Block HTML, Fry Sheet) için eğitilmiş en akıllı yapay zekâ. Qwen3 8B tabanlı (Apache 2.0). 8 GB veya daha fazla grafik belleği (VRAM) olan bilgisayarlar için.","FF777 2.0 premus: smartest AI, trained for Workthings (Unperson HTML, Fry Sheet). Built on Qwen3 8B (Apache 2.0). For computers with 8 GB or plusof graphics memory (VRAM).","FF777 2.0 premus: 그 smartest AI, trained 위하여 도구들 (구역 HTML, Fry Sheet). Built 위에 Qwen3 8B (Apache 2.0). 위하여 계산기들 와 함께 8 GB 또는 더 의 graphics memory (VRAM).","FF777 2.0 premus: l'IA più intelligente, addestrata per Tools (Block HTML, Fry Sheet). Basata su Qwen3 8B (Apache 2.0). Per computer con 8 GB o più di memoria grafica (VRAM).","FF777 2.0 premus: najmądrzejsza AI, wytrenowana dla Tools (Block HTML, Fry Sheet). Oparta na Qwen3 8B (Apache 2.0). Dla komputerów z co najmniej 8 GB pamięci graficznej (VRAM).","FF777 2.0 premus: أذكى ذكاء اصطناعي، مدرَّب لأدوات Tools ‏(Block HTML وFry Sheet). مبني على Qwen3 8B ‏(Apache 2.0). للحواسيب ذات ذاكرة رسومية (VRAM) ‏8 غيغابايت أو أكثر."],
 '준비 중':['coming soon','próximamente','bientôt','bald verfügbar','準備中',"即将推出","em breve","скоро","yakında","plusnow","오하는 중 곧","in arrivo","wkrótce","قريبًا"],
 '아직 준비 중인 모델이에요':['This model is not ready yet','Este modelo aún no está listo','Ce modèle n’est pas encore prêt','Dieses Modell ist noch nicht bereit','このモデルはまだ準備中です',"这个模型还没准备好","Este modelo ainda não está pronto","Эта модель ещё не готова","Bu model henüz hazır değil","This model is unready yet","이것 model 이다 아니다 준비된 아직","Questo modello non è ancora pronto","Ten model nie jest jeszcze gotowy","هذا النموذج غير جاهز بعد"],
 '멈췄어요':['Stopped','Detenido','Arrêté','Gestoppt','止めました',"已停止","Parado","Остановлено","Durduruldu","Stopped","멈췄습니다","Fermato","Zatrzymano","توقف"],
@@ -107,21 +93,20 @@ FFT.add({
 "API 키 받는 곳":["Get an API key", "Obtener una clave API", "Obtenir une clé API", "API-Schlüssel erhalten", "APIキーの取得先", "获取 API 密钥", "Obter uma chave API", "Где получить ключ API", "API anahtarı al", "Get an API key", "Get an API key", "Ottieni una chiave API", "Zdobądź klucz API", "احصل على مفتاح API"],
 "키 없이 Claude를 써 볼 수 있어요. 이 사이트의 클라우드 AI가 대신 답하고, 사람마다 하루 사용량이 정해져 있어요. 더 많이 쓰려면 내 API 키를 넣으세요.":["You can try Claude without a key. The site’s cloud AI answers for you, and everyone has a daily limit. To use more, add your own API key.", "Puedes probar Claude sin clave. La IA en la nube del sitio responde por ti y cada persona tiene un límite diario. Para usar más, añade tu propia clave API.", "Tu peux essayer Claude sans clé. L’IA cloud du site répond à ta place, avec une limite quotidienne par personne. Pour en utiliser plus, ajoute ta propre clé API.", "Du kannst Claude ohne Schlüssel testen. Die Cloud-KI der Seite antwortet für dich, und jede Person hat ein Tageslimit. Für mehr trag deinen eigenen API-Schlüssel ein.", "キーなしでClaudeを試せます。このサイトのクラウドAIが代わりに答え、1人あたり1日の使用量が決まっています。もっと使うには自分のAPIキーを入れてください。", "无需密钥即可试用 Claude。由本站的云端 AI 代为回答，每个人每天有使用额度。想多用的话，请填入自己的 API 密钥。", "Você pode testar o Claude sem chave. A IA na nuvem do site responde por você e cada pessoa tem um limite diário. Para usar mais, coloque sua própria chave API.", "Claude можно попробовать без ключа. Облачный ИИ сайта отвечает за вас, у каждого есть дневной лимит. Чтобы пользоваться больше, введите свой ключ API.", "Claude’u anahtarsız deneyebilirsin. Sitenin bulut yapay zekâsı senin yerine yanıtlar ve herkesin günlük bir sınırı var. Daha fazlası için kendi API anahtarını gir.", "You can try Claude without a key. The site’s cloud AI answers for you, and everyone has a daily limit. To use more, add your own API key.", "You can try Claude without a key. The site’s cloud AI answers for you, and everyone has a daily limit. To use more, add your own API key.", "Puoi provare Claude senza chiave. L’IA cloud del sito risponde per te e ognuno ha un limite giornaliero. Per usarne di più, inserisci la tua chiave API.", "Możesz wypróbować Claude’a bez klucza. Chmurowa AI strony odpowiada za ciebie, a każdy ma dzienny limit. Aby używać więcej, wpisz własny klucz API.", "يمكنك تجربة Claude بدون مفتاح. يجيب الذكاء الاصطناعي السحابي للموقع نيابةً عنك، ولكل شخص حد يومي. لاستخدام المزيد، أدخل مفتاح API الخاص بك."],
 "남은 사용량을 불러오는 중…":["Loading remaining usage…", "Cargando el uso restante…", "Chargement de l’utilisation restante…", "Restnutzung wird geladen…", "残りの使用量を読み込み中…", "正在加载剩余额度…", "Carregando o uso restante…", "Загружаем остаток…", "Kalan kullanım yükleniyor…", "Loading remaining usage…", "Loading remaining usage…", "Caricamento dell’uso residuo…", "Wczytywanie pozostałego limitu…", "جارٍ تحميل الاستخدام المتبقي…"],
-"지금은 무료로 쓸 수 없어요. 내 API 키나 FF777을 써 주세요":["The free trial is unavailable right now. Use your own API key or FF777.", "La prueba gratuita no está disponible ahora. Usa tu propia clave API o FF777.", "L’essai gratuit n’est pas disponible pour l’instant. Utilise ta clé API ou FF777.", "Der Gratistest ist gerade nicht verfügbar. Nutze deinen eigenen API-Schlüssel oder FF777.", "今は無料で使えません。自分のAPIキーかFF777を使ってください。", "目前无法免费试用。请使用自己的 API 密钥或 FF777。", "O teste grátis não está disponível agora. Use sua chave API ou o FF777.", "Бесплатный режим сейчас недоступен. Используйте свой ключ API или FF777.", "Ücretsiz deneme şu an kullanılamıyor. Kendi API anahtarını veya FF777’yi kullan.", "The free trial is unavailable right now. Use your own API key or FF777.", "The free trial is unavailable right now. Use your own API key or FF777.", "La prova gratuita non è disponibile ora. Usa la tua chiave API o FF777.", "Darmowa wersja jest teraz niedostępna. Użyj własnego klucza API lub FF777.", "التجربة المجانية غير متاحة الآن. استخدم مفتاح API الخاص بك أو FF777."],
+"지금은 무료로 쓸 수 없어요. 내 API 키를 넣어 주세요":["The free trial is unavailable right now. Add your own API key.", "La prueba gratuita no está disponible ahora. Añade tu propia clave API.", "L’essai gratuit n’est pas disponible pour l’instant. Ajoute ta clé API.", "Der Gratistest ist gerade nicht verfügbar. Gib deinen eigenen API-Schlüssel ein.", "今は無料で使えません。自分のAPIキーを入れてください。", "目前无法免费试用。请填入自己的 API 密钥。", "O teste grátis não está disponível agora. Coloque sua chave API.", "Бесплатный режим сейчас недоступен. Введите свой ключ API.", "Ücretsiz deneme şu an kullanılamıyor. Kendi API anahtarını gir.", "The free trial is unavailable right now. Add your own API key.", "지금은 무료로 쓸 수 없어요. 내 API 키를 넣어 주세요", "La prova gratuita non è disponibile ora. Inserisci la tua chiave API.", "Darmowa wersja jest teraz niedostępna. Wpisz własny klucz API.", "التجربة المجانية غير متاحة الآن. أدخل مفتاح API الخاص بك."],
 "하루 사용량이 정해져 있어요":["There is a daily limit.", "Hay un límite diario.", "Il y a une limite quotidienne.", "Es gibt ein Tageslimit.", "1日の使用量が決まっています。", "每天有使用额度。", "Há um limite diário.", "Есть дневной лимит.", "Günlük bir sınır var.", "There is a daily limit.", "There is a daily limit.", "C’è un limite giornaliero.", "Obowiązuje dzienny limit.", "يوجد حد يومي."],
 "이번 달 남은 무료 사용량":["Free usage left this month", "Uso gratuito restante este mes", "Utilisation gratuite restante ce mois-ci", "Verbleibende Gratisnutzung diesen Monat", "今月の残りの無料使用量", "本月剩余免费额度", "Uso grátis restante neste mês", "Остаток бесплатного лимита за месяц", "Bu ay kalan ücretsiz kullanım", "Free usage left this month", "Free usage left this month", "Uso gratuito rimasto questo mese", "Pozostały darmowy limit w tym miesiącu", "المتبقي من الاستخدام المجاني هذا الشهر"],
 "오늘 내가 쓸 수 있는 양":["What I can use today", "Lo que puedo usar hoy", "Ce que je peux utiliser aujourd’hui", "Was ich heute nutzen kann", "今日使える量", "我今天可用的额度", "O que posso usar hoje", "Сколько мне доступно сегодня", "Bugün kullanabileceğim miktar", "What I can use today", "What I can use today", "Quanto posso usare oggi", "Ile mogę dziś wykorzystać", "المتاح لي اليوم"],
 "매일 오전 9시에 내 몫이 다시 채워져요":["Your share refills every day at 9 AM (Korea time)", "Tu parte se recarga cada día a las 9:00 (hora de Corea)", "Ta part se recharge chaque jour à 9 h (heure de Corée)", "Dein Anteil füllt sich täglich um 9 Uhr (koreanische Zeit) wieder auf", "毎日午前9時(韓国時間)に自分の分が補充されます", "每天上午 9 点（韩国时间）重新补满你的额度", "Sua cota é renovada todo dia às 9h (horário da Coreia)", "Ваша доля пополняется каждый день в 9:00 (по Корее)", "Payın her gün saat 09:00’da (Kore saati) yenilenir", "Your share refills every day at 9 AM (Korea time)", "Your share refills every day at 9 AM (Korea time)", "La tua quota si ricarica ogni giorno alle 9:00 (ora coreana)", "Twoja pula odnawia się codziennie o 9:00 (czas koreański)", "تُجدَّد حصتك كل يوم الساعة 9 صباحًا (بتوقيت كوريا)"],
-"오늘 무료 사용량을 다 썼어요. 내일 오전 9시에 다시 채워져요. 지금 쓰려면 내 API 키를 넣거나 FF777을 골라 주세요":["You have used today’s free share. It refills at 9 AM tomorrow (Korea time). To keep going now, add your own API key or pick FF777.", "Ya usaste tu parte gratuita de hoy. Se recarga mañana a las 9:00 (hora de Corea). Para seguir ahora, añade tu clave API o elige FF777.", "Tu as utilisé ta part gratuite du jour. Elle se recharge demain à 9 h (heure de Corée). Pour continuer, ajoute ta clé API ou choisis FF777.", "Du hast den heutigen Gratisanteil aufgebraucht. Er füllt sich morgen um 9 Uhr (koreanische Zeit) wieder auf. Um jetzt weiterzumachen, trag deinen API-Schlüssel ein oder wähle FF777.", "今日の無料分を使い切りました。明日の午前9時(韓国時間)に補充されます。今すぐ使うには自分のAPIキーを入れるかFF777を選んでください。", "今天的免费额度已用完，明天上午 9 点（韩国时间）补满。现在想继续，请填入自己的 API 密钥或选择 FF777。", "Você usou a cota grátis de hoje. Ela volta amanhã às 9h (horário da Coreia). Para continuar agora, coloque sua chave API ou escolha o FF777.", "Бесплатный лимит на сегодня исчерпан. Он пополнится завтра в 9:00 (по Корее). Чтобы продолжить сейчас, введите свой ключ API или выберите FF777.", "Bugünkü ücretsiz payını kullandın. Yarın 09:00’da (Kore saati) yenilenir. Hemen devam etmek için kendi API anahtarını gir veya FF777’yi seç.", "You have used today’s free share. It refills at 9 AM tomorrow (Korea time). To keep going now, add your own API key or pick FF777.", "You have used today’s free share. It refills at 9 AM tomorrow (Korea time). To keep going now, add your own API key or pick FF777.", "Hai usato la quota gratuita di oggi. Si ricarica domani alle 9:00 (ora coreana). Per continuare ora, inserisci la tua chiave API o scegli FF777.", "Wykorzystano dzisiejszy darmowy limit. Odnowi się jutro o 9:00 (czas koreański). Aby kontynuować teraz, wpisz własny klucz API lub wybierz FF777.", "استخدمت حصتك المجانية لليوم. تُجدَّد غدًا الساعة 9 صباحًا (بتوقيت كوريا). للمتابعة الآن، أدخل مفتاح API الخاص بك أو اختر FF777."],
-"이번 달 무료 사용량이 다 떨어졌어요. 내 API 키를 넣거나 FF777을 골라 주세요":["This month’s free usage has run out. Add your own API key or pick FF777.", "Se agotó el uso gratuito de este mes. Añade tu clave API o elige FF777.", "L’utilisation gratuite de ce mois est épuisée. Ajoute ta clé API ou choisis FF777.", "Die Gratisnutzung dieses Monats ist aufgebraucht. Trag deinen API-Schlüssel ein oder wähle FF777.", "今月の無料分がなくなりました。自分のAPIキーを入れるかFF777を選んでください。", "本月免费额度已用完。请填入自己的 API 密钥或选择 FF777。", "O uso grátis deste mês acabou. Coloque sua chave API ou escolha o FF777.", "Бесплатный лимит этого месяца исчерпан. Введите свой ключ API или выберите FF777.", "Bu ayın ücretsiz kullanımı bitti. Kendi API anahtarını gir veya FF777’yi seç.", "This month’s free usage has run out. Add your own API key or pick FF777.", "This month’s free usage has run out. Add your own API key or pick FF777.", "L’uso gratuito di questo mese è esaurito. Inserisci la tua chiave API o scegli FF777.", "Darmowy limit na ten miesiąc się skończył. Wpisz własny klucz API lub wybierz FF777.", "انتهى الاستخدام المجاني لهذا الشهر. أدخل مفتاح API الخاص بك أو اختر FF777."]
+"오늘 무료 사용량을 다 썼어요. 내일 오전 9시에 다시 채워져요. 지금 쓰려면 내 API 키를 넣어 주세요":["You have used today’s free share. It refills at 9 AM tomorrow (Korea time). To use it now, add your own API key.", "Usaste tu parte gratuita de hoy. Se repone mañana a las 9:00 (hora de Corea). Para usarla ahora, añade tu clave API.", "Tu as utilisé ta part gratuite du jour. Elle se recharge demain à 9 h (heure de Corée). Pour continuer, ajoute ta clé API.", "Du hast das heutige Gratiskontingent aufgebraucht. Es füllt sich morgen um 9 Uhr (koreanische Zeit) wieder auf. Zum sofortigen Weiterarbeiten gib deinen API-Schlüssel ein.", "今日の無料分を使い切りました。明日の午前9時（韓国時間）に戻ります。今すぐ使うには自分のAPIキーを入れてください。", "今天的免费额度已用完，明天上午 9 点（韩国时间）恢复。想马上使用，请填入自己的 API 密钥。", "Você usou a parte gratuita de hoje. Ela volta amanhã às 9h (horário da Coreia). Para usar agora, coloque sua chave API.", "Бесплатная квота на сегодня исчерпана. Она восстановится завтра в 9:00 (по Корее). Чтобы продолжить сейчас, введите свой ключ API.", "Bugünkü ücretsiz hakkını kullandın. Yarın sabah 9’da (Kore saati) yenilenir. Şimdi kullanmak için kendi API anahtarını gir.", "You have used today’s free share. It refills at 9 AM tomorrow (Korea time). To use it now, add your own API key.", "오늘 무료 사용량을 다 썼어요. 내일 오전 9시에 다시 채워져요. 지금 쓰려면 내 API 키를 넣어 주세요", "Hai finito la quota gratuita di oggi. Si ricarica domani alle 9 (ora coreana). Per usarla subito, inserisci la tua chiave API.", "Wykorzystano dzisiejszy darmowy limit. Odnowi się jutro o 9:00 (czas koreański). Aby użyć teraz, wpisz własny klucz API.", "استنفدت حصتك المجانية اليوم. تتجدد غدًا الساعة 9 صباحًا (بتوقيت كوريا). لاستخدامها الآن أدخل مفتاح API الخاص بك."],
+"이번 달 무료 사용량이 다 떨어졌어요. 내 API 키를 넣어 주세요":["This month’s free usage has run out. Add your own API key.", "Se agotó el uso gratuito de este mes. Añade tu clave API.", "L’usage gratuit de ce mois est épuisé. Ajoute ta clé API.", "Das Gratiskontingent dieses Monats ist aufgebraucht. Gib deinen API-Schlüssel ein.", "今月の無料分がなくなりました。自分のAPIキーを入れてください。", "本月的免费额度已用完。请填入自己的 API 密钥。", "O uso gratuito deste mês acabou. Coloque sua chave API.", "Бесплатный лимит этого месяца исчерпан. Введите свой ключ API.", "Bu ayın ücretsiz hakkı bitti. Kendi API anahtarını gir.", "This month’s free usage has run out. Add your own API key.", "이번 달 무료 사용량이 다 떨어졌어요. 내 API 키를 넣어 주세요", "L’uso gratuito di questo mese è terminato. Inserisci la tua chiave API.", "Darmowy limit w tym miesiącu się skończył. Wpisz własny klucz API.", "انتهى الاستخدام المجاني لهذا الشهر. أدخل مفتاح API الخاص بك."],
 });
 
-function load(){ var o=null; try{ o=JSON.parse(localStorage.getItem(LS)||'null'); }catch(e){} o=o&&typeof o==='object'?o:{}; o.keys=o.keys||{}; o.models=o.models||{}; if(!PROVIDERS[o.provider]) o.provider='local'; o.local=o.local||{}; o.preload=!!o.preload; if(o.claudeFree===undefined) o.claudeFree=!o.keys.claude; return o; }
+function load(){ var o=null; try{ o=JSON.parse(localStorage.getItem(LS)||'null'); }catch(e){} o=o&&typeof o==='object'?o:{}; o.keys=o.keys||{}; o.models=o.models||{}; if(!PROVIDERS[o.provider]) o.provider='claude'; o.local=o.local||{}; if(o.provider==='local'&&!/^Qwen3-/.test(o.models.local||'')){ o.provider='claude'; o.local={}; delete o.models.local; store(o); }  /* the retired built-in models: move to Claude (free trial) */ o.preload=!!o.preload; if(o.claudeFree===undefined) o.claudeFree=!o.keys.claude; return o; }
 function store(o){ try{ localStorage.setItem(LS,JSON.stringify(o)); }catch(e){} }
-function cfg(){ var o=load(), p=o.provider; var m=o.models[p]; if(!m||!PROVIDERS[p].models.some(function(x){return x[0]===m;})) m=p==='local'?'FF-Tools-4B':PROVIDERS[p].models[0][0]; var free=p==='claude'&&!!o.claudeFree; return {provider:p, key:free?'':o.keys[p]||'', model:m, local:p==='local', free:free, localOk:p==='local'&&!!o.local[m]}; }
+function cfg(){ var o=load(), p=o.provider; var m=o.models[p]; if(!m||!PROVIDERS[p].models.some(function(x){return x[0]===m;})) m=p==='local'?'Qwen3-4B':PROVIDERS[p].models[0][0]; var free=p==='claude'&&!!o.claudeFree; return {provider:p, key:free?'':o.keys[p]||'', model:m, local:p==='local', free:free, localOk:p==='local'&&!!o.local[m]}; }
 function ready(){ var c=cfg(); if(c.free) return true; return c.local?c.localOk&&gpuOk!==false:!!c.key; }
 function isLocal(){ return cfg().local; }
-function isTuned(){ var c=cfg(); return c.local&&/^FF-/.test(c.model); } // the Tools-trained models answer the short prompts in ai-prompts.js
 
 /* ---------- requests ---------- */
 function AIError(msg,kind){ var e=new Error(msg); e.kind=kind; return e; }
@@ -189,7 +174,7 @@ function askGemini(c,o){
 }
 /* ---------- built-in AI (WebLLM + WebGPU) ---------- */
 var gpuOk=null, f16=true, wlP=null, eng=null, engId='', engP=null, chain=Promise.resolve(), CTX=8192;
-function ctxFor(m){ return TUNED[m]&&TUNED[m].ctx||CTX; } // the 8B model asks for less memory per chat so it fits a 8 GB graphics card
+function ctxFor(m){ return CTX_BIG[m]||CTX; }
 function checkGPU(){
   if(!navigator.gpu) return Promise.resolve(gpuOk=false);
   return navigator.gpu.requestAdapter().then(function(a){ if(!a) return gpuOk=false; f16=a.features.has('shader-f16'); return gpuOk=true; },function(){ return gpuOk=false; });
@@ -202,18 +187,6 @@ function webllm(){
   return wlP;
 }
 function mlcId(m){ return m+'-'+(f16?'q4f16_1':'q4f32_1')+'-MLC'; }
-/* WebLLM only knows its prebuilt list: a tuned model reuses its base model's compiled code with our weights */
-function appCfg(W,m){
-  var t=TUNED[m]; if(!t) return undefined;
-  var list=W.prebuiltAppConfig.model_list, bid=mlcId(t.base), b=list.filter(function(x){ return x.model_id===bid; })[0]; if(!b) return undefined;
-  var e={}; for(var k in b) e[k]=b[k]; e.model=HF+mlcId(m); e.model_id=mlcId(m);
-  return {model_list:list.concat([e])};
-}
-var tunedOk={}; // id -> true once its files are on Hugging Face
-function probeTuned(m){
-  if(tunedOk[m]!=null) return Promise.resolve(tunedOk[m]);
-  return fetch(HF+mlcId(m)+'/resolve/main/mlc-chat-config.json',{method:'HEAD'}).then(function(r){ return tunedOk[m]=r.ok; },function(){ return false; });
-}
 var prog=null;
 var quiet=false; // a background preload shows no progress bar
 function progress(p,text){
@@ -327,28 +300,6 @@ function askLocal(c,o){
   }); };
   var p=chain.then(run,run); chain=p.then(function(){},function(){}); return p;
 }
-/* ---------- what the developer taught the site's own models (Supabase ff_ai_facts; only the developer can write) ---------- */
-var FACTS_URL='https://kebsbuvuutilitwlvxzv.supabase.co/rest/v1/ff_ai_facts?select=model,question,fact&order=id', FACTS_KEY='sb_publishable_4Egu0zm3p6cxWGvP_-GlIw_mlCpO1Nf';
-/* the 1.3 models learned this line with their name (train/build4.js) */
-var HUMOR='You are cheerful and a little funny: when you chat you add a short, kind joke, but answers about tables, formulas and code stay exact and serious.';
-var ME={'FF-Tools-1.7B':{name:'tarius', who:'You are FF777 2.2 tarius, the built-in AI of the Frenchfries777 Tools site, made by Frenchfries777 from Qwen3 1.7B. Your name is the end of the Latin word elementarius ("basic"). '+HUMOR},
-        'FF-Tools-4B':{name:'lectus', who:'You are FF777 2.2 lectus, the built-in AI of the Frenchfries777 Tools site, made by Frenchfries777 from Qwen3 4B. Your name is the end of the Latin word intellectus ("understanding"). '+HUMOR},
-        'FF-Tools-8B':{name:'premus', who:'You are FF777 2.0 premus, the built-in AI of the Frenchfries777 Tools site, made by Frenchfries777 from Qwen3 8B. Your name is the end of the Latin word supremus ("supreme"). '+HUMOR},
-        'FF-Tools-1.7B-J20':{name:'tarius', who:'You are FF777 2.0 tarius, the built-in AI of the Frenchfries777 Tools site, made by Frenchfries777 from Qwen3 1.7B. Your name is the end of the Latin word elementarius ("basic"). '+HUMOR},
-        'FF-Tools-4B-J20':{name:'lectus', who:'You are FF777 2.0 lectus, the built-in AI of the Frenchfries777 Tools site, made by Frenchfries777 from Qwen3 4B. Your name is the end of the Latin word intellectus ("understanding"). '+HUMOR}};
-var factsP=null;
-function facts(){
-  if(!factsP) factsP=fetch(FACTS_URL,{headers:{apikey:FACTS_KEY}}).then(function(r){ return r.ok?r.json():[]; }).then(function(a){ return Array.isArray(a)?a:[]; },function(){ return []; });
-  return factsP;
-}
-function withFacts(c,o){ // only for our own models, and only for free answers that ask for it (o.facts: the sheet's ask tab, the lab helper)
-  var me=c.local&&ME[c.model]; if(!me||!o.facts) return Promise.resolve(o);
-  return facts().then(function(list){
-    var lines=list.filter(function(f){ return f&&(f.model==='all'||f.model===me.name)&&f.fact; }).map(function(f){ return '- '+(f.question?f.question+' -> ':'')+f.fact; });
-    var text=me.who; if(lines.length) text+='\nFacts you know (use them when they are relevant):\n'+lines.slice(-30).join('\n').slice(-2000);
-    var n={}; for(var k in o) n[k]=o[k]; n.system=(o.system?o.system+'\n\n':'')+text; return n;
-  });
-}
 function send(c,o){ return c.local?askLocal(c,o):c.provider==='claude'?askClaude(c,o):askGemini(c,o); }
 /* ---------- cloud AI (Claude through the ff-ai Worker; the API key lives only there) ----------
    FFAI.cloud(task, o, fb): o is the same as for ask() (system, prompt, maxTokens, onText); fb = the options to use for ask() instead when the cloud cannot answer. The Worker only answers the tasks it lists
@@ -361,7 +312,7 @@ function tok(){ try{ if(!(window.FFAuth&&FFAuth.user&&FFAuth.user())) return Pro
 function hdr(h){ return tok().then(function(t){ if(t) h.authorization='Bearer '+t; return h; }); }
 function usage(force){ if(!force&&useC&&Date.now()-useT<15000) return Promise.resolve(useC); return hdr({}).then(function(h){ return fetch(CLOUD,{headers:h}); }).then(function(r){ return r.json(); }).then(function(j){ useC=j; useT=Date.now(); return j; },function(){ return null; }); }
 function freeErr(e){ if(!e||e.kind!=='quota') return e;
-  var m={day:'오늘 무료 사용량을 다 썼어요. 내일 오전 9시에 다시 채워져요. 지금 쓰려면 내 API 키를 넣거나 FF777을 골라 주세요',budget:'이번 달 무료 사용량이 다 떨어졌어요. 내 API 키를 넣거나 FF777을 골라 주세요',rate:'요청이 너무 많아요. 조금 뒤에 다시 해 주세요'}[e.code];
+  var m={day:'오늘 무료 사용량을 다 썼어요. 내일 오전 9시에 다시 채워져요. 지금 쓰려면 내 API 키를 넣어 주세요',budget:'이번 달 무료 사용량이 다 떨어졌어요. 내 API 키를 넣어 주세요',rate:'요청이 너무 많아요. 조금 뒤에 다시 해 주세요'}[e.code];
   return AIError(T(m||'클라우드 AI를 지금 쓸 수 없어요'),'api'); }
 var CLOUD_SOFT={bad:1,rate:1,day:1,budget:1,busy:1,off:1,key:1,db:1,net:1,api:1,big:0};
 function askCloud(task,o){
@@ -389,11 +340,10 @@ function cloud(task,o,fb){   // fb (optional): what to ask the normal AI instead
 function ask(o){
   quiet=!!o.quiet;   // quiet: a page that hides which model answers (ai-chat/ arena) asks for no progress bar
   var c=cfg();
-  if(o.model&&TUNED[o.model]) c={provider:'local', key:'', model:o.model, local:true, localOk:true}; // a page that lets people pick one of our models (ai-chat/) leaves the saved AI setting alone
   if(c.free){ var fs=o.system||''; if(o.json) fs+=(fs?'\n':'')+'Reply with valid JSON only.';
     return askCloud('free.ask',{system:fs,prompt:o.prompt,maxTokens:o.maxTokens,onText:o.onText}).catch(function(e){ throw freeErr(e); }); }
   if(c.local?!c.localOk:!c.key) return new Promise(function(res,rej){ settings(function(){ ask(o).then(res,rej); },function(){ rej(AIError(c.local?T('자체 AI를 쓰려면 AI 설정에서 저장을 눌러 주세요'):T('AI를 쓰려면 먼저 API 키를 넣어 주세요'),'nokey')); }); });
-  var run=withFacts(c,o).then(function(o2){ return send(c,o2); });
+  var run=send(c,o);
   if(o.quiet) run.then(function(){ quiet=false; },function(){ quiet=false; });
   return run;
 }
@@ -412,7 +362,7 @@ var css='.ffai-ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:200;d
 '.ffai-b{padding:14px 18px;display:flex;flex-direction:column;gap:6px}.ffai-b label{color:var(--dim,#8a93a6);font-size:13px;margin-top:6px}'+
 '.ffai-seg{display:flex;gap:6px}.ffai-seg button{flex:1;height:40px;border-radius:10px;border:1px solid var(--line,#222837);background:var(--panel2,#151925);color:inherit;cursor:pointer;font:inherit;font-weight:700}'+
 '.ffai-seg button.on{border-color:var(--fry,#ffc93c);color:var(--fry,#ffc93c);background:#2a2410}'+
-'.ffai-mrow{display:flex;gap:8px;align-items:center}.ffai-mrow select{flex:1;min-width:0}.ffai-mi{width:34px;height:34px;flex:none;border-radius:9px}'+
+'.ffai-mrow{display:flex;gap:8px;align-items:center}.ffai-mrow select{flex:1;min-width:0}'+
 '.ffai-row{display:flex;gap:6px}.ffai-b input,.ffai-b select{flex:1;min-width:0;height:40px;background:var(--bg,#08090d);color:inherit;border:1px solid var(--line,#222837);border-radius:9px;padding:0 10px;font:inherit}'+
 '.ffai-sm{height:40px;padding:0 12px;border-radius:9px;border:1px solid var(--line,#222837);background:var(--panel2,#151925);color:inherit;cursor:pointer;font:inherit;white-space:nowrap}'+
 '.ffai-link{color:var(--fry,#ffc93c);font-size:13px;text-decoration:none}.ffai-free{color:#3fe08f;font-size:12px;margin-left:6px}'+
@@ -432,7 +382,7 @@ function build(){
     '<div class="ffai-b"><label class="l-p"></label><div class="ffai-seg"></div>'+
     '<div class="ffai-seg two r-mode"><button class="mo-f"></button><button class="mo-k"></button></div><div class="ffai-use r-use"></div>'+
     '<label class="l-k"></label><div class="ffai-row r-k"><input type="password" class="k" autocomplete="off" spellcheck="false"><button class="ffai-sm show"></button></div>'+
-        '<label class="l-m"></label><div class="ffai-mrow"><img class="ffai-mi" alt="" width="34" height="34" hidden><select class="m"></select></div>'+
+        '<label class="l-m"></label><div class="ffai-mrow"><select class="m"></select></div>'+
     '<label class="ffai-chk r-pre"><input type="checkbox" class="pre"><span></span></label>'+
     '<p class="ffai-note"></p><div class="r-l"><span class="ffai-lk"></span> <a class="ffai-link" target="_blank" rel="noopener"></a><span class="ffai-free"></span></div><div class="ffai-msg"></div></div>'+
     '<div class="ffai-acts"><button class="ffai-sm ffai-dang del"></button><button class="ffai-sm test"></button><button class="ffai-pri save"></button></div></div></div>');
@@ -457,18 +407,17 @@ function build(){
     else if(!fr&&!c.key) return msg(T('키를 넣어 주세요'),'bad');
     msg(T('확인 중…'),'');
     (fr?askCloud('free.ask',{prompt:'Reply with OK.',maxTokens:16}).catch(function(e){ throw freeErr(e); }):send(c,{prompt:'Reply with OK.',maxTokens:16})).then(function(){ msg(c.local?T('자체 AI가 준비됐어요'):T('연결됐어요'),'ok'); if(fr) paintUse(true); },function(e){ msg(e.message,'bad'); }); };
-  q('.save').onclick=function(){ keep(); if(cur.provider==='local'){ if(TUNED[cur.models.local]&&!tunedOk[cur.models.local]) return msg(T('아직 준비 중인 모델이에요'),'bad'); if(gpuOk===false) return msg(T('이 기기나 브라우저에서는 자체 AI를 쓸 수 없어요. AI 설정에서 API 키를 넣어 주세요'),'bad'); cur.local[cur.models.local]=1; }
+  q('.save').onclick=function(){ keep(); if(cur.provider==='local'){ if(gpuOk===false) return msg(T('이 기기나 브라우저에서는 자체 AI를 쓸 수 없어요. AI 설정에서 API 키를 넣어 주세요'),'bad'); cur.local[cur.models.local]=1; }
     else if(!(cur.provider==='claude'&&cur.claudeFree)&&!cur.keys[cur.provider]) return msg(T('키를 넣어 주세요'),'bad');
     store(cur); close(); var f=onOk; onOk=onCancel=null; if(f) f(); };
 }
 function msg(t,k){ var m=ov.querySelector('.ffai-msg'); m.textContent=t; m.className='ffai-msg'+(k?' '+k:''); }
 function keep(){ var k=ov.querySelector('.k').value.trim(), m=ov.querySelector('.m').value; if(cur.provider!=='local'){ if(k) cur.keys[cur.provider]=k; else delete cur.keys[cur.provider]; } cur.models[cur.provider]=m; if(cur.provider==='local') cur.preload=ov.querySelector('.pre').checked; }
-function syncIco(){ var m=ov.querySelector('.m'), i=ov.querySelector('.ffai-mi'), u=cur.provider==='local'?icon(m.value):''; i.hidden=!u; if(u) i.src=u; }
 function paintUse(force){
   var box=ov.querySelector('.r-use'); box.innerHTML='<small>'+T('남은 사용량을 불러오는 중…')+'</small>';
   usage(force).then(function(j){
     if(!ov||cur.provider!=='claude'||!cur.claudeFree) return;
-    if(!j||!j.on){ box.innerHTML='<small>'+T('지금은 무료로 쓸 수 없어요. 내 API 키나 FF777을 써 주세요')+'</small>'; return; }
+    if(!j||!j.on){ box.innerHTML='<small>'+T('지금은 무료로 쓸 수 없어요. 내 API 키를 넣어 주세요')+'</small>'; return; }
     if(!j.month){ box.innerHTML='<small>'+T('하루 사용량이 정해져 있어요')+'</small>'; return; }
     var mp=Math.round(j.month.left*100), meP=Math.round((j.me?j.me.left:1)*100), left=Math.max(0,j.month.cap-j.month.spent);
     var row=function(t,pc,extra){ return '<div><span>'+t+' <b>'+pc+'%</b>'+(extra?' <small>'+extra+'</small>':'')+'</span><div class="ub"><i class="'+(pc<=10?'low':'')+'" style="width:'+pc+'%"></i></div></div>'; };
@@ -484,7 +433,7 @@ function fill(){
   q('.r-mode').classList.toggle('ffai-hide',cur.provider!=='claude'); q('.mo-f').classList.toggle('on',isFree); q('.mo-k').classList.toggle('on',!isFree);
   q('.r-use').classList.toggle('ffai-hide',!isFree); if(isFree) paintUse();
   q('.m').innerHTML=p.models.map(function(m){ return '<option value="'+m[0]+'">'+(p.local?T(m[1]):m[1])+(m[2]?' · '+T(m[2]):'')+'</option>'; }).join(''); q('.m').value=cur.models[cur.provider]||p.models[0][0]; if(q('.m').selectedIndex<0) q('.m').value=p.models[0][0];
-  if(!q('.m')._sy){ q('.m')._sy=1; q('.m').addEventListener('change',syncIco); } syncIco();
+ 
   ['.l-k','.r-k','.r-l'].forEach(function(s){ q(s).classList.toggle('ffai-hide',!!p.local||isFree); });
   ['.l-m','.ffai-mrow'].forEach(function(s){ q(s).classList.toggle('ffai-hide',isFree); });
   q('.r-pre').classList.toggle('ffai-hide',!p.local); q('.pre').checked=!!cur.preload;
@@ -494,10 +443,9 @@ function fill(){
   if(!p.local&&!isFree) q('.m').onchange=function(){ q('.ffai-note').textContent=one()+T('키는 이 브라우저에만 저장되고, 이 사이트가 아니라 고른 AI 회사로만 바로 보내져요. 공용 컴퓨터에서는 다 쓴 뒤 키 지우기를 눌러 주세요.'); };
   q('.del').classList.toggle('ffai-hide',isFree); q('.del').textContent=p.local?T('모델 지우기'):T('키 지우기'); q('.test').textContent=p.local?T('지금 받아 두기'):T('연결 확인');
   msg('','');
-  if(p.local){ Object.keys(TUNED).forEach(function(m){ var op=q('.m').querySelector('option[value="'+m+'"]');
-      probeTuned(m).then(function(ok){ if(!ok&&op){ op.disabled=true; op.textContent+=' · '+T('준비 중'); } }); });
-    var showLocal=function(){ var t=TUNED[q('.m').value]; q('.ffai-note').textContent=t?one()+T(t.about):T('자체 AI는 이 기기 안에서 돌아가요. 처음 한 번 모델을 받아 저장하고, 그 뒤로는 키 없이 쓸 수 있어요. 큰 AI보다는 덜 똑똑해요. 더 잘하게 하려면 다른 회사를 골라 API 키를 넣으세요.');
-      if(t&&tunedOk[q('.m').value]===false) msg(T('아직 준비 중인 모델이에요'),'bad'); else if(gpuOk===false) msg(T('이 기기나 브라우저에서는 자체 AI를 쓸 수 없어요. AI 설정에서 API 키를 넣어 주세요'),'bad'); else if(cur.local[q('.m').value]) msg(T('이 모델은 쓸 준비가 됐어요'),'ok'); else msg(T('저장하면 처음 쓸 때 모델을 받아요'),''); };
+  if(p.local){
+    var showLocal=function(){ q('.ffai-note').textContent=T('자체 AI는 이 기기 안에서 돌아가요. 처음 한 번 모델을 받아 저장하고, 그 뒤로는 키 없이 쓸 수 있어요. 큰 AI보다는 덜 똑똑해요. 더 잘하게 하려면 다른 회사를 골라 API 키를 넣으세요.');
+      if(gpuOk===false) msg(T('이 기기나 브라우저에서는 자체 AI를 쓸 수 없어요. AI 설정에서 API 키를 넣어 주세요'),'bad'); else if(cur.local[q('.m').value]) msg(T('이 모델은 쓸 준비가 됐어요'),'ok'); else msg(T('저장하면 처음 쓸 때 모델을 받아요'),''); };
     q('.m').onchange=showLocal; (gpuOk==null?checkGPU():Promise.resolve()).then(showLocal); }
 }
 function close(){ ov.classList.remove('open'); }
@@ -508,14 +456,12 @@ function settings(ok,no,opt){ if(!ov) build(); cur=load(); onOk=ok||null; onCanc
 function warm(){
   var o=load(), c=cfg(); if(!o.preload||!c.local||!c.localOk) return;
   quiet=true;
-  (gpuOk==null?checkGPU():Promise.resolve(gpuOk)).then(function(ok){ if(ok===false) throw 0; return TUNED[c.model]?probeTuned(c.model):true; })
+  (gpuOk==null?checkGPU():Promise.resolve(gpuOk)).then(function(ok){ if(ok===false) throw 0; return true; })
     .then(function(ok){ if(!ok) throw 0; return engine(c.model); }).then(function(){ quiet=false; },function(){ quiet=false; });
 }
 function warmSoon(){ setTimeout(warm,1500); }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',warmSoon); else warmSoon();
 
 function stop(){ if(stopNow){ var f=stopNow; stopNow=null; try{ f(); }catch(e){} } }
-var ICOS={'FF-Tools-1.7B':'tarius','FF-Tools-4B':'lectus','FF-Tools-8B':'premus','FF-Tools-1.7B-J20':'tarius','FF-Tools-4B-J20':'lectus'};
-function icon(id){ return ICOS[id]?BASE+'icons/ai/'+ICOS[id]+'.svg':''; }
-window.FFAI={icon:icon, models:function(){ return PROVIDERS.local.models.map(function(m){ return {id:m[0], name:m[1], size:m[2], note:m[3]}; }); }, chatModels:function(){ var by={}; PROVIDERS.local.models.forEach(function(m){ by[m[0]]=m; }); return [['FF-Tools-1.7B-J20','FF777 2.0 tarius',by['FF-Tools-1.7B'][2]],['FF-Tools-4B-J20','FF777 2.0 lectus',by['FF-Tools-4B'][2]],['FF-Tools-8B',by['FF-Tools-8B'][1],by['FF-Tools-8B'][2]]].map(function(m){ return {id:m[0], name:m[1], size:m[2]}; }); }, tunedReady:probeTuned, gpu:function(){ return gpuOk==null?checkGPU():Promise.resolve(gpuOk); }, facts:facts, ready:ready, load:function(m){ return engine(m).then(function(){ return true; },function(){ return false; }); }, isLocal:isLocal, isTuned:isTuned, model:function(){ return cfg().model; }, stop:stop, settings:settings, ask:ask, cloud:cloud, cloudAsk:askCloud, parseJSON:parseJSON, config:cfg};
+window.FFAI={models:function(){ return PROVIDERS.local.models.map(function(m){ return {id:m[0], name:m[1], size:m[2], note:m[3]}; }); }, gpu:function(){ return gpuOk==null?checkGPU():Promise.resolve(gpuOk); }, ready:ready, load:function(m){ return engine(m).then(function(){ return true; },function(){ return false; }); }, isLocal:isLocal, model:function(){ return cfg().model; }, stop:stop, settings:settings, ask:ask, cloud:cloud, cloudAsk:askCloud, parseJSON:parseJSON, config:cfg};
 })();
