@@ -1,5 +1,4 @@
-/* Prompts for the cloud AI (Claude through FFAI.cloud, see ai.js). These are NOT the short prompts of ai-prompts.js (those are what the
-   built-in FF777 models were trained on), so they can be changed freely. Each builder takes the language name the answer should be in
+/* Prompts for the cloud AI (Claude through FFAI.cloud, see ai.js). These are separate from the short prompts of ai-prompts.js, so they can be changed freely. Each builder takes the language name the answer should be in
    (ln, an English name like 'Korean'). Works in the browser (window.FFC) and in Node (require). */
 (function(root){
 'use strict';

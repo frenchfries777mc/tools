@@ -3,6 +3,100 @@
  "name": "Tools 사이트",
  "notes": [
   {
+   "date": "2026-12-18",
+   "build": "v76",
+   "title": "내장 AI가 원래 Qwen3 모델로 바뀌었어요",
+   "items": [
+    "예전 선택지는 Qwen3 1.7B, 4B, 8B로 바뀌었어요. 예전 것을 쓰던 사람은 Claude 무료 체험으로 옮겨요. 'AI 가르치기' 페이지는 없앴어요"
+   ],
+   "tr": {
+    "en": {
+     "title": "The built-in AI now uses the original Qwen3 models",
+     "items": [
+      "Earlier built-in AI choices were replaced by Qwen3 1.7B, 4B and 8B. People who had an older one selected move to Claude's free trial. The 'Teach the AI' page is removed"
+     ]
+    },
+    "es": {
+     "title": "La IA integrada usa ahora los modelos originales de Qwen3",
+     "items": [
+      "Las opciones anteriores se sustituyeron por Qwen3 1.7B, 4B y 8B. Quien tenía una antigua pasa a la prueba gratuita de Claude. Se quitó la página «Enseñar a la IA»"
+     ]
+    },
+    "fr": {
+     "title": "L'IA intégrée utilise désormais les modèles Qwen3 d'origine",
+     "items": [
+      "Les anciens choix ont été remplacés par Qwen3 1.7B, 4B et 8B. Ceux qui en avaient un passent à l'essai gratuit de Claude. La page « Enseigner à l'IA » est supprimée"
+     ]
+    },
+    "de": {
+     "title": "Die eingebaute KI nutzt jetzt die originalen Qwen3-Modelle",
+     "items": [
+      "Die früheren Auswahlmöglichkeiten wurden durch Qwen3 1.7B, 4B und 8B ersetzt. Wer ein älteres gewählt hatte, wechselt zum Gratistest von Claude. Die Seite „KI beibringen“ wurde entfernt"
+     ]
+    },
+    "ja": {
+     "title": "内蔵AIは元のQwen3モデルになりました",
+     "items": [
+      "以前の選択肢はQwen3 1.7B・4B・8Bに置き換わりました。古いものを選んでいた人はClaudeの無料お試しに移ります。「AIに教える」ページは削除しました"
+     ]
+    },
+    "zh": {
+     "title": "内置 AI 改用原版 Qwen3 模型",
+     "items": [
+      "以前的选项已换成 Qwen3 1.7B、4B、8B。原来选用旧选项的人会转到 Claude 免费试用。「教 AI」页面已移除"
+     ]
+    },
+    "pt": {
+     "title": "A IA integrada agora usa os modelos originais do Qwen3",
+     "items": [
+      "As opções anteriores foram trocadas por Qwen3 1.7B, 4B e 8B. Quem usava uma antiga passa para o teste grátis do Claude. A página «Ensinar a IA» foi removida"
+     ]
+    },
+    "ru": {
+     "title": "Встроенный ИИ теперь использует исходные модели Qwen3",
+     "items": [
+      "Прежние варианты заменены на Qwen3 1.7B, 4B и 8B. Те, кто выбирал старый, переходят на бесплатный пробный Claude. Страница «Обучить ИИ» удалена"
+     ]
+    },
+    "tr": {
+     "title": "Yerleşik yapay zekâ artık özgün Qwen3 modellerini kullanıyor",
+     "items": [
+      "Önceki seçenekler Qwen3 1.7B, 4B ve 8B ile değiştirildi. Eski bir seçeneği kullananlar Claude'un ücretsiz denemesine geçer. «Yapay zekâya öğret» sayfası kaldırıldı"
+     ]
+    },
+    "nw": {
+     "title": "The built-in AI now uses the original Qwen3 models",
+     "items": [
+      "Earlier built-in AI choices were replaced by Qwen3 1.7B, 4B and 8B. People who had an older one selected move to Claude's free trial. The 'Teach the AI' page is removed"
+     ]
+    },
+    "gk": {
+     "title": "내장 인공지능이 원래 Qwen3 모델로 바뀌었어요",
+     "items": [
+      "예전 선택지는 Qwen3 1.7B, 4B, 8B로 바뀌었어요. 예전 것을 쓰던 사람은 Claude 무료 체험으로 옮겨요. 'AI 가르치기' 페이지는 없앴어요"
+     ]
+    },
+    "it": {
+     "title": "L'IA integrata usa ora i modelli Qwen3 originali",
+     "items": [
+      "Le scelte precedenti sono state sostituite da Qwen3 1.7B, 4B e 8B. Chi ne usava una vecchia passa alla prova gratuita di Claude. La pagina «Insegna all'IA» è stata rimossa"
+     ]
+    },
+    "pl": {
+     "title": "Wbudowana AI używa teraz oryginalnych modeli Qwen3",
+     "items": [
+      "Dawne opcje zastąpiono modelami Qwen3 1.7B, 4B i 8B. Osoby ze starą opcją przechodzą na darmową wersję próbną Claude. Strona „Naucz AI” została usunięta"
+     ]
+    },
+    "ar": {
+     "title": "الذكاء الاصطناعي المدمج يستخدم الآن نماذج Qwen3 الأصلية",
+     "items": [
+      "استُبدلت الخيارات السابقة بـ Qwen3 1.7B و4B و8B. من كان يستخدم خيارًا قديمًا ينتقل إلى تجربة Claude المجانية. وأُزيلت صفحة «علّم الذكاء الاصطناعي»"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-12",
    "build": "v75",
    "title": "Fry Code AI 도우미가 Taloric으로 답하고, Enter로 보내요",
@@ -5488,104 +5582,91 @@
    "title": "저작권 표기",
    "items": [
     "모든 페이지 하단에 © 2026 Frenchfries777 · CC BY-NC-ND 4.0 표기 추가",
-    "저장소에 라이선스 파일(LICENSE) 추가: 원작자 표기 필수, 상업적 이용 금지, 변경 금지",
-    "AI 모델 FF777의 Qwen3(Apache 2.0) 기반 고지"
+    "저장소에 라이선스 파일(LICENSE) 추가: 원작자 표기 필수, 상업적 이용 금지, 변경 금지"
    ],
    "tr": {
     "en": {
      "title": "Copyright notice",
      "items": [
       "Added © 2026 Frenchfries777 · CC BY-NC-ND 4.0 at the bottom of every page",
-      "Added a license file (LICENSE) to the repository: attribution required, no commercial use, no derivatives",
-      "Notice that the FF777 AI models are based on Qwen3 (Apache 2.0)"
+      "Added a license file (LICENSE) to the repository: attribution required, no commercial use, no derivatives"
      ]
     },
     "es": {
      "title": "Aviso de derechos de autor",
      "items": [
       "Se añadió © 2026 Frenchfries777 · CC BY-NC-ND 4.0 al pie de todas las páginas",
-      "Se añadió un archivo de licencia (LICENSE) al repositorio: reconocimiento obligatorio, sin uso comercial, sin obras derivadas",
-      "Aviso de que los modelos de IA FF777 se basan en Qwen3 (Apache 2.0)"
+      "Se añadió un archivo de licencia (LICENSE) al repositorio: reconocimiento obligatorio, sin uso comercial, sin obras derivadas"
      ]
     },
     "fr": {
      "title": "Mention de droits d’auteur",
      "items": [
       "Ajout de © 2026 Frenchfries777 · CC BY-NC-ND 4.0 en bas de chaque page",
-      "Ajout d’un fichier de licence (LICENSE) au dépôt : attribution obligatoire, pas d’utilisation commerciale, pas de modification",
-      "Mention que les modèles d’IA FF777 sont basés sur Qwen3 (Apache 2.0)"
+      "Ajout d’un fichier de licence (LICENSE) au dépôt : attribution obligatoire, pas d’utilisation commerciale, pas de modification"
      ]
     },
     "de": {
      "title": "Urheberrechtshinweis",
      "items": [
       "© 2026 Frenchfries777 · CC BY-NC-ND 4.0 unten auf jeder Seite hinzugefügt",
-      "Lizenzdatei (LICENSE) im Repository hinzugefügt: Namensnennung Pflicht, keine kommerzielle Nutzung, keine Bearbeitung",
-      "Hinweis, dass die KI-Modelle FF777 auf Qwen3 (Apache 2.0) basieren"
+      "Lizenzdatei (LICENSE) im Repository hinzugefügt: Namensnennung Pflicht, keine kommerzielle Nutzung, keine Bearbeitung"
      ]
     },
     "ja": {
      "title": "著作権表示",
      "items": [
       "すべてのページの下に © 2026 Frenchfries777 · CC BY-NC-ND 4.0 の表示を追加",
-      "リポジトリにライセンスファイル（LICENSE）を追加：作者の表示が必須、商用利用禁止、改変禁止",
-      "AIモデルFF777がQwen3（Apache 2.0）をもとにしていることを表示"
+      "リポジトリにライセンスファイル（LICENSE）を追加：作者の表示が必須、商用利用禁止、改変禁止"
      ]
     },
     "zh": {
      "title": "版权声明",
      "items": [
       "每个页面底部新增 © 2026 Frenchfries777 · CC BY-NC-ND 4.0",
-      "仓库中新增许可证文件（LICENSE）：需署名、禁止商业使用、禁止修改",
-      "注明 AI 模型 FF777 基于 Qwen3（Apache 2.0）"
+      "仓库中新增许可证文件（LICENSE）：需署名、禁止商业使用、禁止修改"
      ]
     },
     "pt": {
      "title": "Aviso de direitos autorais",
      "items": [
       "© 2026 Frenchfries777 · CC BY-NC-ND 4.0 adicionado ao pé de todas as páginas",
-      "Arquivo de licença (LICENSE) adicionado ao repositório: atribuição obrigatória, sem uso comercial, sem alterações",
-      "Aviso de que o modelo de IA FF777 é baseado no Qwen3 (Apache 2.0)"
+      "Arquivo de licença (LICENSE) adicionado ao repositório: atribuição obrigatória, sem uso comercial, sem alterações"
      ]
     },
     "ru": {
      "title": "Уведомление об авторских правах",
      "items": [
       "© 2026 Frenchfries777 · CC BY-NC-ND 4.0 внизу каждой страницы",
-      "В репозиторий добавлен файл лицензии (LICENSE): обязательна атрибуция, без коммерческого использования, без изменений",
-      "Уведомление о том, что ИИ-модель FF777 основана на Qwen3 (Apache 2.0)"
+      "В репозиторий добавлен файл лицензии (LICENSE): обязательна атрибуция, без коммерческого использования, без изменений"
      ]
     },
     "tr": {
      "title": "Telif hakkı bildirimi",
      "items": [
       "Her sayfanın altına © 2026 Frenchfries777 · CC BY-NC-ND 4.0 eklendi",
-      "Depoya lisans dosyası (LICENSE) eklendi: atıf zorunlu, ticari kullanım yok, değişiklik yok",
-      "FF777 yapay zeka modelinin Qwen3 (Apache 2.0) tabanlı olduğuna dair bildirim"
+      "Depoya lisans dosyası (LICENSE) eklendi: atıf zorunlu, ticari kullanım yok, değişiklik yok"
      ]
     },
     "it": {
      "title": "Avviso di copyright",
      "items": [
       "© 2026 Frenchfries777 · CC BY-NC-ND 4.0 aggiunto in fondo a ogni pagina",
-      "Aggiunto al repository il file di licenza (LICENSE): attribuzione obbligatoria, nessun uso commerciale, nessuna modifica",
-      "Avviso che il modello IA FF777 è basato su Qwen3 (Apache 2.0)"
+      "Aggiunto al repository il file di licenza (LICENSE): attribuzione obbligatoria, nessun uso commerciale, nessuna modifica"
      ]
     },
     "pl": {
      "title": "Informacja o prawach autorskich",
      "items": [
       "Na dole każdej strony dodano © 2026 Frenchfries777 · CC BY-NC-ND 4.0",
-      "Do repozytorium dodano plik licencji (LICENSE): wymagane podanie autorstwa, brak użytku komercyjnego, brak zmian",
-      "Informacja, że model AI FF777 opiera się na Qwen3 (Apache 2.0)"
+      "Do repozytorium dodano plik licencji (LICENSE): wymagane podanie autorstwa, brak użytku komercyjnego, brak zmian"
      ]
     },
     "ar": {
      "title": "إشعار حقوق النشر",
      "items": [
       "تمت إضافة © 2026 Frenchfries777 · CC BY-NC-ND 4.0 أسفل كل صفحة",
-      "تمت إضافة ملف الترخيص (LICENSE) إلى المستودع: يلزم الإسناد، ولا استخدام تجاري، ولا تعديل",
-      "إشعار بأن نموذج الذكاء الاصطناعي FF777 مبني على Qwen3 (Apache 2.0)"
+      "تمت إضافة ملف الترخيص (LICENSE) إلى المستودع: يلزم الإسناد، ولا استخدام تجاري، ولا تعديل"
      ]
     }
    }
@@ -5922,7 +6003,6 @@
    "build": "v18",
    "title": "AI 체험 꾸미기",
    "items": [
-    "AI 체험 첫 화면에 큰 제목과 감자튀김 그림, 모델별 색 카드(타리우스 초록, 렉투스 파랑, 프레무스 보라) 추가",
     "대화 화면에 답변 옆 감자튀김 아이콘, 답을 기다리는 점 세 개, 처음 인사 문구 추가",
     "입력창을 카드처럼 다듬고 대화 중에는 위쪽 큰 제목을 숨김"
    ],
@@ -5930,7 +6010,6 @@
     "en": {
      "title": "AI Chat decoration",
      "items": [
-      "Added a big title, a french fries picture and per-model color cards (tarius green, lectus blue, premus purple) to the AI Chat first screen",
       "Added a fries icon next to answers, three waiting dots and a first greeting to the chat screen",
       "The input box looks like a card, and the big title at the top is hidden during a chat"
      ]
@@ -5938,7 +6017,6 @@
     "es": {
      "title": "Decoración de AI Chat",
      "items": [
-      "Añadidos a la primera pantalla de AI Chat un título grande, una imagen de patatas fritas y tarjetas de color por modelo (tarius verde, lectus azul, premus morado)",
       "Añadidos a la pantalla de chat un icono de patatas junto a las respuestas, tres puntos de espera y un saludo inicial",
       "El cuadro de entrada se ve como una tarjeta y el título grande de arriba se oculta durante el chat"
      ]
@@ -5946,7 +6024,6 @@
     "fr": {
      "title": "Décor d'AI Chat",
      "items": [
-      "Ajout au premier écran d'AI Chat d'un grand titre, d'une image de frites et de cartes colorées par modèle (tarius vert, lectus bleu, premus violet)",
       "Ajout à l'écran de chat d'une icône de frites à côté des réponses, de trois points d'attente et d'un message d'accueil",
       "Le champ de saisie prend l'aspect d'une carte et le grand titre du haut se masque pendant la discussion"
      ]
@@ -5954,7 +6031,6 @@
     "de": {
      "title": "AI Chat verschönert",
      "items": [
-      "Auf dem Startbildschirm von AI Chat wurden ein großer Titel, ein Pommes-Bild und farbige Karten je Modell ergänzt (tarius grün, lectus blau, premus lila)",
       "Der Chatbildschirm hat ein Pommes-Symbol neben den Antworten, drei Wartepunkte und einen Begrüßungstext bekommen",
       "Das Eingabefeld sieht wie eine Karte aus, und der große Titel oben wird im Chat ausgeblendet"
      ]
@@ -5962,7 +6038,6 @@
     "ja": {
      "title": "AI体験の装飾",
      "items": [
-      "AI体験の最初の画面に大きなタイトルとポテトの絵、モデルごとの色カード（tarius 緑、lectus 青、premus 紫）を追加",
       "会話画面に答えの横のポテトのアイコン、答えを待つ3つの点、最初のあいさつ文を追加",
       "入力欄をカードのように整え、会話中は上の大きなタイトルを隠す"
      ]
@@ -5970,7 +6045,6 @@
     "zh": {
      "title": "AI 体验装饰",
      "items": [
-      "AI 体验首页新增大标题、薯条图片和各模型颜色卡片（tarius 绿色、lectus 蓝色、premus 紫色）",
       "对话界面新增回答旁的薯条图标、等待回答的三个点和开场问候语",
       "输入框做成卡片样式，对话时隐藏顶部大标题"
      ]
@@ -5978,7 +6052,6 @@
     "pt": {
      "title": "Visual do AI Chat",
      "items": [
-      "Adicionados à primeira tela do AI Chat um título grande, uma imagem de batatas fritas e cartões coloridos por modelo (tarius verde, lectus azul, premus roxo)",
       "Adicionados à tela de conversa um ícone de batata ao lado das respostas, três pontos de espera e uma saudação inicial",
       "A caixa de entrada ganhou aparência de cartão e o título grande do topo some durante a conversa"
      ]
@@ -5986,7 +6059,6 @@
     "ru": {
      "title": "Оформление AI Chat",
      "items": [
-      "На первый экран AI Chat добавлены большой заголовок, картинка с картошкой фри и цветные карточки моделей (tarius зелёная, lectus синяя, premus фиолетовая)",
       "На экран чата добавлены значок картошки рядом с ответами, три точки ожидания и первое приветствие",
       "Поле ввода оформлено как карточка, а большой заголовок сверху во время чата скрывается"
      ]
@@ -5994,7 +6066,6 @@
     "tr": {
      "title": "AI Chat süslemesi",
      "items": [
-      "AI Chat ilk ekranına büyük başlık, patates kızartması resmi ve modele göre renkli kartlar eklendi (tarius yeşil, lectus mavi, premus mor)",
       "Sohbet ekranına cevapların yanına patates simgesi, cevap beklerken üç nokta ve ilk karşılama yazısı eklendi",
       "Giriş kutusu kart gibi düzenlendi ve sohbet sırasında üstteki büyük başlık gizlenir"
      ]
@@ -6002,7 +6073,6 @@
     "it": {
      "title": "Decorazione di AI Chat",
      "items": [
-      "Aggiunti alla prima schermata di AI Chat un grande titolo, un'immagine di patatine fritte e schede colorate per modello (tarius verde, lectus blu, premus viola)",
       "Aggiunti alla schermata di chat un'icona di patatine accanto alle risposte, tre puntini d'attesa e un saluto iniziale",
       "La casella di input ha l'aspetto di una scheda e il grande titolo in alto si nasconde durante la chat"
      ]
@@ -6010,7 +6080,6 @@
     "pl": {
      "title": "Oprawa AI Chat",
      "items": [
-      "Na pierwszym ekranie AI Chat dodano duży tytuł, obrazek frytek i kolorowe karty modeli (tarius zielona, lectus niebieska, premus fioletowa)",
       "Na ekranie czatu dodano ikonę frytki przy odpowiedziach, trzy kropki oczekiwania i powitanie na początek",
       "Pole wprowadzania wygląda jak karta, a duży tytuł u góry jest ukrywany podczas rozmowy"
      ]
@@ -6018,7 +6087,6 @@
     "ar": {
      "title": "تزيين AI Chat",
      "items": [
-      "أُضيف إلى الشاشة الأولى لـ AI Chat عنوان كبير وصورة بطاطس مقلية وبطاقات ملونة لكل نموذج (tarius أخضر وlectus أزرق وpremus بنفسجي)",
       "أُضيف إلى شاشة المحادثة أيقونة بطاطس بجانب الإجابات وثلاث نقاط انتظار وعبارة ترحيب أولى",
       "صار مربع الإدخال كالبطاقة ويُخفى العنوان الكبير في الأعلى أثناء المحادثة"
      ]
@@ -6026,7 +6094,6 @@
     "nw": {
      "title": "AI Chat decoration",
      "items": [
-      "Added big title, french fries picture, model color cards (tarius green, lectus blue, premus purple) to AI Chat first screen",
       "Added fries icon by answers, three waiting dots, first hello to talk screen",
       "Input box made card-like, big top title hidden during talk"
      ]
@@ -6034,7 +6101,6 @@
     "gk": {
      "title": "AI 체험 꾸미기",
      "items": [
-      "AI 체험 첫 화면 큰 제목 감자튀김 그림 모델별 색 카드 (tarius 초록 lectus 파랑 premus 보라)",
       "대화 화면 답변 옆 감자튀김 아이콘 답을 기다리는 점 세 개 처음 인사 문구",
       "입력창 카드처럼 대화 중 위쪽 큰 제목 숨김"
      ]
@@ -6046,7 +6112,6 @@
    "build": "v17",
    "title": "AI 체험",
    "items": [
-    "AI 체험 페이지 추가 (tools/ai-chat/): tarius, lectus, premus 중 하나를 골라 자체 AI와 대화하기",
     "처음 쓸 때 내려받는 크기 안내, 대화 멈추기와 지우기, 예시 질문 추가",
     "답마다 '틀렸어요' 버튼: 로그인한 상태면 질문과 답이 개발자에게도 전달 (서버 준비 후)",
     "AI 가르치기 페이지에서 서버로 모인 틀린 답도 같이 보기"
@@ -6055,7 +6120,6 @@
     "en": {
      "title": "AI Chat",
      "items": [
-      "Added the AI Chat page (tools/ai-chat/): pick one of tarius, lectus or premus and talk to the built-in AI",
       "Added a download-size notice on first use, stopping and clearing chats, and example questions",
       "A 'Wrong' button on each answer: when logged in, the question and answer also go to the developers (after the server is ready)",
       "The Teach page also shows wrong answers gathered on the server"
@@ -6064,7 +6128,6 @@
     "es": {
      "title": "AI Chat",
      "items": [
-      "Añadida la página AI Chat (tools/ai-chat/): elige entre tarius, lectus o premus y habla con la IA integrada",
       "Aviso del tamaño de descarga al usarla por primera vez, detener y borrar chats y preguntas de ejemplo",
       "Botón «Incorrecto» en cada respuesta: con sesión iniciada, la pregunta y la respuesta también llegan a los desarrolladores (cuando el servidor esté listo)",
       "La página Enseñar también muestra las respuestas incorrectas reunidas en el servidor"
@@ -6073,7 +6136,6 @@
     "fr": {
      "title": "AI Chat",
      "items": [
-      "Ajout de la page AI Chat (tools/ai-chat/) : choisissez tarius, lectus ou premus et discutez avec l'IA intégrée",
       "Ajout d'un avis sur la taille du téléchargement à la première utilisation, de l'arrêt et de l'effacement des discussions et de questions d'exemple",
       "Un bouton « Faux » sur chaque réponse : connecté, la question et la réponse parviennent aussi aux développeurs (quand le serveur sera prêt)",
       "La page Enseigner affiche aussi les mauvaises réponses réunies sur le serveur"
@@ -6082,7 +6144,6 @@
     "de": {
      "title": "AI Chat",
      "items": [
-      "Seite AI Chat hinzugefügt (tools/ai-chat/): tarius, lectus oder premus wählen und mit der eingebauten KI sprechen",
       "Hinweis auf die Download-Größe bei der ersten Nutzung, Chats stoppen und löschen sowie Beispielfragen hinzugefügt",
       "Ein Falsch-Knopf an jeder Antwort: Wer angemeldet ist, schickt Frage und Antwort auch an die Entwickler (sobald der Server bereit ist)",
       "Die Seite „KI beibringen“ zeigt auch die auf dem Server gesammelten falschen Antworten"
@@ -6091,7 +6152,6 @@
     "ja": {
      "title": "AI体験",
      "items": [
-      "AI体験ページを追加（tools/ai-chat/）：tarius、lectus、premus のうち1つを選んで自前AIと会話",
       "初めて使うときのダウンロードサイズの案内、会話の停止と削除、例の質問を追加",
       "答えごとに「間違い」ボタン：ログイン中は質問と答えが開発者にも届く（サーバー準備後）",
       "AIに教えるページでサーバーに集まった間違った答えも一緒に見る"
@@ -6100,7 +6160,6 @@
     "zh": {
      "title": "AI 体验",
      "items": [
-      "新增 AI 体验页面（tools/ai-chat/）：在 tarius、lectus、premus 中选一个，与自带 AI 对话",
       "新增首次使用时的下载大小提示、停止和清除对话、示例问题",
       "每个回答都有“答错了”按钮：登录状态下，问题和回答也会发给开发者（服务器就绪后）",
       "教学页面也能查看服务器上收集的错误回答"
@@ -6109,7 +6168,6 @@
     "pt": {
      "title": "AI Chat",
      "items": [
-      "Adicionada a página AI Chat (tools/ai-chat/): escolha tarius, lectus ou premus e converse com a IA integrada",
       "Adicionados aviso do tamanho do download no primeiro uso, parar e apagar conversas e perguntas de exemplo",
       "Botão «Errado» em cada resposta: com login, a pergunta e a resposta também vão para os desenvolvedores (depois que o servidor estiver pronto)",
       "A página Ensinar também mostra as respostas erradas reunidas no servidor"
@@ -6118,7 +6176,6 @@
     "ru": {
      "title": "AI Chat",
      "items": [
-      "Добавлена страница AI Chat (tools/ai-chat/): выберите tarius, lectus или premus и общайтесь со встроенным ИИ",
       "Добавлены уведомление о размере загрузки при первом использовании, остановка и очистка чатов и примеры вопросов",
       "У каждого ответа кнопка «Неверно»: при входе в аккаунт вопрос и ответ уходят и разработчикам (после готовности сервера)",
       "Страница обучения показывает и неверные ответы, собранные на сервере"
@@ -6127,7 +6184,6 @@
     "tr": {
      "title": "AI Chat",
      "items": [
-      "AI Chat sayfası eklendi (tools/ai-chat/): tarius, lectus veya premus'tan birini seçip yerleşik AI ile konuşun",
       "İlk kullanımda indirme boyutu bildirimi, sohbeti durdurma ve silme ile örnek sorular eklendi",
       "Her cevapta 'Yanlış' düğmesi: giriş yapılmışsa soru ve cevap geliştiricilere de iletilir (sunucu hazır olunca)",
       "Öğret sayfası sunucuda toplanan yanlış cevapları da gösterir"
@@ -6136,7 +6192,6 @@
     "it": {
      "title": "AI Chat",
      "items": [
-      "Aggiunta la pagina AI Chat (tools/ai-chat/): scegli tarius, lectus o premus e parla con l'IA integrata",
       "Aggiunti l'avviso sulle dimensioni del download al primo utilizzo, l'arresto e la cancellazione delle chat e domande d'esempio",
       "Un pulsante «Sbagliato» su ogni risposta: da loggati, domanda e risposta arrivano anche agli sviluppatori (quando il server sarà pronto)",
       "La pagina Insegna mostra anche le risposte sbagliate raccolte sul server"
@@ -6145,7 +6200,6 @@
     "pl": {
      "title": "AI Chat",
      "items": [
-      "Dodano stronę AI Chat (tools/ai-chat/): wybierz tarius, lectus lub premus i rozmawiaj z wbudowanym AI",
       "Dodano informację o rozmiarze pobierania przy pierwszym użyciu, zatrzymywanie i czyszczenie czatów oraz pytania przykładowe",
       "Przycisk „Źle” przy każdej odpowiedzi: po zalogowaniu pytanie i odpowiedź trafiają też do deweloperów (po przygotowaniu serwera)",
       "Strona nauczania pokazuje także złe odpowiedzi zebrane na serwerze"
@@ -6154,7 +6208,6 @@
     "ar": {
      "title": "AI Chat",
      "items": [
-      "أُضيفت صفحة AI Chat (tools/ai-chat/): اختر tarius أو lectus أو premus وتحدّث مع الذكاء الاصطناعي المدمج",
       "أُضيف تنبيه بحجم التنزيل عند أول استخدام، وإيقاف المحادثات ومسحها، وأسئلة أمثلة",
       "زر «خطأ» لكل إجابة: عند تسجيل الدخول يصل السؤال والإجابة إلى المطورين أيضًا (بعد جاهزية الخادم)",
       "تعرض صفحة التعليم أيضًا الإجابات الخاطئة المجمّعة على الخادم"
@@ -6163,7 +6216,6 @@
     "nw": {
      "title": "AI Chat",
      "items": [
-      "Added AI Chat page (tools/ai-chat/): pick tarius, lectus or premus, talk to built-in AI",
       "Added download-size notice at first use, talk stop plus clear, example asks",
       "'Ungood' button on each answer: when Selfgiven, ask plus answer go to makers too (after server ready)",
       "Teach page also shows ungood answers gathered on server"
@@ -6172,7 +6224,6 @@
     "gk": {
      "title": "AI 체험",
      "items": [
-      "AI 체험 페이지 (tools/ai-chat/): tarius lectus premus 중 하나 골라 자체 AI와 대화",
       "처음 쓸 때 내려받는 크기 안내 대화 멈추기 지우기 예시 질문",
       "답마다 '틀렸어요' 단추: 로그인 상태면 질문 답 개발자에게도 전달 (서버 준비 후)",
       "AI 가르치기 페이지 서버로 모인 틀린 답도 같이 보기"

@@ -141,9 +141,6 @@ h1 span{background:linear-gradient(90deg,var(--fry),var(--fry2)); -webkit-backgr
 .lead{color:var(--dim); line-height:1.65; margin:14px 0 0; max-width:46ch; font-size:16px;}
 .models{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:8px;}
 .mc{--bgc:var(--panel); --bd:var(--line); --ac:var(--fry); text-align:left; background:var(--bgc); border:1px solid var(--bd); border-radius:16px; padding:16px; cursor:pointer; display:grid; gap:6px; align-content:start; transition:transform .12s,border-color .12s;}
-.mc[data-id="FF-Tools-1.7B-J20"]{--bgc:#0c1310; --bd:#1d3a2b; --ac:#5fd38d;}
-.mc[data-id="FF-Tools-4B-J20"]{--bgc:#0b111b; --bd:#1d3346; --ac:#6db3ff;}
-.mc[data-id="FF-Tools-8B"]{--bgc:#110f1a; --bd:#2e2648; --ac:#b79bff;}
 html[data-ff-theme=light] .mc[data-id]{--bgc:var(--panel); --bd:var(--line);}
 .mc:hover:not([disabled]){border-color:var(--ac); transform:translateY(-2px);}
 .mc:focus-visible{outline:2px solid var(--ac); outline-offset:2px;}
@@ -210,7 +207,6 @@ form.in textarea:focus{outline:none;}
 
 /* site design 2026-11-06: the tools use a clean white light theme */
 html[data-ff-theme=light]:root:root{--panel:#ffffff; --panel2:#f6f4ee; --bad:#c42b22; --ok:#177a46; --good:#177a46; --muted:#555;}
-html[data-ff-theme=light] .mc[data-id="FF-Tools-1.7B-J20"]{--ac:#1c7a4c;} html[data-ff-theme=light] .mc[data-id="FF-Tools-4B-J20"]{--ac:#1f62b0;} html[data-ff-theme=light] .mc[data-id="FF-Tools-8B"]{--ac:#6140c4;}
 html[data-ff-theme=light] .mc{border-radius:16px; background:#fff;}
 html[data-ff-theme=light] .mc[disabled]{opacity:1;} html[data-ff-theme=light] .mc[disabled] .n,html[data-ff-theme=light] .mc[disabled] .d{color:#3a3a3a;} html[data-ff-theme=light] .mc[disabled] .n small{color:#555;}
 html[data-ff-theme=light] .btn{background:linear-gradient(135deg,#e0b93f,#d4a62a); color:#161616;}
@@ -421,9 +417,6 @@ html[data-ff-theme=light],[data-ff-theme=light] body{background-image:none;backg
 [data-ff-theme=light] h1 span{background-image:linear-gradient(90deg,var(--fry-fill),var(--fry2-fill));background-color:transparent;color:transparent}
 [data-ff-theme=light] .lead{color:var(--dim)}
 [data-ff-theme=light] .mc{background-image:none;background-color:var(--bgc);border:1px solid var(--bd)}
-[data-ff-theme=light] .mc[data-id="FF-Tools-1.7B-J20"]{--bgc:#f1fbf6;--bd:#cae1d3;--ac:#00884b;--ac-fill:#5fd38d}
-[data-ff-theme=light] .mc[data-id="FF-Tools-4B-J20"]{--bgc:#f4f8ff;--bd:#cddff1;--ac:#2874bf;--ac-fill:#6db3ff}
-[data-ff-theme=light] .mc[data-id="FF-Tools-8B"]{--bgc:#f8f7ff;--bd:#e2ddfc;--ac:#7a5bbe;--ac-fill:#b79bff}
 [data-ff-theme=light] .mc:hover:not([disabled]){border-color:var(--ac)}
 [data-ff-theme=light] .mc:focus-visible{outline:2px solid var(--ac)}
 [data-ff-theme=light] .mc .n small{color:var(--dim)}
@@ -604,7 +597,7 @@ html[data-ff-theme=light],[data-ff-theme=light] body{background-image:none;backg
 </div>
 </div></main></div>
 <script src="../ai-prompts.js"></script>
-<script src="../ai.js?v=ai39.l27"></script>
+<script src="../ai.js?v=ai40.l28"></script>
 <script src="../ai-wrong.js?v=4.l13"></script>
 <script src="https://frenchfries777.com/games/ff-lang.js"></script>
 <script src="https://frenchfries777.com/games/ff-auth.js?v=20261215b"></script>
@@ -615,7 +608,7 @@ var T=FFT.T, F=FFT.F, $=function(id){ return document.getElementById(id); };
 /* AI 체험: Claude 하나만. 질문마다 사이트 정보에서 찾아서 답해요 (Worker의 site.ask, 사이트 정보 찾는 용도로만) */
 var CLAUDE={id:'claude-site', name:'Claude', ready:true}, ICON='../icons/claude.svg';
 var cur=null, busy=false, models=[CLAUDE];
-/* conversations are kept only in this browser (localStorage), newest first. v2: the older tarius/lectus/premus talks stay untouched in storage */
+/* conversations are kept only in this browser (localStorage), newest first */
 var CK='ffchat.convs.v2', CAP=30, conv=null, gen=0;   // gen changes whenever the open conversation changes, so a late answer never lands in another one
 function convLoad(){ return []; }   /* 대화는 저장하지 않아요: 이 화면이 열려 있는 동안만 기억해요 */
 function convSave(){}
