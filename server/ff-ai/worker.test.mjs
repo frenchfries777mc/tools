@@ -1,5 +1,5 @@
 // node server/ff-ai/worker.test.mjs  (할당량 계산 시험. 네트워크·D1 없이 순수 함수만 봐요)
-import { config, daysLeft, pool, share, plan, verdict, photoCheck, siteBuild, sitePick, siteLoad, siteReset } from './worker.js';
+import { config, daysLeft, pool, share, plan, verdict, photoCheck, siteBuild, sitePick, siteLoad, siteReset, quotaUse, svcAuthed } from './worker.js';
 let ok = 0, bad = 0; const t = (n, c) => { if (c) ok++; else { bad++; console.log('FAIL', n); } };
 const near = (a, b, e = 1e-6) => Math.abs(a - b) <= e;
 const c = config({}), D = 1e6;
@@ -118,4 +118,40 @@ t('list: Tools question gives all tool intros', tl.length >= 10 && tl.every((d) 
 t('list: games question gives many intros', gl.length >= 8 && gl.every((d) => d.k));
 t('list: normal question unaffected', sitePick(rix, '비콘폴에 어떤 보스가 있어?', 5).length === 5);
 t('real index has dates', real2.docs.filter((d) => d.d).length > 1000);
+
+// quota.use (Taloric API 키 주인의 몫): 비밀값이 맞아야 하고, 채팅과 같은 줄에서 깎고, 몫이 차면 막아요
+{
+  const users = new Map();   // uid -> {n, micro, ip, anon}
+  let dayTotal = 0;
+  const fakeDb = {
+    prepare(sql) {
+      return { bind(...a) {
+        const o = { sql, a,
+          async first() {
+            if (/INSERT INTO ai_user/.test(sql)) { const k = a[1]; const r = users.get(k) || { n: 0, micro: 0, ip: a[2], anon: 0 }; r.n += a[4]; r.anon = Math.max(r.anon, a[3]); users.set(k, r); return { n: r.n, micro: r.micro, anon: r.anon }; }
+            if (/FROM ai_day/.test(sql)) return { before: 0, today: dayTotal, anon_today: 0, nu: 0, na: 0, ip_today: 0 };
+            return null;
+          },
+          async run() { if (/UPDATE ai_user SET n = MAX/.test(sql)) { const r = users.get(a[1]); r.n = Math.max(0, r.n - 1); } return {}; } };
+        return o;
+      }, };
+    },
+    async batch(list) { for (const q of list) { if (q.sql && /UPDATE ai_user SET micro/.test(q.sql)) { const r = users.get(q.a[2]); r.micro = Math.max(0, r.micro + q.a[0]); dayTotal += q.a[0]; } } return []; }
+  };
+  const env = { DB: fakeDb, SVC_SECRET: 'secret-secret-secret', ANTHROPIC_API_KEY: 'x', USER_MAX_USD: '0.001', USER_FLOOR_USD: '0.001' };   // 몫 $0.001 = 한 번에 $0.0005 씩 두 번
+  const mkReq = (secret) => new Request('https://x/', { method: 'POST', headers: secret ? { 'x-ff-svc': secret, origin: 'https://taloric.frenchfries777.com' } : { origin: 'https://taloric.frenchfries777.com' } });
+  const uid = '11111111-2222-3333-4444-555555555555';
+  t('svc: wrong or missing secret rejected', !svcAuthed(mkReq(''), env) && !svcAuthed(mkReq('secret-secret-secreX'), env) && !svcAuthed(mkReq('short'), env) && svcAuthed(mkReq('secret-secret-secret'), env));
+  t('svc: no secret configured = off', !svcAuthed(mkReq('secret-secret-secret'), { DB: fakeDb }));
+  t('svc: 403 without secret', (await quotaUse(mkReq(''), env, { uid, mode: 'check' })).status === 403);
+  t('svc: 400 bad uid / mode', (await quotaUse(mkReq('secret-secret-secret'), env, { uid: 'nope', mode: 'check' })).status === 400 && (await quotaUse(mkReq('secret-secret-secret'), env, { uid, mode: 'x' })).status === 400);
+  const go = async (mode) => quotaUse(mkReq('secret-secret-secret'), env, { uid, mode });
+  t('svc: check does not charge', (await go('check')).status === 200 && [...users.values()][0].micro === 0);
+  const r1 = await go('charge'); t('svc: charge 1 ok and deducts', r1.status === 200 && [...users.values()][0].micro === 500);
+  t('svc: left is reported', Math.abs((await r1.json()).left - 0.5) < 0.01);
+  t('svc: charge 2 ok', (await go('charge')).status === 200);
+  const r3 = await go('check'); t('svc: share used up -> 429 day', r3.status === 429 && (await r3.json()).error === 'day');
+  t('svc: blocked charge does not add a request', [...users.values()][0].n === 2);
+  t('svc: same account as login token uid (hash)', users.size === 1);
+}
 console.log(bad ? bad + ' failed' : 'ok ' + ok); process.exit(bad ? 1 : 0);

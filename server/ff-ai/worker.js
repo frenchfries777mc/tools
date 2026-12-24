@@ -7,6 +7,7 @@
 //   DAILY_USD(하루 전체 상한 3) SURGE(하루 전체를 그날 몫의 몇 배까지 허용 1.25) USER_MAX_USD(로그인한 사람 하루 상한 0.30) USER_FLOOR_USD(최소 보장 0.02)
 //   ANON_WEIGHT(로그인 안 한 사람의 몫 비율 0.25) ANON_POOL_FRAC(로그인 안 한 사람 전체가 쓸 수 있는 하루 몫의 비율 0.3) IP_USD(IP 하나가 하루에 쓸 수 있는 돈 0.5)
 //   ACTIVE_DAYS(최근 며칠 쓴 사람을 "사용자 수"로 셀지 7) MIN_ACTIVE_USD(이만큼은 써야 사용자 수에 들어가요 0.002) NEW_ACCT_HOURS(만든 지 이 시간이 안 된 계정은 비로그인 취급 24)
+//   SVC_SECRET(Taloric Worker 가 키 주인의 몫을 깎을 때 쓰는 비밀값, 없으면 quota.use 는 꺼져 있어요) SVC_UNIT_USD(키로 한 번 부를 때 깎는 값 0.0005)
 //   REQ_MAX(하루 요청 횟수 안전 상한 400, 비로그인은 몫 비율만큼) SB_URL, SB_KEY (Supabase 주소와 공개 키: 로그인 확인용, 기본값은 이 사이트 것) HASH_SALT AI_OFF=1 (끄기) SITE_INDEX
 const MODELS = {
   haiku: { id: 'claude-haiku-5-5', in: 0.1, out: 0.5, effort: 'low' },      // 가격: 토큰 1개당 마이크로달러 ($0.10 / $0.50 per 1M)
@@ -257,6 +258,35 @@ async function whoIs(req, env, c, ip) {
   return { uid: 'a' + ipH, ip: ipH, anon: 1, tier: 'anon' };
 }
 
+// ---- quota.use (Taloric API 키): 키 주인의 오늘 몫에서 깎거나 남았는지만 봐요 ----
+// Taloric Worker 가 비밀값(SVC_SECRET)을 헤더 x-ff-svc 로 보내야만 받아요. 모델은 부르지 않고, 로그인 토큰으로 부를 때와 같은 줄(ai_user)을 써서 채팅과 같은 몫이에요.
+// mode 'check': 남았는지만 봐요. mode 'charge': 한 번 쓴 값(SVC_UNIT_USD, 기본 $0.0005 = Haiku 답 한 번쯤)을 깎아요. made: 계정을 만든 시각(ms), 24시간이 안 됐으면 채팅과 같이 낮은 몫이에요.
+const UID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+export function svcAuthed(req, env) {
+  const want = String((env && env.SVC_SECRET) || ''), got = String(req.headers.get('x-ff-svc') || '');
+  if (want.length < 16 || got.length !== want.length) return false;
+  let d = 0; for (let i = 0; i < want.length; i++) d |= want.charCodeAt(i) ^ got.charCodeAt(i);
+  return d === 0;
+}
+export async function quotaUse(req, env, b) {
+  if (!svcAuthed(req, env)) return fail(req, 'svc', 403);
+  if (!b || typeof b.uid !== 'string' || !UID_RE.test(b.uid) || (b.mode !== 'check' && b.mode !== 'charge')) return fail(req, 'bad', 400);
+  const c = config(env), day = new Date().toISOString().slice(0, 10), unit = Math.round(num(env.SVC_UNIT_USD, 0.0005) * 1e6);
+  const made = Number(b.made) || 0, anon = made > 0 && c.newAcctH && Date.now() - made < c.newAcctH * 3600e3 ? 1 : 0;
+  const who = { uid: 'u' + await hash(env, 'u' + b.uid.toLowerCase()), ip: await hash(env, 'svc' + b.uid.toLowerCase()), anon };
+  const charge = b.mode === 'charge';
+  try {
+    await setup(env.DB);
+    const me = await env.DB.prepare('INSERT INTO ai_user (day, uid, ip, anon, n) VALUES (?1, ?2, ?3, ?4, ?5) ON CONFLICT(day, uid) DO UPDATE SET n = n + ?5, anon = MAX(anon, excluded.anon) RETURNING n, micro, anon').bind(day, who.uid, who.ip, who.anon, charge ? 1 : 0).first();
+    const st = await readState(env, c, day, who), p = plan(c, st.s, me.anon);
+    const why = verdict(c, p, me, me.anon, st.ipMicro);
+    if (why) { if (charge) await env.DB.prepare('UPDATE ai_user SET n = MAX(0, n - 1) WHERE day = ?1 AND uid = ?2').bind(day, who.uid).run(); return fail(req, why, 429); }
+    if (charge) await addCost(env, day, who.uid, unit, 1);
+    const left = p.share > 0 ? Math.max(0, 1 - (me.micro + (charge ? unit : 0)) / p.share) : 0;
+    return new Response(JSON.stringify({ ok: true, left: round(left, 1000) }), { headers: { ...cors(req), 'content-type': 'application/json' } });
+  } catch (e) { return fail(req, 'db', 503); }
+}
+
 // 오늘의 전체 상황을 한 번에 읽어요
 async function readState(env, c, day, who) {
   const since = new Date(Date.parse(day) - (c.activeDays - 1) * 864e5).toISOString().slice(0, 10);
@@ -422,6 +452,7 @@ export default {
     const len = parseInt(req.headers.get('content-length') || '0', 10);
     if (len > PHOTO.maxBody) return fail(req, 'big', 413);
     let b; try { b = await req.json(); } catch (e) { return fail(req, 'bad', 400); }
+    if (b && b.task === 'quota.use') return quotaUse(req, env, b);
     const photo = !!b && b.task === 'photo.read';
     if (!photo && len > AGENT.maxChars * 4 + 20000) return fail(req, 'big', 413);   // agent.step는 글자 6만 자(한글은 글자당 3바이트)까지 받아요
     const agent = !!b && b.task === 'agent.step';
