@@ -33,7 +33,10 @@ async function open(env, s, typ) { try { const b = unb64(String(s)), o = JSON.pa
 async function sha256url(s) { return b64(new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s)))); }
 
 /* ---------- store ---------- */
-const store = (owner, path, init) => fetch(STORE + '/k/' + owner + path, init);
+/* A Worker can't fetch another Worker of the same account by its workers.dev address (Cloudflare answers 404, error 1042),
+   so the store is reached through the service binding STORE_SVC (bound to ff-store). The address is only the fallback. */
+let SVC = null;
+const store = (owner, path, init) => (SVC ? SVC.fetch(STORE + '/k/' + owner + path, init) : fetch(STORE + '/k/' + owner + path, init));
 async function listKeys(owner, app) {
   const r = await store(owner, '', { headers: { accept: 'application/json' } });
   if (!r.ok) throw new Error('store ' + r.status);
@@ -152,6 +155,7 @@ async function token(req, env) {
 
 export default {
   async fetch(req, env) {
+    SVC = env.STORE_SVC || null;
     if (!env.SIGN_KEY || env.SIGN_KEY.length < 24) return new Response('SIGN_KEY not set', { status: 500 });
     const u = new URL(req.url), origin = u.origin, path = u.pathname;
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
