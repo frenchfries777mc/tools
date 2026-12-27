@@ -2,3 +2,8 @@ name = "ff-tools-mcp"
 main = "worker.js"
 compatibility_date = "2025-01-01"
 # Secret (set in Cloudflare, not here): SIGN_KEY
+
+# The store Worker, reached directly (a same-account workers.dev fetch returns 404)
+[[services]]
+binding = "STORE_SVC"
+service = "ff-store"
