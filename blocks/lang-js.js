@@ -354,7 +354,7 @@ var cats=[
 {id:'dom',name:'화면 꾸미기',colour:K.dom,rows:[
   '-화면에 쓰기 (결과 아래 "화면" 칸에 나와요)',
   ['jx_dtext','s','화면에 [T|h1:큰~제목,h2:중간~제목,h3:작은~제목,p:글,li:목록~항목,div:상자,pre:코드~모양] $A:a=안녕하세요 쓰기','document.body.append(Object.assign(document.createElement("#T"), { textContent: @@A }));'],
-  ['jx_dtext2','s','화면에 [ID=t1] 이름의 글 $A:a=안녕하세요 쓰기','document.body.append(Object.assign(document.createElement("p"), { id: ##ID, textContent: @@A }));','나중에 이 이름으로 글을 바꿀 수 있어요'],
+  ['jx_dtext2','s','화면에 [ID=t1] 이름의 글 $A:a=안녕하세요 쓰기','document.body.append(Object.assign(document.createElement("p"), { id: ##ID, textContent: @@A }));'],
   ['jx_dhtml','s','화면에 HTML 쓰기 $A:s=<b>굵게</b>','document.body.insertAdjacentHTML("beforeend", @@A);'],
   ['jx_dimg','s','화면에 그림 넣기 주소 $A:s 너비 $W:n=200','document.body.append(Object.assign(new Image(), { src: @@A, width: @@W }));'],
   ['jx_dbr','s','화면에 줄 바꿈','document.body.append(document.createElement("br"));'],
