@@ -697,7 +697,7 @@ function openShared(code){
   }).catch(function(err){ console.error(err); toast(T('이 공유 링크는 열 수 없어요. 링크가 잘렸을 수 있어요')); try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} }); }
 $('playClose').onclick=function(){ closePlay(); lastPrev=''; refresh('run'); };
 $('playEdit').onclick=function(){ var d=PLAY&&PLAY.data; if(!d) return; closePlay();
-  createProject(d.name||T('나의 웹페이지'),function(){ setImgs(d.imgs); setSnds(d.snds); loadJSON(d.ws); }); showPreview(); toast(T('내 프로젝트로 가져왔어요. 마음껏 고쳐 보세요')); };
+  createProject(d.name||T('나의 웹페이지'),function(){ setImgs(d.imgs); setSnds(d.snds); loadJSON(d.ws); }); showPreview(); toast(T('내 프로젝트로 가져왔어요')); };
 $('playRerun').onclick=function(){ var d=PLAY&&PLAY.data; if(!d) return; var h=location.hash.slice(7); closePlay(true); openShared(h); };
 
 /* ---------- start ---------- */
